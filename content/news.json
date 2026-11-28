@@ -1,7 +1,7 @@
 {
- "fetched": "2026-11-28 10:32 UTC",
+ "fetched": "2026-11-28 20:32 UTC",
  "status": {
-  "LawSites": "ok 4",
+  "LawSites": "ok 3",
   "Artificial Lawyer": "ok 4",
   "EFF": "ok 4",
   "Future of Privacy Forum": "ok 1",
@@ -18,21 +18,30 @@
  },
  "items": [
   {
+   "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+   "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+   "source": "TechCrunch",
+   "date": "2026-11-28",
+   "ts": "2026-11-28T17:46:47+00:00",
+   "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
+   "tag": "AI"
+  },
+  {
+   "title": "College Board confirms data breach after unauthorized password changes",
+   "url": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
+   "source": "BleepingComputer",
+   "date": "2026-11-28",
+   "ts": "2026-11-28T17:45:59+00:00",
+   "summary": "College Board has confirmed it suffered a data breach after students reported unexpected password changes on Thanksgiving, and the organization said threat actors gained access to its account registration and financial…",
+   "tag": "Cyber"
+  },
+  {
    "title": "pCloud confirms password manager hack after suspicious login alerts",
    "url": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/",
    "source": "BleepingComputer",
    "date": "2026-11-27",
    "ts": "2026-11-27T19:26:04+00:00",
    "summary": "The pCloud Pass password manager suffered a cyberattack, with users reporting that unknown devices had connected to their accounts even with two-factor authentication (2FA) enabled.…",
-   "tag": "Cyber"
-  },
-  {
-   "title": "New Boston Scientific data breach exposes personal, medical info",
-   "url": "https://www.bleepingcomputer.com/news/security/new-boston-scientific-data-breach-exposes-personal-medical-info/",
-   "source": "BleepingComputer",
-   "date": "2026-11-27",
-   "ts": "2026-11-27T18:57:42+00:00",
-   "summary": "Medical technology company Boston Scientific is sending data breach notices to individuals affected by a cyberattack on the firm.…",
    "tag": "Cyber"
   },
   {
@@ -123,15 +132,6 @@
    "date": "2026-11-25",
    "ts": "2026-11-25T18:11:46+00:00",
    "summary": "New York has banned AI chatbot toys for five years as new research from Common Sense Media reveals troubling safety failures, including exposure to inappropriate content and risks to emotional development.",
-   "tag": "AI"
-  },
-  {
-   "title": "Cyber Insurers See New Divide: AI Defense 'Haves' & 'Have Nots'",
-   "url": "https://www.darkreading.com/cybersecurity-operations/cyber-insurers-see-new-ai-divide",
-   "source": "Dark Reading",
-   "date": "2026-11-25",
-   "ts": "2026-11-25T15:00:00+00:00",
-   "summary": "Dark Reading Confidential Episode 23: Cyber insurers share their view of the AI-driven threat landscape and how mounting challenges are putting pressure on both sides of the policy, leaving the current model…",
    "tag": "AI"
   },
   {
