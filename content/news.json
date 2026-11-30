@@ -1,5 +1,5 @@
 {
- "fetched": "2026-11-29 20:32 UTC",
+ "fetched": "2026-11-30 10:32 UTC",
  "status": {
   "LawSites": "ok 1",
   "Artificial Lawyer": "ok 4",
@@ -12,11 +12,38 @@
   "Dark Reading": "ok 4",
   "Lawfare": "ok 0",
   "FTC": "FAILED (HTTPError); kept 0",
-  "The Verge": "ok 4",
+  "The Verge": "ok 3",
   "TechCrunch": "ok 2",
   "Above the Law": "ok 4"
  },
  "items": [
+  {
+   "title": "RuneScape dev discloses breach, warns players to change passwords",
+   "url": "https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach/",
+   "source": "BleepingComputer",
+   "date": "2026-11-30",
+   "ts": "2026-11-30T10:10:14+00:00",
+   "summary": "Jagex, the British video game developer and publisher behind RuneScape and Old School RuneScape, told players that attackers stole their data after breaching its systems.…",
+   "tag": "Cyber"
+  },
+  {
+   "title": "easyDNS data breach exposes customer personal info, AWS keys",
+   "url": "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/",
+   "source": "BleepingComputer",
+   "date": "2026-11-30",
+   "ts": "2026-11-30T08:53:56+00:00",
+   "summary": "Canadian domain name registrar easyDNS says attackers stole some customers' personal information and AWS keys after breaching its AWS account last week.…",
+   "tag": "Cyber"
+  },
+  {
+   "title": "Anthropic: High-Value AI Demands Organisational Change",
+   "url": "https://www.artificiallawyer.com/2026/11/30/anthropic-high-value-ai-demands-organisational-change/",
+   "source": "Artificial Lawyer",
+   "date": "2026-11-30",
+   "ts": "2026-11-30T08:04:06+00:00",
+   "summary": "A new study by Anthropic – which included several law firms and inhouse teams – found that ‘high value deployments’ of AI demand organisational change;...",
+   "tag": "AI"
+  },
   {
    "title": "Cryptographers form review group in the midst of rumors over encryption discoveries",
    "url": "https://cyberscoop.com/cryptography-incident-review-group-ai-encryption-rumors/",
@@ -25,24 +52,6 @@
    "ts": "2026-11-29T18:49:02+00:00",
    "summary": "Cryptography Incident Review Group’s launch follows online speculation about possible AI advances in encryption, though no public evidence has confirmed a practical break.",
    "tag": "AI"
-  },
-  {
-   "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
-   "url": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
-   "source": "BleepingComputer",
-   "date": "2026-11-29",
-   "ts": "2026-11-29T15:16:42+00:00",
-   "summary": "New Balance Japan has announced it suffered a third-party data breach that exposed 3.74 million customer records from its online store.…",
-   "tag": "Cyber"
-  },
-  {
-   "title": "Webz.io launches self-service dark web APIs with free monthly credits",
-   "url": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
-   "source": "BleepingComputer",
-   "date": "2026-11-29",
-   "ts": "2026-11-29T14:20:29+00:00",
-   "summary": "Webz.io has launched five self-service dark web APIs to help security teams uncover breached accounts, stolen session cookies, exposed API keys, and underground discussions about their organizations. The APIs include $5…",
-   "tag": "Cyber"
   },
   {
    "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
@@ -141,15 +150,6 @@
    "date": "2026-11-25",
    "ts": "2026-11-25T18:11:46+00:00",
    "summary": "New York has banned AI chatbot toys for five years as new research from Common Sense Media reveals troubling safety failures, including exposure to inappropriate content and risks to emotional development.",
-   "tag": "AI"
-  },
-  {
-   "title": "Walton Launches ‘Autonomous’ Transaction System",
-   "url": "https://www.artificiallawyer.com/2026/11/25/walton-launches-autonomous-transaction-system/",
-   "source": "Artificial Lawyer",
-   "date": "2026-11-25",
-   "ts": "2026-11-25T12:14:10+00:00",
-   "summary": "New legal AI startup, Walton, has launched what it’s calling an autonomous transaction system, which taps a firm’s past work – along with some human...",
    "tag": "AI"
   },
   {
