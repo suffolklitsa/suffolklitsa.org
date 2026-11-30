@@ -1,10 +1,10 @@
 {
- "fetched": "2026-11-30 10:32 UTC",
+ "fetched": "2026-11-30 20:32 UTC",
  "status": {
   "LawSites": "ok 1",
   "Artificial Lawyer": "ok 4",
   "EFF": "ok 4",
-  "Future of Privacy Forum": "ok 1",
+  "Future of Privacy Forum": "ok 0",
   "The Record": "ok 4",
   "Krebs on Security": "ok 1",
   "CyberScoop": "ok 4",
@@ -12,99 +12,126 @@
   "Dark Reading": "ok 4",
   "Lawfare": "ok 0",
   "FTC": "FAILED (HTTPError); kept 0",
-  "The Verge": "ok 3",
-  "TechCrunch": "ok 2",
+  "The Verge": "ok 4",
+  "TechCrunch": "ok 4",
   "Above the Law": "ok 4"
  },
  "items": [
   {
-   "title": "RuneScape dev discloses breach, warns players to change passwords",
-   "url": "https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach/",
+   "title": "German drugstore dm discloses Bazaarvoice customer data breach",
+   "url": "https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/",
    "source": "BleepingComputer",
    "date": "2026-11-30",
-   "ts": "2026-11-30T10:10:14+00:00",
-   "summary": "Jagex, the British video game developer and publisher behind RuneScape and Old School RuneScape, told players that attackers stole their data after breaching its systems.…",
+   "ts": "2026-11-30T20:18:59+00:00",
+   "summary": "German drugstore retailer dm informed customers that their personal information were exposed in a data breach at Bazaarvoice, a third-party service it uses to collect and manage product reviews.…",
    "tag": "Cyber"
   },
   {
-   "title": "easyDNS data breach exposes customer personal info, AWS keys",
-   "url": "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/",
+   "title": "OpenAI countersues Apple for allegedly stealing trade secrets",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
+   "source": "The Verge",
+   "date": "2026-11-30",
+   "ts": "2026-11-30T19:14:07+00:00",
+   "summary": "Apple sued OpenAI for allegedly stealing trade secrets a few months ago, and now OpenAI has responded, claiming that Apple stole confidential information through a former OpenAI employee. In the countersuit filed in…",
+   "tag": "AI"
+  },
+  {
+   "title": "Anthropic announces six-week delay for latest frontier model to address security",
+   "url": "https://cyberscoop.com/anthropic-delays-frontier-ai-model-safety-safeguards/",
+   "source": "CyberScoop",
+   "date": "2026-11-30",
+   "ts": "2026-11-30T18:35:27+00:00",
+   "summary": "The delay gives researchers time to develop new protections, with CEO Dario Amodei said he could delay it further “if we are not satisfied with our safety and security progress by January.”",
+   "tag": "AI"
+  },
+  {
+   "title": "Four Things a Bill Prohibiting Weaponized Police Drones and Robots Must Do",
+   "url": "https://www.eff.org/deeplinks/2026/11/four-things-bill-prohibiting-weaponized-police-drones-and-robots-must-do",
+   "source": "EFF",
+   "date": "2026-11-30",
+   "ts": "2026-11-30T18:20:25+00:00",
+   "summary": "Recently, the issue of “killer robots” in warfare took center stage at the United Nations’ Conference on Certain Conventional Weapons. Experts warned that there are few regulations in place on autonomous weapon…",
+   "tag": "Privacy"
+  },
+  {
+   "title": "So You’ve Heard About Flock. Now What? 🤔",
+   "url": "https://www.eff.org/deeplinks/2026/11/so-youve-heard-about-flock-now-what",
+   "source": "EFF",
+   "date": "2026-11-30",
+   "ts": "2026-11-30T18:19:13+00:00",
+   "summary": "Automated license plate readers (ALPRs) are quietly turning public roads into surveillance checkpoints. Every passing car gets photographed, logged, and stored in order to build a record of where the driving public goes…",
+   "tag": "Privacy"
+  },
+  {
+   "title": "Legal Ethics Roundup: Martin Loses Ethics Bid, DOJ Corruption Prosecutions In Peril, AI Hallucination = Lawyer Suspension, Creative Court Filings, Alito v. Raskin, CA Lawyer…",
+   "url": "https://abovethelaw.com/2026/11/legal-ethics-roundup-martin-loses-ethics-bid-doj-corruption-prosecutions-in-peril-ai-hallucination-lawyer-suspension-creative-court-filings-alito-v-raskin-ca-lawyer-misconduct-surge-mor/",
+   "source": "Above the Law",
+   "date": "2026-11-30",
+   "ts": "2026-11-30T17:59:00+00:00",
+   "summary": "Your tour of all things related to lawyer and judicial ethics, with University of Houston law professor Renee Knake Jefferson.",
+   "tag": "AI"
+  },
+  {
+   "title": "College Board says ‘sophisticated AI tools’ used to breach user accounts",
+   "url": "https://therecord.media/cyberattack-college-board-ai",
+   "source": "The Record",
+   "date": "2026-11-30",
+   "ts": "2026-11-30T16:45:00+00:00",
+   "summary": "The nonprofit behind the SAT and AP exams suffered a cyberattack involving hackers using “sophisticated AI tools.”",
+   "tag": "AI"
+  },
+  {
+   "title": "Google backtracks on controversial AI training policy",
+   "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+   "source": "TechCrunch",
+   "date": "2026-11-30",
+   "ts": "2026-11-30T16:44:41+00:00",
+   "summary": "The reversal follows criticism from consumer advocates and a law firm's investigation into Google's AI training practices.",
+   "tag": "AI"
+  },
+  {
+   "title": "Hackers exploit critical WordPress WP Rocket flaw to breach sites",
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/",
    "source": "BleepingComputer",
    "date": "2026-11-30",
-   "ts": "2026-11-30T08:53:56+00:00",
-   "summary": "Canadian domain name registrar easyDNS says attackers stole some customers' personal information and AWS keys after breaching its AWS account last week.…",
+   "ts": "2026-11-30T16:20:14+00:00",
+   "summary": "Hackers are actively exploiting a critical flaw, tracked as CVE-2026-125812, in the WP Rocket caching plugin that allows executing arbitrary PHP code on WordPress sites.…",
    "tag": "Cyber"
   },
   {
-   "title": "Anthropic: High-Value AI Demands Organisational Change",
-   "url": "https://www.artificiallawyer.com/2026/11/30/anthropic-high-value-ai-demands-organisational-change/",
+   "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
+   "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+   "source": "TechCrunch",
+   "date": "2026-11-30",
+   "ts": "2026-11-30T15:59:45+00:00",
+   "summary": "Anthropic has delayed pretraining its next model six weeks, but critics say the company's lobbying and leaked draft bill tell a different story.",
+   "tag": "AI"
+  },
+  {
+   "title": "Kazakh education platform has 2nd cyberattack, this time aimed at students",
+   "url": "https://therecord.media/kazakhstan-bilimclass-second-breach",
+   "source": "The Record",
+   "date": "2026-11-30",
+   "ts": "2026-11-30T15:55:00+00:00",
+   "summary": "The widely used Kazakh education software BilimClass suffered a breach over the weekend that briefly prompted a shutdown.",
+   "tag": "Cyber"
+  },
+  {
+   "title": "Now Jensen Huang says Nvidia will get tough on AI export controls",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance",
+   "source": "The Verge",
+   "date": "2026-11-30",
+   "ts": "2026-11-30T15:06:45+00:00",
+   "summary": "Nvidia CEO Jensen Huang has announced plans for the company to \"enhance\" the compliance, training, and operations processes that are supposed to stop banned countries from getting access to its most advanced AI chips.…",
+   "tag": "AI"
+  },
+  {
+   "title": "AWS Quick for Legal + Thomson Reuters Interview",
+   "url": "https://www.artificiallawyer.com/2026/11/30/aws-quick-for-legal-thomson-reuters-interview/",
    "source": "Artificial Lawyer",
    "date": "2026-11-30",
-   "ts": "2026-11-30T08:04:06+00:00",
-   "summary": "A new study by Anthropic – which included several law firms and inhouse teams – found that ‘high value deployments’ of AI demand organisational change;...",
-   "tag": "AI"
-  },
-  {
-   "title": "Cryptographers form review group in the midst of rumors over encryption discoveries",
-   "url": "https://cyberscoop.com/cryptography-incident-review-group-ai-encryption-rumors/",
-   "source": "CyberScoop",
-   "date": "2026-11-29",
-   "ts": "2026-11-29T18:49:02+00:00",
-   "summary": "Cryptography Incident Review Group’s launch follows online speculation about possible AI advances in encryption, though no public evidence has confirmed a practical break.",
-   "tag": "AI"
-  },
-  {
-   "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
-   "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
-   "source": "TechCrunch",
-   "date": "2026-11-28",
-   "ts": "2026-11-28T17:46:47+00:00",
-   "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
-   "tag": "AI"
-  },
-  {
-   "title": "Japan’s education ministry discloses breach of government procurement system",
-   "url": "https://therecord.media/japan-education-ministry-cyberattack",
-   "source": "The Record",
-   "date": "2026-11-27",
-   "ts": "2026-11-27T14:15:00+00:00",
-   "summary": "Japan’s education ministry disclosed earlier this week that hackers breached its government procurement system, potentially exposing records containing business information and email addresses.",
-   "tag": "Cyber"
-  },
-  {
-   "title": "Software giant SAP confirms cyber incident amid reports of source code breach",
-   "url": "https://therecord.media/sap-germany-cyberattack-github",
-   "source": "The Record",
-   "date": "2026-11-27",
-   "ts": "2026-11-27T13:15:00+00:00",
-   "summary": "German software giant SAP confirmed a cybersecurity incident following reports that hackers infiltrated its software development infrastructure, potentially gaining access to the company’s source code.",
-   "tag": "Cyber"
-  },
-  {
-   "title": "Rad Gifts That Fund the Fight: EFF's Holiday Merch Guide for 2026",
-   "url": "https://www.eff.org/deeplinks/2026/11/rad-gifts-fund-fight-effs-holiday-merch-guide-2026",
-   "source": "EFF",
-   "date": "2026-11-27",
-   "ts": "2026-11-27T08:00:01+00:00",
-   "summary": "EFF supporters are why our lawyers can sue the government when it spies on you and chills your free speech. EFF members make it possible for our technologists to build the tools to protect privacy on the streets and…",
-   "tag": "Privacy"
-  },
-  {
-   "title": "Android app developers will soon have to share their address publicly",
-   "url": "https://www.theverge.com/tech/1043228/android-play-store-google-developer-address-eu",
-   "source": "The Verge",
-   "date": "2026-11-26",
-   "ts": "2026-11-26T18:19:32+00:00",
-   "summary": "Independent Android app developers are worried about their privacy after Google announced that from next year many of them will be required to share a phone number and address publicly. The policy change is intended to…",
-   "tag": "Privacy"
-  },
-  {
-   "title": "42 state AGs are trying to stop Character.AI from selling users’ chats",
-   "url": "https://www.theverge.com/policy/1042620/character-ai-sale-state-ags-block-selling-users-chats",
-   "source": "The Verge",
-   "date": "2026-11-26",
-   "ts": "2026-11-26T09:54:40+00:00",
-   "summary": "A coalition of 42 state attorneys general is trying to prevent Character.AI from selling off user data as it navigates Chapter 11 bankruptcy proceedings. In a deluge of nearly identical press releases, the various AGs…",
+   "ts": "2026-11-30T12:07:01+00:00",
+   "summary": "Amazon’s AWS is launching an AI workspace built for specific industries, including legal, via its Quick platform for enterprise, which includes connectors to many legal...",
    "tag": "AI"
   },
   {
@@ -126,30 +153,12 @@
    "tag": "AI"
   },
   {
-   "title": "The 2027 Law Firm Pulse Report: An In-House View",
-   "url": "https://abovethelaw.com/2026/11/the-2027-law-firm-pulse-report-an-in-house-view/",
-   "source": "Above the Law",
+   "title": "Cyber Insurers See New Divide: AI Defense 'Haves' & 'Have Nots'",
+   "url": "https://www.darkreading.com/cybersecurity-operations/cyber-insurers-see-new-ai-divide",
+   "source": "Dark Reading",
    "date": "2026-11-25",
-   "ts": "2026-11-25T18:47:00+00:00",
-   "summary": "[Sponsored] 750 legal leaders at $1B+ companies weigh in on law firm rates, AI adoption, and the growth of insourcing.",
-   "tag": "AI"
-  },
-  {
-   "title": "🎩 Tech Monopolies Make Outages Worse | EFFector 38.21",
-   "url": "https://www.eff.org/deeplinks/2026/11/tech-monopolies-make-outages-worse-effector-3820",
-   "source": "EFF",
-   "date": "2026-11-25",
-   "ts": "2026-11-25T18:26:19+00:00",
-   "summary": "Service outages, like the ones we've seen take down everything from airlines to email, seem to be coming faster than ever. Their specific causes might be different, but these wide-scale service disruptions share one…",
-   "tag": "Privacy"
-  },
-  {
-   "title": "Want to buy your kid an AI toy this Christmas? Not in New York",
-   "url": "https://techcrunch.com/2026/11/25/want-to-buy-your-kid-an-ai-toy-this-christmas-not-in-new-york/",
-   "source": "TechCrunch",
-   "date": "2026-11-25",
-   "ts": "2026-11-25T18:11:46+00:00",
-   "summary": "New York has banned AI chatbot toys for five years as new research from Common Sense Media reveals troubling safety failures, including exposure to inappropriate content and risks to emotional development.",
+   "ts": "2026-11-25T15:00:00+00:00",
+   "summary": "Dark Reading Confidential Episode 23: Cyber insurers share their view of the AI-driven threat landscape and how mounting challenges are putting pressure on both sides of the policy, leaving the current model…",
    "tag": "AI"
   },
   {
@@ -169,15 +178,6 @@
    "ts": "2026-11-21T00:36:39+00:00",
    "summary": "The chief technology officer and co-founder of ransomwarehelp.com, a six year old Florida business that claimed to use \"advanced cryptographic tools\" to restore data locked by ransomware, has been charged with wire…",
    "tag": "Cyber"
-  },
-  {
-   "title": "New FPF Infographic Examines Key Privacy Concerns and Barriers to AgeTech Adoption Among Older Adults",
-   "url": "https://fpf.org/press-releases/new-fpf-infographic-examines-key-privacy-concerns-and-barriers-to-agetech-adoption-among-older-adults/",
-   "source": "Future of Privacy Forum",
-   "date": "2026-11-20",
-   "ts": "2026-11-20T13:10:00+00:00",
-   "summary": "WASHINGTON, D.C. – The Future of Privacy Forum (FPF), a global non-profit focused on data protection, AI, and emerging technologies, today released a new infographic analyzing key privacy and data governance…",
-   "tag": "AI"
   }
  ]
 }
