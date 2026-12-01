@@ -1,11 +1,11 @@
 {
- "fetched": "2026-12-01 05:32 ET",
+ "fetched": "2026-12-01 15:32 ET",
  "status": {
   "coalition": "ok 74",
   "luma:cal-Slf1iP6ecIGwbim": "ok 3",
   "luma:cal-emQFVlpgfBmiF0S": "ok 1",
   "bba": "ok 1",
-  "berkman": "ok 1"
+  "berkman": "ok 2"
  },
  "events": [
   {
@@ -70,9 +70,22 @@
    "source_key": "coalition"
   },
   {
+   "date": "2026-12-14",
+   "time": "12:20pm",
+   "name": "Thinking Like a Rogue Agent",
+   "host": "Berkman Klein Center, Harvard",
+   "venue": "Harvard, Cambridge and on Zoom",
+   "cost": "Free",
+   "url": "https://cyber.harvard.edu/events/thinking-rogue-agent",
+   "source": "berkman",
+   "tier": "boston",
+   "note": "Why do agents go rogue, and can we understand where they might go and how to catch them?",
+   "source_key": "berkman"
+  },
+  {
    "date": "2026-12-18",
    "time": "10am–9pm",
-   "name": "Cursor Hackathon Vienna",
+   "name": "Grok Build Hackathon Vienna",
    "host": "Mass AI Coalition",
    "venue": "Wien",
    "cost": "Free, approval required",

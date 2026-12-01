@@ -1,7 +1,7 @@
 {
- "fetched": "2026-12-01 10:32 UTC",
+ "fetched": "2026-12-01 20:32 UTC",
  "status": {
-  "LawSites": "ok 2",
+  "LawSites": "ok 3",
   "Artificial Lawyer": "ok 4",
   "EFF": "ok 4",
   "Future of Privacy Forum": "ok 0",
@@ -10,13 +10,121 @@
   "CyberScoop": "ok 4",
   "BleepingComputer": "ok 4",
   "Dark Reading": "ok 4",
-  "Lawfare": "ok 0",
+  "Lawfare": "ok 1",
   "FTC": "FAILED (HTTPError); kept 0",
   "The Verge": "ok 4",
   "TechCrunch": "ok 4",
   "Above the Law": "ok 4"
  },
  "items": [
+  {
+   "title": "Russia’s VK sneaks back onto App Store disguised as an app for dog owners",
+   "url": "https://therecord.media/vkontakte-sneaks-back-onto-app-store-dog-owner-app",
+   "source": "The Record",
+   "date": "2026-12-01",
+   "ts": "2026-12-01T19:30:00+00:00",
+   "summary": "VKontakte, often described as Russia’s equivalent of Facebook, returned to the App Store disguised as an app for dog owners. The company called it the “biggest update yet.”",
+   "tag": "Cyber"
+  },
+  {
+   "title": "Italian security firm fined for alleged secret tracking of workers’ geolocations",
+   "url": "https://therecord.media/securitalia-italy-security-company-fined-tracking-workers",
+   "source": "The Record",
+   "date": "2026-12-01",
+   "ts": "2026-12-01T19:25:00+00:00",
+   "summary": "Italy's Privacy Guarantor said security provider Sicuritalia broke worker protection laws by automatically detecting their geographic location every two minutes without proper disclosure.",
+   "tag": "Privacy"
+  },
+  {
+   "title": "Canada says AI-driven attack breached its export permit system",
+   "url": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/",
+   "source": "BleepingComputer",
+   "date": "2026-12-01",
+   "ts": "2026-12-01T18:07:57+00:00",
+   "summary": "Canada's federal government took its New Export Controls Online (NEXCOL) system offline after hackers breached it using AI-powered tools.…",
+   "tag": "AI"
+  },
+  {
+   "title": "US judge admonishes lawyer who ‘almost entirely depended’ on real-time AI use in court",
+   "url": "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/",
+   "source": "TechCrunch",
+   "date": "2026-12-01",
+   "ts": "2026-12-01T17:15:52+00:00",
+   "summary": "Even after the judge called him out, the lawyer continued using AI to answer questions for the rest of the hearing.",
+   "tag": "AI"
+  },
+  {
+   "title": "Bipartisan lawmakers press ID verification companies on Nexus breach",
+   "url": "https://cyberscoop.com/bipartisan-lawmakers-press-id-verification-companies-on-nexus-breach/",
+   "source": "CyberScoop",
+   "date": "2026-12-01",
+   "ts": "2026-12-01T16:58:35+00:00",
+   "summary": "Five identity verification companies, including CLEAR and ID.me, face questions about how they collect, share and protect Americans' data.",
+   "tag": "Cyber"
+  },
+  {
+   "title": "Google lets users opt out of AI training on Search activity without disabling Search history",
+   "url": "https://www.bleepingcomputer.com/news/google/google-lets-users-opt-out-of-ai-training-on-search-activity-without-disabling-search-history/",
+   "source": "BleepingComputer",
+   "date": "2026-12-01",
+   "ts": "2026-12-01T16:10:33+00:00",
+   "summary": "Google is rolling out a new privacy setting that lets you stop your Search activity from being used to train its generative AI models without having to turn off Search history entirely.…",
+   "tag": "AI"
+  },
+  {
+   "title": "Privacy's Defenders Podcast: Privacy's Relay Race",
+   "url": "https://www.eff.org/deeplinks/2026/11/privacys-defenders-podcast-privacys-relay-race",
+   "source": "EFF",
+   "date": "2026-12-01",
+   "ts": "2026-12-01T16:00:36+00:00",
+   "summary": "After 9/11, the FBI turned National Security Letters – a tool previously used sparingly to track spies – into a massive, secret program without judicial oversight. Companies receiving NSLs were ordered to produce…",
+   "tag": "Privacy"
+  },
+  {
+   "title": "Which Biglaw Firms Are Winning The Weil Diaspora? An Updated Scorecard",
+   "url": "https://abovethelaw.com/2026/11/mapping-the-weil-diaspora-one-partner-at-a-time/",
+   "source": "Above the Law",
+   "date": "2026-12-01",
+   "ts": "2026-12-01T15:45:54+00:00",
+   "summary": "Tracking where 226 Weil partners (and counting!) will be taking their legal talents as the firm winds down operations.",
+   "tag": "Privacy"
+  },
+  {
+   "title": "Health Systems Are Facing Legal Challenges In Training AI Models",
+   "url": "https://medcitynews.com/2026/11/health-systems-are-facing-legal-challenges-in-training-ai-models/",
+   "source": "Above the Law",
+   "date": "2026-12-01",
+   "ts": "2026-12-01T15:03:00+00:00",
+   "summary": "Multiple lawsuits raise patient consent and privacy issues if recorded conversations are shared with outside entities.",
+   "tag": "AI"
+  },
+  {
+   "title": "Scaling Laws: Covering AI: How Journalists Contribute to Accountability",
+   "url": "https://www.lawfaremedia.org/article/scaling-laws--covering-ai--how-journalists-contribute-to-accountability",
+   "source": "Lawfare",
+   "date": "2026-12-01",
+   "ts": "2026-12-01T15:00:05+00:00",
+   "summary": "Jared Perlo of NBC News and Rocket Drew of The Information join Kevin Frazier, Director of the AI Innovation and Law Program, for a conversation on covering frontier AI. The two have been on the AI beat for years and…",
+   "tag": "AI"
+  },
+  {
+   "title": "FBI’s Countershift cyber campaign focuses on thwarting attackers’ use of AI tools",
+   "url": "https://cyberscoop.com/fbi-countershift-cyber-campaign-artex-ai/",
+   "source": "CyberScoop",
+   "date": "2026-12-01",
+   "ts": "2026-12-01T14:53:36+00:00",
+   "summary": "A new 90-day FBI campaign addresses how quickly attackers can take control of computer networks with tools like ARTEX.",
+   "tag": "AI"
+  },
+  {
+   "title": "In UChicago’s AI Lab this Term, Students Won’t Just Build A Product, They’ll Launch A Startup",
+   "url": "https://www.lawnext.com/2026/12/in-uchicagos-ai-lab-this-term-students-wont-just-build-a-product-theyll-launch-a-startup.html",
+   "source": "LawSites",
+   "date": "2026-12-01",
+   "ts": "2026-12-01T14:07:16+00:00",
+   "summary": "Last year, I wrote about how students in the University of Chicago Law School’s inaugural AI Lab developed and launched LeaseChat, a free AI tool designed to help renters across the United States analyze their leases…",
+   "tag": "AI"
+  },
   {
    "title": "Can the Battle for Centrality Ever Be Won?",
    "url": "https://www.artificiallawyer.com/2026/12/01/can-the-battle-for-centrality-ever-be-won/",
@@ -25,24 +133,6 @@
    "ts": "2026-12-01T09:56:29+00:00",
    "summary": "The legal AI battle for centrality – to own a lawyer’s workspace – is growing ever more intense. It’s become a maelstrom of providers, a...",
    "tag": "AI"
-  },
-  {
-   "title": "Azerbaijani civil society figures targeted with novel Windows malware made for spying",
-   "url": "https://therecord.media/azerbaijan-civil-society-windows-malware-spyware-capabilities",
-   "source": "The Record",
-   "date": "2026-12-01",
-   "ts": "2026-12-01T09:00:00+00:00",
-   "summary": "A coalition of digital freedom organizations said two spouses of Azerbaijani political prisoners and other figures were spearphished with the goal of spreading Windows- based malware.",
-   "tag": "Cyber"
-  },
-  {
-   "title": "Apparent Azerbaijan government-linked hackers target political prisoners’ spouses, think tank with malware",
-   "url": "https://cyberscoop.com/azerbaijani-hackers-protopterus-malware-political-prisoners/",
-   "source": "CyberScoop",
-   "date": "2026-12-01",
-   "ts": "2026-12-01T09:00:00+00:00",
-   "summary": "Researchers said that what stood out about the targeting is the “extreme cruelty” of appealing to wives of imprisoned husbands.",
-   "tag": "Cyber"
   },
   {
    "title": "🔌 Get Amped⚡ Your Donation Gets a Free Match!",
@@ -63,24 +153,6 @@
    "tag": "AI"
   },
   {
-   "title": "Anthropic’s quantum research is a reason to pay attention, not a reason to worry",
-   "url": "https://cyberscoop.com/anthropic-claude-post-quantum-encryption-research/",
-   "source": "CyberScoop",
-   "date": "2026-12-01",
-   "ts": "2026-12-01T01:29:32+00:00",
-   "summary": "The AI company’s quantum research weakens the math behind two encryption standards only slightly, and the company says there is no real-world risk to today's security.",
-   "tag": "AI"
-  },
-  {
-   "title": "Cyberattack on British government was AI-enabled, Prime Minister says",
-   "url": "https://therecord.media/cyberattack-on-dwp-was-AI-enabled-says-PM",
-   "source": "The Record",
-   "date": "2026-12-01",
-   "ts": "2026-12-01T00:00:00+00:00",
-   "summary": "British Prime Minister Andy Burnham told a parliamentary committee Monday that a cyberattack which hit the Department for Work and Pensions last week was enabled by artificial intelligence.",
-   "tag": "AI"
-  },
-  {
    "title": "Amazon Becomes the Fifth Tech Giant to Target Legal — Along With the Productivity Tools Lawyers Use Every Day",
    "url": "https://www.lawnext.com/2026/11/amazon-becomes-the-fifth-tech-giant-to-target-legal-along-with-the-productivity-tools-lawyers-use-every-day.html",
    "source": "LawSites",
@@ -88,33 +160,6 @@
    "ts": "2026-11-30T22:11:42+00:00",
    "summary": "Amazon Web Services today became the fifth major technology company in less than seven months to launch an AI offering for the legal market, introducing legal-specific agents, skills and integrations for its AWS Quick…",
    "tag": "AI"
-  },
-  {
-   "title": "Turnitin confirms student data exposed in education platform breach",
-   "url": "https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/",
-   "source": "BleepingComputer",
-   "date": "2026-11-30",
-   "ts": "2026-11-30T21:26:26+00:00",
-   "summary": "Education technology company Turnitin has issued an update on last week's cyberattack, confirming that threat actors gained unauthorized access to certain systems between October 1 and November 23.…",
-   "tag": "Cyber"
-  },
-  {
-   "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
-   "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
-   "source": "TechCrunch",
-   "date": "2026-11-30",
-   "ts": "2026-11-30T21:17:40+00:00",
-   "summary": "A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or enforcement.",
-   "tag": "AI"
-  },
-  {
-   "title": "German drugstore dm discloses Bazaarvoice customer data breach",
-   "url": "https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/",
-   "source": "BleepingComputer",
-   "date": "2026-11-30",
-   "ts": "2026-11-30T20:18:59+00:00",
-   "summary": "German drugstore retailer dm informed customers that their personal information were exposed in a data breach at Bazaarvoice, a third-party service it uses to collect and manage product reviews.…",
-   "tag": "Cyber"
   },
   {
    "title": "OpenAI countersues Apple for allegedly stealing trade secrets",
@@ -126,42 +171,6 @@
    "tag": "AI"
   },
   {
-   "title": "Four Things a Bill Prohibiting Weaponized Police Drones and Robots Must Do",
-   "url": "https://www.eff.org/deeplinks/2026/11/four-things-bill-prohibiting-weaponized-police-drones-and-robots-must-do",
-   "source": "EFF",
-   "date": "2026-11-30",
-   "ts": "2026-11-30T18:20:25+00:00",
-   "summary": "Recently, the issue of “killer robots” in warfare took center stage at the United Nations’ Conference on Certain Conventional Weapons. Experts warned that there are few regulations in place on autonomous weapon…",
-   "tag": "Privacy"
-  },
-  {
-   "title": "Legal Ethics Roundup: Martin Loses Ethics Bid, DOJ Corruption Prosecutions In Peril, AI Hallucination = Lawyer Suspension, Creative Court Filings, Alito v. Raskin, CA Lawyer…",
-   "url": "https://abovethelaw.com/2026/11/legal-ethics-roundup-martin-loses-ethics-bid-doj-corruption-prosecutions-in-peril-ai-hallucination-lawyer-suspension-creative-court-filings-alito-v-raskin-ca-lawyer-misconduct-surge-mor/",
-   "source": "Above the Law",
-   "date": "2026-11-30",
-   "ts": "2026-11-30T17:59:00+00:00",
-   "summary": "Your tour of all things related to lawyer and judicial ethics, with University of Houston law professor Renee Knake Jefferson.",
-   "tag": "AI"
-  },
-  {
-   "title": "Google backtracks on controversial AI training policy",
-   "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
-   "source": "TechCrunch",
-   "date": "2026-11-30",
-   "ts": "2026-11-30T16:44:41+00:00",
-   "summary": "The reversal follows criticism from consumer advocates and a law firm's investigation into Google's AI training practices.",
-   "tag": "AI"
-  },
-  {
-   "title": "Now Jensen Huang says Nvidia will get tough on AI export controls",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance",
-   "source": "The Verge",
-   "date": "2026-11-30",
-   "ts": "2026-11-30T15:06:45+00:00",
-   "summary": "Nvidia CEO Jensen Huang has announced plans for the company to \"enhance\" the compliance, training, and operations processes that are supposed to stop banned countries from getting access to its most advanced AI chips.…",
-   "tag": "AI"
-  },
-  {
    "title": "Cyprus Becomes Espionage Target for Iranian Hackers",
    "url": "https://www.darkreading.com/cyberattacks-data-breaches/cyprus-espionage-target-iranian-hackers",
    "source": "Dark Reading",
@@ -169,15 +178,6 @@
    "ts": "2026-11-26T08:00:00+00:00",
    "summary": "A previously undocumented Iranian threat group called \"Volant Manticore\" is targeting Cypriot organizations as part of an intelligence-gathering effort for Tehran.",
    "tag": "Cyber"
-  },
-  {
-   "title": "Cyber Insurers See New Divide: AI Defense 'Haves' & 'Have Nots'",
-   "url": "https://www.darkreading.com/cybersecurity-operations/cyber-insurers-see-new-ai-divide",
-   "source": "Dark Reading",
-   "date": "2026-11-25",
-   "ts": "2026-11-25T15:00:00+00:00",
-   "summary": "Dark Reading Confidential Episode 23: Cyber insurers share their view of the AI-driven threat landscape and how mounting challenges are putting pressure on both sides of the policy, leaving the current model…",
-   "tag": "AI"
   }
  ]
 }
