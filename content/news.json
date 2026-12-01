@@ -1,12 +1,12 @@
 {
- "fetched": "2026-11-30 20:32 UTC",
+ "fetched": "2026-12-01 10:32 UTC",
  "status": {
-  "LawSites": "ok 1",
+  "LawSites": "ok 2",
   "Artificial Lawyer": "ok 4",
   "EFF": "ok 4",
   "Future of Privacy Forum": "ok 0",
   "The Record": "ok 4",
-  "Krebs on Security": "ok 1",
+  "Krebs on Security": "ok 0",
   "CyberScoop": "ok 4",
   "BleepingComputer": "ok 4",
   "Dark Reading": "ok 4",
@@ -17,6 +17,96 @@
   "Above the Law": "ok 4"
  },
  "items": [
+  {
+   "title": "Can the Battle for Centrality Ever Be Won?",
+   "url": "https://www.artificiallawyer.com/2026/12/01/can-the-battle-for-centrality-ever-be-won/",
+   "source": "Artificial Lawyer",
+   "date": "2026-12-01",
+   "ts": "2026-12-01T09:56:29+00:00",
+   "summary": "The legal AI battle for centrality – to own a lawyer’s workspace – is growing ever more intense. It’s become a maelstrom of providers, a...",
+   "tag": "AI"
+  },
+  {
+   "title": "Azerbaijani civil society figures targeted with novel Windows malware made for spying",
+   "url": "https://therecord.media/azerbaijan-civil-society-windows-malware-spyware-capabilities",
+   "source": "The Record",
+   "date": "2026-12-01",
+   "ts": "2026-12-01T09:00:00+00:00",
+   "summary": "A coalition of digital freedom organizations said two spouses of Azerbaijani political prisoners and other figures were spearphished with the goal of spreading Windows- based malware.",
+   "tag": "Cyber"
+  },
+  {
+   "title": "Apparent Azerbaijan government-linked hackers target political prisoners’ spouses, think tank with malware",
+   "url": "https://cyberscoop.com/azerbaijani-hackers-protopterus-malware-political-prisoners/",
+   "source": "CyberScoop",
+   "date": "2026-12-01",
+   "ts": "2026-12-01T09:00:00+00:00",
+   "summary": "Researchers said that what stood out about the targeting is the “extreme cruelty” of appealing to wives of imprisoned husbands.",
+   "tag": "Cyber"
+  },
+  {
+   "title": "🔌 Get Amped⚡ Your Donation Gets a Free Match!",
+   "url": "https://www.eff.org/deeplinks/2026/11/get-amped-your-donation-gets-free-match",
+   "source": "EFF",
+   "date": "2026-12-01",
+   "ts": "2026-12-01T08:07:05+00:00",
+   "summary": "People used to talk about being “off the grid” and connecting “in cyberspace.” But most parts of our lives connect with technology now, whether that’s education, healthcare, talking to friends, or getting to a new…",
+   "tag": "Cyber"
+  },
+  {
+   "title": "Product Walk Through: Lexical Labs – Tiro Pro",
+   "url": "https://www.artificiallawyer.com/2026/12/01/product-walk-through-lexical-labs-tiro-pro/",
+   "source": "Artificial Lawyer",
+   "date": "2026-12-01",
+   "ts": "2026-12-01T08:04:06+00:00",
+   "summary": "This week’s AL TV Product Walk Through is with Lexical Labs and shows what its new Tiro Pro agentic contract AI platform can do. In...",
+   "tag": "AI"
+  },
+  {
+   "title": "Anthropic’s quantum research is a reason to pay attention, not a reason to worry",
+   "url": "https://cyberscoop.com/anthropic-claude-post-quantum-encryption-research/",
+   "source": "CyberScoop",
+   "date": "2026-12-01",
+   "ts": "2026-12-01T01:29:32+00:00",
+   "summary": "The AI company’s quantum research weakens the math behind two encryption standards only slightly, and the company says there is no real-world risk to today's security.",
+   "tag": "AI"
+  },
+  {
+   "title": "Cyberattack on British government was AI-enabled, Prime Minister says",
+   "url": "https://therecord.media/cyberattack-on-dwp-was-AI-enabled-says-PM",
+   "source": "The Record",
+   "date": "2026-12-01",
+   "ts": "2026-12-01T00:00:00+00:00",
+   "summary": "British Prime Minister Andy Burnham told a parliamentary committee Monday that a cyberattack which hit the Department for Work and Pensions last week was enabled by artificial intelligence.",
+   "tag": "AI"
+  },
+  {
+   "title": "Amazon Becomes the Fifth Tech Giant to Target Legal — Along With the Productivity Tools Lawyers Use Every Day",
+   "url": "https://www.lawnext.com/2026/11/amazon-becomes-the-fifth-tech-giant-to-target-legal-along-with-the-productivity-tools-lawyers-use-every-day.html",
+   "source": "LawSites",
+   "date": "2026-11-30",
+   "ts": "2026-11-30T22:11:42+00:00",
+   "summary": "Amazon Web Services today became the fifth major technology company in less than seven months to launch an AI offering for the legal market, introducing legal-specific agents, skills and integrations for its AWS Quick…",
+   "tag": "AI"
+  },
+  {
+   "title": "Turnitin confirms student data exposed in education platform breach",
+   "url": "https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/",
+   "source": "BleepingComputer",
+   "date": "2026-11-30",
+   "ts": "2026-11-30T21:26:26+00:00",
+   "summary": "Education technology company Turnitin has issued an update on last week's cyberattack, confirming that threat actors gained unauthorized access to certain systems between October 1 and November 23.…",
+   "tag": "Cyber"
+  },
+  {
+   "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
+   "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+   "source": "TechCrunch",
+   "date": "2026-11-30",
+   "ts": "2026-11-30T21:17:40+00:00",
+   "summary": "A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or enforcement.",
+   "tag": "AI"
+  },
   {
    "title": "German drugstore dm discloses Bazaarvoice customer data breach",
    "url": "https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/",
@@ -36,30 +126,12 @@
    "tag": "AI"
   },
   {
-   "title": "Anthropic announces six-week delay for latest frontier model to address security",
-   "url": "https://cyberscoop.com/anthropic-delays-frontier-ai-model-safety-safeguards/",
-   "source": "CyberScoop",
-   "date": "2026-11-30",
-   "ts": "2026-11-30T18:35:27+00:00",
-   "summary": "The delay gives researchers time to develop new protections, with CEO Dario Amodei said he could delay it further “if we are not satisfied with our safety and security progress by January.”",
-   "tag": "AI"
-  },
-  {
    "title": "Four Things a Bill Prohibiting Weaponized Police Drones and Robots Must Do",
    "url": "https://www.eff.org/deeplinks/2026/11/four-things-bill-prohibiting-weaponized-police-drones-and-robots-must-do",
    "source": "EFF",
    "date": "2026-11-30",
    "ts": "2026-11-30T18:20:25+00:00",
    "summary": "Recently, the issue of “killer robots” in warfare took center stage at the United Nations’ Conference on Certain Conventional Weapons. Experts warned that there are few regulations in place on autonomous weapon…",
-   "tag": "Privacy"
-  },
-  {
-   "title": "So You’ve Heard About Flock. Now What? 🤔",
-   "url": "https://www.eff.org/deeplinks/2026/11/so-youve-heard-about-flock-now-what",
-   "source": "EFF",
-   "date": "2026-11-30",
-   "ts": "2026-11-30T18:19:13+00:00",
-   "summary": "Automated license plate readers (ALPRs) are quietly turning public roads into surveillance checkpoints. Every passing car gets photographed, logged, and stored in order to build a record of where the driving public goes…",
    "tag": "Privacy"
   },
   {
@@ -72,15 +144,6 @@
    "tag": "AI"
   },
   {
-   "title": "College Board says ‘sophisticated AI tools’ used to breach user accounts",
-   "url": "https://therecord.media/cyberattack-college-board-ai",
-   "source": "The Record",
-   "date": "2026-11-30",
-   "ts": "2026-11-30T16:45:00+00:00",
-   "summary": "The nonprofit behind the SAT and AP exams suffered a cyberattack involving hackers using “sophisticated AI tools.”",
-   "tag": "AI"
-  },
-  {
    "title": "Google backtracks on controversial AI training policy",
    "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
    "source": "TechCrunch",
@@ -90,48 +153,12 @@
    "tag": "AI"
   },
   {
-   "title": "Hackers exploit critical WordPress WP Rocket flaw to breach sites",
-   "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/",
-   "source": "BleepingComputer",
-   "date": "2026-11-30",
-   "ts": "2026-11-30T16:20:14+00:00",
-   "summary": "Hackers are actively exploiting a critical flaw, tracked as CVE-2026-125812, in the WP Rocket caching plugin that allows executing arbitrary PHP code on WordPress sites.…",
-   "tag": "Cyber"
-  },
-  {
-   "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
-   "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
-   "source": "TechCrunch",
-   "date": "2026-11-30",
-   "ts": "2026-11-30T15:59:45+00:00",
-   "summary": "Anthropic has delayed pretraining its next model six weeks, but critics say the company's lobbying and leaked draft bill tell a different story.",
-   "tag": "AI"
-  },
-  {
-   "title": "Kazakh education platform has 2nd cyberattack, this time aimed at students",
-   "url": "https://therecord.media/kazakhstan-bilimclass-second-breach",
-   "source": "The Record",
-   "date": "2026-11-30",
-   "ts": "2026-11-30T15:55:00+00:00",
-   "summary": "The widely used Kazakh education software BilimClass suffered a breach over the weekend that briefly prompted a shutdown.",
-   "tag": "Cyber"
-  },
-  {
    "title": "Now Jensen Huang says Nvidia will get tough on AI export controls",
    "url": "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance",
    "source": "The Verge",
    "date": "2026-11-30",
    "ts": "2026-11-30T15:06:45+00:00",
    "summary": "Nvidia CEO Jensen Huang has announced plans for the company to \"enhance\" the compliance, training, and operations processes that are supposed to stop banned countries from getting access to its most advanced AI chips.…",
-   "tag": "AI"
-  },
-  {
-   "title": "AWS Quick for Legal + Thomson Reuters Interview",
-   "url": "https://www.artificiallawyer.com/2026/11/30/aws-quick-for-legal-thomson-reuters-interview/",
-   "source": "Artificial Lawyer",
-   "date": "2026-11-30",
-   "ts": "2026-11-30T12:07:01+00:00",
-   "summary": "Amazon’s AWS is launching an AI workspace built for specific industries, including legal, via its Quick platform for enterprise, which includes connectors to many legal...",
    "tag": "AI"
   },
   {
@@ -144,15 +171,6 @@
    "tag": "Cyber"
   },
   {
-   "title": "Biglaw’s AI Shift Is Changing How Legal Work Gets Priced",
-   "url": "https://abovethelaw.com/2026/11/biglaws-ai-shift-is-changing-how-legal-work-gets-priced/",
-   "source": "Above the Law",
-   "date": "2026-11-25",
-   "ts": "2026-11-25T21:00:00+00:00",
-   "summary": "Alternative fee arrangements are gaining ground at the largest of law firms.",
-   "tag": "AI"
-  },
-  {
    "title": "Cyber Insurers See New Divide: AI Defense 'Haves' & 'Have Nots'",
    "url": "https://www.darkreading.com/cybersecurity-operations/cyber-insurers-see-new-ai-divide",
    "source": "Dark Reading",
@@ -160,24 +178,6 @@
    "ts": "2026-11-25T15:00:00+00:00",
    "summary": "Dark Reading Confidential Episode 23: Cyber insurers share their view of the AI-driven threat landscape and how mounting challenges are putting pressure on both sides of the policy, leaving the current model…",
    "tag": "AI"
-  },
-  {
-   "title": "Startup Alley Gets A Shake-Up for 2027, As Applications Open for ABA TECHSHOW’s Annual Pitch Competition",
-   "url": "https://www.lawnext.com/2026/11/startup-alley-gets-a-shake-up-for-2027-as-applications-open-for-aba-techshows-annual-pitch-competition.html",
-   "source": "LawSites",
-   "date": "2026-11-24",
-   "ts": "2026-11-24T14:36:11+00:00",
-   "summary": "Applications are now open for a spot in the 11th annual Startup Alley at ABA TECHSHOW, a competition that has helped catapult the success of a long list of legal technology startups and that is the featured opening…",
-   "tag": "Legal tech"
-  },
-  {
-   "title": "CTO of ‘RansomwareHelp’ Indicted for Wire Fraud",
-   "url": "https://krebsonsecurity.com/2026/11/cto-of-ransomwarehelp-indicted-for-wire-fraud/",
-   "source": "Krebs on Security",
-   "date": "2026-11-21",
-   "ts": "2026-11-21T00:36:39+00:00",
-   "summary": "The chief technology officer and co-founder of ransomwarehelp.com, a six year old Florida business that claimed to use \"advanced cryptographic tools\" to restore data locked by ransomware, has been charged with wire…",
-   "tag": "Cyber"
   }
  ]
 }
