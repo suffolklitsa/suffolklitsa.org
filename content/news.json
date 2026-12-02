@@ -1,7 +1,7 @@
 {
- "fetched": "2026-12-01 20:32 UTC",
+ "fetched": "2026-12-02 10:32 UTC",
  "status": {
-  "LawSites": "ok 3",
+  "LawSites": "ok 4",
   "Artificial Lawyer": "ok 4",
   "EFF": "ok 4",
   "Future of Privacy Forum": "ok 0",
@@ -12,11 +12,83 @@
   "Dark Reading": "ok 4",
   "Lawfare": "ok 1",
   "FTC": "FAILED (HTTPError); kept 0",
-  "The Verge": "ok 4",
+  "The Verge": "ok 3",
   "TechCrunch": "ok 4",
   "Above the Law": "ok 4"
  },
  "items": [
+  {
+   "title": "Google upgrades Android security and scam protection features",
+   "url": "https://www.bleepingcomputer.com/news/google/google-upgrades-android-security-and-scam-protection-features/",
+   "source": "BleepingComputer",
+   "date": "2026-12-02",
+   "ts": "2026-12-02T08:54:02+00:00",
+   "summary": "Google has announced new Android security and privacy improvements to protect users against online scams, suspicious calls, and social engineering attacks.…",
+   "tag": "Privacy"
+  },
+  {
+   "title": "Legora’s Kyle Poe: AI’s Impact on the Business of Law",
+   "url": "https://www.artificiallawyer.com/2026/12/02/legoras-kyle-poe-ais-impact-on-the-business-of-law/",
+   "source": "Artificial Lawyer",
+   "date": "2026-12-02",
+   "ts": "2026-12-02T08:42:14+00:00",
+   "summary": "Artificial Lawyer spoke to Kyle Poe, VP Legal Innovation at Legora, about how AI is changing the business of law, and the fast-growing company’s part...",
+   "tag": "AI"
+  },
+  {
+   "title": "Your Contract Has Three Authors Who Have Never Met",
+   "url": "https://www.artificiallawyer.com/2026/12/02/your-contract-has-three-authors-who-have-never-met/",
+   "source": "Artificial Lawyer",
+   "date": "2026-12-02",
+   "ts": "2026-12-02T07:41:30+00:00",
+   "summary": "By Suzanna O’Donohue, VP of Corporate Legal Sales, LexisNexis. One of the most interesting parts of my job is hearing firsthand from in-house legal teams...",
+   "tag": "Legal tech"
+  },
+  {
+   "title": "AI Is Making Cyberattacks Faster. Can Your Law Firm Keep Up?",
+   "url": "https://abovethelaw.com/2026/12/ai-is-making-cyberattacks-faster-can-your-law-firm-keep-up/",
+   "source": "Above the Law",
+   "date": "2026-12-01",
+   "ts": "2026-12-01T21:44:00+00:00",
+   "summary": "The encouraging news is that defending against AI-powered cyberattacks does not necessarily require an entirely new cybersecurity strategy.",
+   "tag": "AI"
+  },
+  {
+   "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
+   "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
+   "source": "TechCrunch",
+   "date": "2026-12-01",
+   "ts": "2026-12-01T21:21:29+00:00",
+   "summary": "Forty-two state attorneys general are trying to block Character.AI's data sales deal, arguing that the buyer would not be obligated to honor the chatbot's privacy policy.",
+   "tag": "AI"
+  },
+  {
+   "title": "AI hacking frameworks are speeding up cyberattacks in every corner of the world",
+   "url": "https://cyberscoop.com/cisa-guide-agentic-offensive-frameworks-ai-cyberattacks/",
+   "source": "CyberScoop",
+   "date": "2026-12-01",
+   "ts": "2026-12-01T21:13:17+00:00",
+   "summary": "CISA's guide lands alongside similar alerts from Switzerland, Italy and Germany, each describing familiar attacks that now move faster and reach further.",
+   "tag": "AI"
+  },
+  {
+   "title": "On LawNext: Ed Walters on Clio’s AI Bet — ‘Across Every Dimension, It Worked’",
+   "url": "https://www.lawnext.com/2026/12/on-lawnext-ed-walters-on-clios-ai-bet-across-every-dimension-it-worked.html",
+   "source": "LawSites",
+   "date": "2026-12-01",
+   "ts": "2026-12-01T20:40:00+00:00",
+   "summary": "Eleven months after Clio and vLex combined, Ed Walters says the strategy behind the deal has paid off beyond what he expected. “Man, across every dimension, it worked,” Walters tells host Bob Ambrogi in this episode of…",
+   "tag": "AI"
+  },
+  {
+   "title": "A New Tactic for Copyright Trolls Emerges",
+   "url": "https://www.eff.org/deeplinks/2026/12/new-tactic-copyright-trolls-emerges",
+   "source": "EFF",
+   "date": "2026-12-01",
+   "ts": "2026-12-01T20:39:48+00:00",
+   "summary": "It's already trivially easy to use copyright to censor critical speech. Copyright claims, either under the DMCA or through company policies like YouTube’s ContentID, provide a shortcut way to remove any content—true…",
+   "tag": "IP"
+  },
   {
    "title": "Russia’s VK sneaks back onto App Store disguised as an app for dog owners",
    "url": "https://therecord.media/vkontakte-sneaks-back-onto-app-store-dog-owner-app",
@@ -63,15 +135,6 @@
    "tag": "Cyber"
   },
   {
-   "title": "Google lets users opt out of AI training on Search activity without disabling Search history",
-   "url": "https://www.bleepingcomputer.com/news/google/google-lets-users-opt-out-of-ai-training-on-search-activity-without-disabling-search-history/",
-   "source": "BleepingComputer",
-   "date": "2026-12-01",
-   "ts": "2026-12-01T16:10:33+00:00",
-   "summary": "Google is rolling out a new privacy setting that lets you stop your Search activity from being used to train its generative AI models without having to turn off Search history entirely.…",
-   "tag": "AI"
-  },
-  {
    "title": "Privacy's Defenders Podcast: Privacy's Relay Race",
    "url": "https://www.eff.org/deeplinks/2026/11/privacys-defenders-podcast-privacys-relay-race",
    "source": "EFF",
@@ -90,75 +153,12 @@
    "tag": "Privacy"
   },
   {
-   "title": "Health Systems Are Facing Legal Challenges In Training AI Models",
-   "url": "https://medcitynews.com/2026/11/health-systems-are-facing-legal-challenges-in-training-ai-models/",
-   "source": "Above the Law",
-   "date": "2026-12-01",
-   "ts": "2026-12-01T15:03:00+00:00",
-   "summary": "Multiple lawsuits raise patient consent and privacy issues if recorded conversations are shared with outside entities.",
-   "tag": "AI"
-  },
-  {
    "title": "Scaling Laws: Covering AI: How Journalists Contribute to Accountability",
    "url": "https://www.lawfaremedia.org/article/scaling-laws--covering-ai--how-journalists-contribute-to-accountability",
    "source": "Lawfare",
    "date": "2026-12-01",
    "ts": "2026-12-01T15:00:05+00:00",
    "summary": "Jared Perlo of NBC News and Rocket Drew of The Information join Kevin Frazier, Director of the AI Innovation and Law Program, for a conversation on covering frontier AI. The two have been on the AI beat for years and…",
-   "tag": "AI"
-  },
-  {
-   "title": "FBI’s Countershift cyber campaign focuses on thwarting attackers’ use of AI tools",
-   "url": "https://cyberscoop.com/fbi-countershift-cyber-campaign-artex-ai/",
-   "source": "CyberScoop",
-   "date": "2026-12-01",
-   "ts": "2026-12-01T14:53:36+00:00",
-   "summary": "A new 90-day FBI campaign addresses how quickly attackers can take control of computer networks with tools like ARTEX.",
-   "tag": "AI"
-  },
-  {
-   "title": "In UChicago’s AI Lab this Term, Students Won’t Just Build A Product, They’ll Launch A Startup",
-   "url": "https://www.lawnext.com/2026/12/in-uchicagos-ai-lab-this-term-students-wont-just-build-a-product-theyll-launch-a-startup.html",
-   "source": "LawSites",
-   "date": "2026-12-01",
-   "ts": "2026-12-01T14:07:16+00:00",
-   "summary": "Last year, I wrote about how students in the University of Chicago Law School’s inaugural AI Lab developed and launched LeaseChat, a free AI tool designed to help renters across the United States analyze their leases…",
-   "tag": "AI"
-  },
-  {
-   "title": "Can the Battle for Centrality Ever Be Won?",
-   "url": "https://www.artificiallawyer.com/2026/12/01/can-the-battle-for-centrality-ever-be-won/",
-   "source": "Artificial Lawyer",
-   "date": "2026-12-01",
-   "ts": "2026-12-01T09:56:29+00:00",
-   "summary": "The legal AI battle for centrality – to own a lawyer’s workspace – is growing ever more intense. It’s become a maelstrom of providers, a...",
-   "tag": "AI"
-  },
-  {
-   "title": "🔌 Get Amped⚡ Your Donation Gets a Free Match!",
-   "url": "https://www.eff.org/deeplinks/2026/11/get-amped-your-donation-gets-free-match",
-   "source": "EFF",
-   "date": "2026-12-01",
-   "ts": "2026-12-01T08:07:05+00:00",
-   "summary": "People used to talk about being “off the grid” and connecting “in cyberspace.” But most parts of our lives connect with technology now, whether that’s education, healthcare, talking to friends, or getting to a new…",
-   "tag": "Cyber"
-  },
-  {
-   "title": "Product Walk Through: Lexical Labs – Tiro Pro",
-   "url": "https://www.artificiallawyer.com/2026/12/01/product-walk-through-lexical-labs-tiro-pro/",
-   "source": "Artificial Lawyer",
-   "date": "2026-12-01",
-   "ts": "2026-12-01T08:04:06+00:00",
-   "summary": "This week’s AL TV Product Walk Through is with Lexical Labs and shows what its new Tiro Pro agentic contract AI platform can do. In...",
-   "tag": "AI"
-  },
-  {
-   "title": "Amazon Becomes the Fifth Tech Giant to Target Legal — Along With the Productivity Tools Lawyers Use Every Day",
-   "url": "https://www.lawnext.com/2026/11/amazon-becomes-the-fifth-tech-giant-to-target-legal-along-with-the-productivity-tools-lawyers-use-every-day.html",
-   "source": "LawSites",
-   "date": "2026-11-30",
-   "ts": "2026-11-30T22:11:42+00:00",
-   "summary": "Amazon Web Services today became the fifth major technology company in less than seven months to launch an AI offering for the legal market, introducing legal-specific agents, skills and integrations for its AWS Quick…",
    "tag": "AI"
   },
   {
