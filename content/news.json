@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-02 20:32 UTC",
+ "fetched": "2026-12-02 23:50 UTC",
  "status": {
   "LawSites": "ok 4",
   "Artificial Lawyer": "ok 4",
@@ -13,10 +13,64 @@
   "Lawfare": "ok 0",
   "FTC": "FAILED (HTTPError); kept 0",
   "The Verge": "ok 3",
-  "TechCrunch": "ok 3",
+  "TechCrunch": "ok 4",
   "Above the Law": "ok 4"
  },
  "items": [
+  {
+   "title": "Osaic Wealth data breach impacts personal info of 3.3 million people",
+   "url": "https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/",
+   "source": "BleepingComputer",
+   "date": "2026-12-02",
+   "ts": "2026-12-02T22:32:39+00:00",
+   "summary": "Independent broker-dealer and investment adviser Osaic Wealth is notifying customers about a security breach that exposed sensitive personal information.…",
+   "tag": "Cyber"
+  },
+  {
+   "title": "House Dems foreshadow an aggressive tone on AI, regulation",
+   "url": "https://cyberscoop.com/house-democrats-ai-regulation-agentic-hacks-hearing/",
+   "source": "CyberScoop",
+   "date": "2026-12-02",
+   "ts": "2026-12-02T21:31:19+00:00",
+   "summary": "While Democrats signal a desire for new security guardrails on AI companies in response to agentic hacks, Republicans complain the feds aren’t enforcing laws already on the books.",
+   "tag": "AI"
+  },
+  {
+   "title": "Flock announces major staff reduction amid ongoing backlash",
+   "url": "https://therecord.media/flock-safety-cameras-layoffs",
+   "source": "The Record",
+   "date": "2026-12-02",
+   "ts": "2026-12-02T21:30:00+00:00",
+   "summary": "Flock Safety on Wednesday said it is dismissing about 28% of its staff as it fights to stay afloat amid mounting public backlash against its automated license plate reader (ALPR) cameras.",
+   "tag": "Cyber"
+  },
+  {
+   "title": "Autonomous AI attack targeted Perplexity to steal cloud credentials",
+   "url": "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/",
+   "source": "BleepingComputer",
+   "date": "2026-12-02",
+   "ts": "2026-12-02T21:06:22+00:00",
+   "summary": "Perplexity was targeted by an autonomous AI hacking agent in an unsuccessful attempt to steal cloud credentials that would provide access to advanced AI models through Amazon Bedrock.…",
+   "tag": "AI"
+  },
+  {
+   "title": "Law Schools Are Bracing For Another Wild Year",
+   "url": "https://abovethelaw.com/2026/12/law-schools-are-bracing-for-another-wild-year/",
+   "source": "Above the Law",
+   "date": "2026-12-02",
+   "ts": "2026-12-02T21:04:00+00:00",
+   "summary": "Accreditation upheaval, federal pressure, loan caps, and AI are all arriving at once.",
+   "tag": "AI"
+  },
+  {
+   "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
+   "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
+   "source": "TechCrunch",
+   "date": "2026-12-02",
+   "ts": "2026-12-02T20:46:53+00:00",
+   "summary": "The Senator's warning comes at a time when AI is front-of-mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators.",
+   "tag": "AI"
+  },
   {
    "title": "NSA urges faster move to quantum-resistant encryption",
    "url": "https://cyberscoop.com/nsa-post-quantum-cryptography-advisory/",
@@ -27,31 +81,13 @@
    "tag": "Cyber"
   },
   {
-   "title": "AI pentest tool used to breach ISP’s Linux servers, steal customer data",
-   "url": "https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/",
-   "source": "BleepingComputer",
-   "date": "2026-12-02",
-   "ts": "2026-12-02T19:30:57+00:00",
-   "summary": "Hackers using the penetration-testing framework CyberStrikeAI breached the Linux systems of an internet service provider (ISP) to query subscriber records and plant PHP shells.…",
-   "tag": "AI"
-  },
-  {
    "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
    "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
    "source": "TechCrunch",
    "date": "2026-12-02",
    "ts": "2026-12-02T19:29:16+00:00",
-   "summary": "The cyberattack targeting Perplexity was carried out using an open-source harness called Cairn, similar to the widely used Artex hacking tool.",
+   "summary": "The cyberattack targeting Perplexity was carried out using an open source harness called Cairn, similar to the widely used Artex hacking tool.",
    "tag": "AI"
-  },
-  {
-   "title": "Foxconn confirms security breach after hackers demand $15 million",
-   "url": "https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/",
-   "source": "BleepingComputer",
-   "date": "2026-12-02",
-   "ts": "2026-12-02T19:28:48+00:00",
-   "summary": "Electronics manufacturing giant Foxconn has confirmed a security breach after a threat actor known as WhiteArmor claimed it stole 55 GB of data from the company and demanded a $15 million ransom.…",
-   "tag": "Cyber"
   },
   {
    "title": "NSO Group had ‘full access’ to data collected through spyware, Polish PM says",
@@ -70,15 +106,6 @@
    "ts": "2026-12-02T19:03:25+00:00",
    "summary": "The contract AI company Spellbook yesterday launched a new brand identity built around the tagline, “Contract AI that drives business impact,” along with a refreshed website. “This is not just a visual overhaul: it…",
    "tag": "AI"
-  },
-  {
-   "title": "Accenture, Foxconn confirm breaches after ransomware groups claim attacks",
-   "url": "https://therecord.media/accenture-foxconn-ransomware-cyber",
-   "source": "The Record",
-   "date": "2026-12-02",
-   "ts": "2026-12-02T18:30:00+00:00",
-   "summary": "The technology companies Foxconn and Accenture each confirmed separate cybersecurity breaches following claims made by two ransomware gangs about stolen data.",
-   "tag": "Cyber"
   },
   {
    "title": "Lawmakers Probe Data Security at ID Verification Firms",
@@ -117,24 +144,6 @@
    "tag": "AI"
   },
   {
-   "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
-   "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
-   "source": "TechCrunch",
-   "date": "2026-12-01",
-   "ts": "2026-12-01T21:21:29+00:00",
-   "summary": "Forty-two state attorneys general are trying to block Character.AI's data sales deal, arguing that the buyer would not be obligated to honor the chatbot's privacy policy.",
-   "tag": "AI"
-  },
-  {
-   "title": "AI hacking frameworks are speeding up cyberattacks in every corner of the world",
-   "url": "https://cyberscoop.com/cisa-guide-agentic-offensive-frameworks-ai-cyberattacks/",
-   "source": "CyberScoop",
-   "date": "2026-12-01",
-   "ts": "2026-12-01T21:13:17+00:00",
-   "summary": "CISA's guide lands alongside similar alerts from Switzerland, Italy and Germany, each describing familiar attacks that now move faster and reach further.",
-   "tag": "AI"
-  },
-  {
    "title": "On LawNext: Ed Walters on Clio’s AI Bet — ‘Across Every Dimension, It Worked’",
    "url": "https://www.lawnext.com/2026/12/on-lawnext-ed-walters-on-clios-ai-bet-across-every-dimension-it-worked.html",
    "source": "LawSites",
@@ -151,15 +160,6 @@
    "ts": "2026-12-01T20:39:48+00:00",
    "summary": "It's already trivially easy to use copyright to censor critical speech. Copyright claims, either under the DMCA or through company policies like YouTube’s ContentID, provide a shortcut way to remove any content—true…",
    "tag": "IP"
-  },
-  {
-   "title": "Privacy's Defenders Podcast: Privacy's Relay Race",
-   "url": "https://www.eff.org/deeplinks/2026/11/privacys-defenders-podcast-privacys-relay-race",
-   "source": "EFF",
-   "date": "2026-12-01",
-   "ts": "2026-12-01T16:00:36+00:00",
-   "summary": "After 9/11, the FBI turned National Security Letters – a tool previously used sparingly to track spies – into a massive, secret program without judicial oversight. Companies receiving NSLs were ordered to produce…",
-   "tag": "Privacy"
   },
   {
    "title": "OpenAI countersues Apple for allegedly stealing trade secrets",
