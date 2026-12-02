@@ -1,25 +1,13 @@
 {
- "fetched": "2026-12-02 05:32 ET",
+ "fetched": "2026-12-02 15:32 ET",
  "status": {
   "coalition": "ok 74",
   "luma:cal-Slf1iP6ecIGwbim": "ok 3",
   "luma:cal-emQFVlpgfBmiF0S": "ok 1",
-  "bba": "ok 1",
+  "bba": "ok 0",
   "berkman": "ok 2"
  },
  "events": [
-  {
-   "date": "2026-12-02",
-   "time": "12–1:30pm",
-   "name": "Working Smarter in IP Practice: Everyday AI Tools and Workflows",
-   "host": "Boston Bar Association",
-   "venue": "See event page",
-   "cost": "See event page",
-   "url": "https://bostonbar.my.site.com/LightningMemberPortal/eventapi__router?event=a1YRc0000054JE5",
-   "source": "bba",
-   "tier": "boston",
-   "source_key": "bba"
-  },
   {
    "date": "2026-12-03",
    "time": "3:30–4:45pm",

@@ -1,29 +1,92 @@
 {
- "fetched": "2026-12-02 10:32 UTC",
+ "fetched": "2026-12-02 20:32 UTC",
  "status": {
   "LawSites": "ok 4",
   "Artificial Lawyer": "ok 4",
   "EFF": "ok 4",
   "Future of Privacy Forum": "ok 0",
   "The Record": "ok 4",
-  "Krebs on Security": "ok 0",
+  "Krebs on Security": "ok 1",
   "CyberScoop": "ok 4",
   "BleepingComputer": "ok 4",
   "Dark Reading": "ok 4",
-  "Lawfare": "ok 1",
+  "Lawfare": "ok 0",
   "FTC": "FAILED (HTTPError); kept 0",
   "The Verge": "ok 3",
-  "TechCrunch": "ok 4",
+  "TechCrunch": "ok 3",
   "Above the Law": "ok 4"
  },
  "items": [
   {
-   "title": "Google upgrades Android security and scam protection features",
-   "url": "https://www.bleepingcomputer.com/news/google/google-upgrades-android-security-and-scam-protection-features/",
+   "title": "NSA urges faster move to quantum-resistant encryption",
+   "url": "https://cyberscoop.com/nsa-post-quantum-cryptography-advisory/",
+   "source": "CyberScoop",
+   "date": "2026-12-02",
+   "ts": "2026-12-02T20:19:03+00:00",
+   "summary": "Officials say there is no immediate threat, but researchers expect attacks to improve, and the episode has made agility, not faith in any single algorithm, the real measure of readiness.",
+   "tag": "Cyber"
+  },
+  {
+   "title": "AI pentest tool used to breach ISP’s Linux servers, steal customer data",
+   "url": "https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/",
    "source": "BleepingComputer",
    "date": "2026-12-02",
-   "ts": "2026-12-02T08:54:02+00:00",
-   "summary": "Google has announced new Android security and privacy improvements to protect users against online scams, suspicious calls, and social engineering attacks.…",
+   "ts": "2026-12-02T19:30:57+00:00",
+   "summary": "Hackers using the penetration-testing framework CyberStrikeAI breached the Linux systems of an internet service provider (ISP) to query subscriber records and plant PHP shells.…",
+   "tag": "AI"
+  },
+  {
+   "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
+   "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+   "source": "TechCrunch",
+   "date": "2026-12-02",
+   "ts": "2026-12-02T19:29:16+00:00",
+   "summary": "The cyberattack targeting Perplexity was carried out using an open-source harness called Cairn, similar to the widely used Artex hacking tool.",
+   "tag": "AI"
+  },
+  {
+   "title": "Foxconn confirms security breach after hackers demand $15 million",
+   "url": "https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/",
+   "source": "BleepingComputer",
+   "date": "2026-12-02",
+   "ts": "2026-12-02T19:28:48+00:00",
+   "summary": "Electronics manufacturing giant Foxconn has confirmed a security breach after a threat actor known as WhiteArmor claimed it stole 55 GB of data from the company and demanded a $15 million ransom.…",
+   "tag": "Cyber"
+  },
+  {
+   "title": "NSO Group had ‘full access’ to data collected through spyware, Polish PM says",
+   "url": "https://therecord.media/spyware-pegasus-poland-israel",
+   "source": "The Record",
+   "date": "2026-12-02",
+   "ts": "2026-12-02T19:15:00+00:00",
+   "summary": "Polish Prime Minister Donald Tusk said the Israel-based manufacturer of powerful zero-click spyware had “full access” to private data former Polish government officials collected from political opponents, including…",
+   "tag": "Cyber"
+  },
+  {
+   "title": "Spellbook Unveils New Brand Identity, Positions Itself as ‘Infrastructure for Contracts’",
+   "url": "https://www.lawnext.com/2026/12/spellbook-unveils-new-brand-identity-positions-itself-as-infrastructure-for-contracts.html",
+   "source": "LawSites",
+   "date": "2026-12-02",
+   "ts": "2026-12-02T19:03:25+00:00",
+   "summary": "The contract AI company Spellbook yesterday launched a new brand identity built around the tagline, “Contract AI that drives business impact,” along with a refreshed website. “This is not just a visual overhaul: it…",
+   "tag": "AI"
+  },
+  {
+   "title": "Accenture, Foxconn confirm breaches after ransomware groups claim attacks",
+   "url": "https://therecord.media/accenture-foxconn-ransomware-cyber",
+   "source": "The Record",
+   "date": "2026-12-02",
+   "ts": "2026-12-02T18:30:00+00:00",
+   "summary": "The technology companies Foxconn and Accenture each confirmed separate cybersecurity breaches following claims made by two ransomware gangs about stolen data.",
+   "tag": "Cyber"
+  },
+  {
+   "title": "Lawmakers Probe Data Security at ID Verification Firms",
+   "url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
+   "source": "Krebs on Security",
+   "date": "2026-12-02",
+   "ts": "2026-12-02T15:17:48+00:00",
+   "summary": "Lawmakers in the House and Senate are investigating the data security and privacy practices of leading ID verification companies, following the recent data breach at IDScan.net that exposed digital scans of more than…",
    "tag": "Privacy"
   },
   {
@@ -90,51 +153,6 @@
    "tag": "IP"
   },
   {
-   "title": "Russia’s VK sneaks back onto App Store disguised as an app for dog owners",
-   "url": "https://therecord.media/vkontakte-sneaks-back-onto-app-store-dog-owner-app",
-   "source": "The Record",
-   "date": "2026-12-01",
-   "ts": "2026-12-01T19:30:00+00:00",
-   "summary": "VKontakte, often described as Russia’s equivalent of Facebook, returned to the App Store disguised as an app for dog owners. The company called it the “biggest update yet.”",
-   "tag": "Cyber"
-  },
-  {
-   "title": "Italian security firm fined for alleged secret tracking of workers’ geolocations",
-   "url": "https://therecord.media/securitalia-italy-security-company-fined-tracking-workers",
-   "source": "The Record",
-   "date": "2026-12-01",
-   "ts": "2026-12-01T19:25:00+00:00",
-   "summary": "Italy's Privacy Guarantor said security provider Sicuritalia broke worker protection laws by automatically detecting their geographic location every two minutes without proper disclosure.",
-   "tag": "Privacy"
-  },
-  {
-   "title": "Canada says AI-driven attack breached its export permit system",
-   "url": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/",
-   "source": "BleepingComputer",
-   "date": "2026-12-01",
-   "ts": "2026-12-01T18:07:57+00:00",
-   "summary": "Canada's federal government took its New Export Controls Online (NEXCOL) system offline after hackers breached it using AI-powered tools.…",
-   "tag": "AI"
-  },
-  {
-   "title": "US judge admonishes lawyer who ‘almost entirely depended’ on real-time AI use in court",
-   "url": "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/",
-   "source": "TechCrunch",
-   "date": "2026-12-01",
-   "ts": "2026-12-01T17:15:52+00:00",
-   "summary": "Even after the judge called him out, the lawyer continued using AI to answer questions for the rest of the hearing.",
-   "tag": "AI"
-  },
-  {
-   "title": "Bipartisan lawmakers press ID verification companies on Nexus breach",
-   "url": "https://cyberscoop.com/bipartisan-lawmakers-press-id-verification-companies-on-nexus-breach/",
-   "source": "CyberScoop",
-   "date": "2026-12-01",
-   "ts": "2026-12-01T16:58:35+00:00",
-   "summary": "Five identity verification companies, including CLEAR and ID.me, face questions about how they collect, share and protect Americans' data.",
-   "tag": "Cyber"
-  },
-  {
    "title": "Privacy's Defenders Podcast: Privacy's Relay Race",
    "url": "https://www.eff.org/deeplinks/2026/11/privacys-defenders-podcast-privacys-relay-race",
    "source": "EFF",
@@ -142,24 +160,6 @@
    "ts": "2026-12-01T16:00:36+00:00",
    "summary": "After 9/11, the FBI turned National Security Letters – a tool previously used sparingly to track spies – into a massive, secret program without judicial oversight. Companies receiving NSLs were ordered to produce…",
    "tag": "Privacy"
-  },
-  {
-   "title": "Which Biglaw Firms Are Winning The Weil Diaspora? An Updated Scorecard",
-   "url": "https://abovethelaw.com/2026/11/mapping-the-weil-diaspora-one-partner-at-a-time/",
-   "source": "Above the Law",
-   "date": "2026-12-01",
-   "ts": "2026-12-01T15:45:54+00:00",
-   "summary": "Tracking where 226 Weil partners (and counting!) will be taking their legal talents as the firm winds down operations.",
-   "tag": "Privacy"
-  },
-  {
-   "title": "Scaling Laws: Covering AI: How Journalists Contribute to Accountability",
-   "url": "https://www.lawfaremedia.org/article/scaling-laws--covering-ai--how-journalists-contribute-to-accountability",
-   "source": "Lawfare",
-   "date": "2026-12-01",
-   "ts": "2026-12-01T15:00:05+00:00",
-   "summary": "Jared Perlo of NBC News and Rocket Drew of The Information join Kevin Frazier, Director of the AI Innovation and Law Program, for a conversation on covering frontier AI. The two have been on the AI beat for years and…",
-   "tag": "AI"
   },
   {
    "title": "OpenAI countersues Apple for allegedly stealing trade secrets",
