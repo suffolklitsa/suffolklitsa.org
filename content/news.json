@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-03 00:00 UTC",
+ "fetched": "2026-12-03 10:32 UTC",
  "status": {
   "LawSites": "ok 4",
   "Artificial Lawyer": "ok 4",
@@ -12,11 +12,38 @@
   "Dark Reading": "ok 4",
   "Lawfare": "ok 0",
   "FTC": "FAILED (HTTPError); kept 0",
-  "The Verge": "ok 3",
-  "TechCrunch": "ok 4",
+  "The Verge": "ok 2",
+  "TechCrunch": "ok 3",
   "Above the Law": "ok 4"
  },
  "items": [
+  {
+   "title": "Port of Rotterdam Authority discloses data breach after cyberattack",
+   "url": "https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/",
+   "source": "BleepingComputer",
+   "date": "2026-12-03",
+   "ts": "2026-12-03T09:08:34+00:00",
+   "summary": "The Port of Rotterdam Authority says that threat actors have gained access to employees' personal information in a recent cyberattack.…",
+   "tag": "Cyber"
+  },
+  {
+   "title": "NewMods Move Centre Stage As Manifest Buys Law Firm",
+   "url": "https://www.artificiallawyer.com/2026/12/03/newmods-move-centre-stage-as-manifest-buys-law-firm/",
+   "source": "Artificial Lawyer",
+   "date": "2026-12-03",
+   "ts": "2026-12-03T08:43:07+00:00",
+   "summary": "The new model firms have proliferated this year. Now, Manifest, an AI native handling immigration, has in a pioneering move bought another – traditional –...",
+   "tag": "AI"
+  },
+  {
+   "title": "The Agreement Layer Is Where Agents Earn Trust",
+   "url": "https://www.artificiallawyer.com/2026/12/03/the-agreement-layer-is-where-agents-earn-trust/",
+   "source": "Artificial Lawyer",
+   "date": "2026-12-03",
+   "ts": "2026-12-03T07:40:45+00:00",
+   "summary": "By Ken Priore, Deputy GC, Docusign. Trust in agreement work behaves like infrastructure. It gets built slowly, through repeated use without failure, and nobody notices...",
+   "tag": "Legal tech"
+  },
   {
    "title": "Osaic Wealth data breach impacts personal info of 3.3 million people",
    "url": "https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/",
@@ -45,15 +72,6 @@
    "tag": "Cyber"
   },
   {
-   "title": "Autonomous AI attack targeted Perplexity to steal cloud credentials",
-   "url": "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/",
-   "source": "BleepingComputer",
-   "date": "2026-12-02",
-   "ts": "2026-12-02T21:06:22+00:00",
-   "summary": "Perplexity was targeted by an autonomous AI hacking agent in an unsuccessful attempt to steal cloud credentials that would provide access to advanced AI models through Amazon Bedrock.…",
-   "tag": "AI"
-  },
-  {
    "title": "Law Schools Are Bracing For Another Wild Year",
    "url": "https://abovethelaw.com/2026/12/law-schools-are-bracing-for-another-wild-year/",
    "source": "Above the Law",
@@ -68,7 +86,7 @@
    "source": "TechCrunch",
    "date": "2026-12-02",
    "ts": "2026-12-02T20:46:53+00:00",
-   "summary": "The Senator's warning comes at a time when AI is front-of-mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators.",
+   "summary": "The senator's warning comes at a time when AI is front of mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators.",
    "tag": "AI"
   },
   {
@@ -115,24 +133,6 @@
    "ts": "2026-12-02T15:17:48+00:00",
    "summary": "Lawmakers in the House and Senate are investigating the data security and privacy practices of leading ID verification companies, following the recent data breach at IDScan.net that exposed digital scans of more than…",
    "tag": "Privacy"
-  },
-  {
-   "title": "Legora’s Kyle Poe: AI’s Impact on the Business of Law",
-   "url": "https://www.artificiallawyer.com/2026/12/02/legoras-kyle-poe-ais-impact-on-the-business-of-law/",
-   "source": "Artificial Lawyer",
-   "date": "2026-12-02",
-   "ts": "2026-12-02T08:42:14+00:00",
-   "summary": "Artificial Lawyer spoke to Kyle Poe, VP Legal Innovation at Legora, about how AI is changing the business of law, and the fast-growing company’s part...",
-   "tag": "AI"
-  },
-  {
-   "title": "Your Contract Has Three Authors Who Have Never Met",
-   "url": "https://www.artificiallawyer.com/2026/12/02/your-contract-has-three-authors-who-have-never-met/",
-   "source": "Artificial Lawyer",
-   "date": "2026-12-02",
-   "ts": "2026-12-02T07:41:30+00:00",
-   "summary": "By Suzanna O’Donohue, VP of Corporate Legal Sales, LexisNexis. One of the most interesting parts of my job is hearing firsthand from in-house legal teams...",
-   "tag": "Legal tech"
   },
   {
    "title": "AI Is Making Cyberattacks Faster. Can Your Law Firm Keep Up?",
