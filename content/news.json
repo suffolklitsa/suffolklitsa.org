@@ -1,29 +1,119 @@
 {
- "fetched": "2026-12-03 10:32 UTC",
+ "fetched": "2026-12-03 20:32 UTC",
  "status": {
   "LawSites": "ok 4",
   "Artificial Lawyer": "ok 4",
   "EFF": "ok 4",
-  "Future of Privacy Forum": "ok 0",
+  "Future of Privacy Forum": "ok 1",
   "The Record": "ok 4",
   "Krebs on Security": "ok 1",
   "CyberScoop": "ok 4",
   "BleepingComputer": "ok 4",
-  "Dark Reading": "ok 4",
+  "Dark Reading": "ok 3",
   "Lawfare": "ok 0",
   "FTC": "FAILED (HTTPError); kept 0",
-  "The Verge": "ok 2",
+  "The Verge": "ok 1",
   "TechCrunch": "ok 3",
-  "Above the Law": "ok 4"
+  "Above the Law": "ok 3"
  },
  "items": [
   {
-   "title": "Port of Rotterdam Authority discloses data breach after cyberattack",
-   "url": "https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/",
+   "title": "The Justice Department Is Helping Patent Owners Dodge Antitrust Scrutiny",
+   "url": "https://www.eff.org/deeplinks/2026/12/justice-department-helping-patent-owners-dodge-antitrust-scrutiny",
+   "source": "EFF",
+   "date": "2026-12-03",
+   "ts": "2026-12-03T20:30:16+00:00",
+   "summary": "A patent grants its owner a limited monopoly over a certain technology. If a patent covers technology that is integrated into a technical standard, like streaming video, it can give it's owners leverage over an entire…",
+   "tag": "IP"
+  },
+  {
+   "title": "European Commission: Meta likely broke the law by allowing scam ads",
+   "url": "https://therecord.media/ec-says-meta-likely-broke-law-scam-ads",
+   "source": "The Record",
+   "date": "2026-12-03",
+   "ts": "2026-12-03T20:18:00+00:00",
+   "summary": "An initial assessment by European authorities found that Meta repeatedly failed to protect users from scam ads on Instagram and Facebook.",
+   "tag": "Cyber"
+  },
+  {
+   "title": "What Lawyers Can Learn About AI From Grand Theft Auto",
+   "url": "https://abovethelaw.com/2026/12/what-lawyers-can-learn-about-ai-from-grand-theft-auto/",
+   "source": "Above the Law",
+   "date": "2026-12-03",
+   "ts": "2026-12-03T20:13:00+00:00",
+   "summary": "The executive behind the GTA VI indirectly explains why AI isn't replacing lawyers.",
+   "tag": "AI"
+  },
+  {
+   "title": "Critical 21-year-old Linux flaw lets hackers bypass firewall rules",
+   "url": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/",
    "source": "BleepingComputer",
    "date": "2026-12-03",
-   "ts": "2026-12-03T09:08:34+00:00",
-   "summary": "The Port of Rotterdam Authority says that threat actors have gained access to employees' personal information in a recent cyberattack.…",
+   "ts": "2026-12-03T19:21:39+00:00",
+   "summary": "A critical Linux kernel vulnerability dating back nearly 21 years could let remote attackers bypass firewall rules using specially crafted IPv6 packets.…",
+   "tag": "Cyber"
+  },
+  {
+   "title": "Polish prime minister Donald Tusk alleges NSO Group access to eavesdropping",
+   "url": "https://cyberscoop.com/poland-tusk-nso-group-pegasus-spyware-access/",
+   "source": "CyberScoop",
+   "date": "2026-12-03",
+   "ts": "2026-12-03T18:38:52+00:00",
+   "summary": "NSO has long denied having any operational or access role with its Pegasus spyware.",
+   "tag": "Cyber"
+  },
+  {
+   "title": "The Next Decade of Data Protection: Insights from the 10th edition of the Brussels Privacy Symposium",
+   "url": "https://fpf.org/blog/the-next-decade-of-data-protection-insights-from-the-10th-edition-of-the-brussels-privacy-symposium/",
+   "source": "Future of Privacy Forum",
+   "date": "2026-12-03",
+   "ts": "2026-12-03T18:34:16+00:00",
+   "summary": "Co-author: Valentina Curatella Editors: Bianca-Ioana Marcu and Gabriela Zanfir-Fortuna This year’s Brussels Privacy Symposium, held on 13 October 2026, marked a decade of discussion and scholarship on data protection.…",
+   "tag": "Privacy"
+  },
+  {
+   "title": "ABA Website Goes Down Due to AI-Powered Attacks",
+   "url": "https://www.lawnext.com/2026/12/aba-website-goes-down-due-to-ai-powered-attacks.html",
+   "source": "LawSites",
+   "date": "2026-12-03",
+   "ts": "2026-12-03T17:56:08+00:00",
+   "summary": "The American Bar Association’s website is down due to what the ABA described as a high volume of AI-powered malicious activity. A notice posted yesterday to the site, and still up as of this writing, said that the ABA…",
+   "tag": "AI"
+  },
+  {
+   "title": "Port of Rotterdam investigating theft of employee data",
+   "url": "https://therecord.media/rotterdam-port-cyberattack-data",
+   "source": "The Record",
+   "date": "2026-12-03",
+   "ts": "2026-12-03T17:45:00+00:00",
+   "summary": "The Port of Rotterdam said it recently suffered a cyberattack that gave hackers access to the personal information of its employees.",
+   "tag": "Cyber"
+  },
+  {
+   "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
+   "url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
+   "source": "TechCrunch",
+   "date": "2026-12-03",
+   "ts": "2026-12-03T16:40:08+00:00",
+   "summary": "Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted efforts to inspect its equipment amid concerns about chip smuggling to China, Nvidia CEO Jensen…",
+   "tag": "AI"
+  },
+  {
+   "title": "Nitro Releases No-Code Desktop App for Automating Document Workflows, Along with MCP for Copilot",
+   "url": "https://www.lawnext.com/2026/12/nitro-releases-no-code-desktop-app-for-automating-document-workflows-along-with-mcp-for-copilot.html",
+   "source": "LawSites",
+   "date": "2026-12-03",
+   "ts": "2026-12-03T15:00:32+00:00",
+   "summary": "Nitro Software today released the Nitro Automate App, a desktop application that lets users build automated PDF document workflows without writing code. The company also released a Model Context Protocol (MCP)…",
+   "tag": "Legal tech"
+  },
+  {
+   "title": "Device-code phishing campaign plants rogue devices in 305 Entra tenants",
+   "url": "https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/",
+   "source": "BleepingComputer",
+   "date": "2026-12-03",
+   "ts": "2026-12-03T14:14:17+00:00",
+   "summary": "Hackers in an ongoing device code phishing campaign registered more than 400 rogue Windows devices in Microsoft Entra ID environments across 305 organizations.…",
    "tag": "Cyber"
   },
   {
@@ -45,15 +135,6 @@
    "tag": "Legal tech"
   },
   {
-   "title": "Osaic Wealth data breach impacts personal info of 3.3 million people",
-   "url": "https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/",
-   "source": "BleepingComputer",
-   "date": "2026-12-02",
-   "ts": "2026-12-02T22:32:39+00:00",
-   "summary": "Independent broker-dealer and investment adviser Osaic Wealth is notifying customers about a security breach that exposed sensitive personal information.…",
-   "tag": "Cyber"
-  },
-  {
    "title": "House Dems foreshadow an aggressive tone on AI, regulation",
    "url": "https://cyberscoop.com/house-democrats-ai-regulation-agentic-hacks-hearing/",
    "source": "CyberScoop",
@@ -61,15 +142,6 @@
    "ts": "2026-12-02T21:31:19+00:00",
    "summary": "While Democrats signal a desire for new security guardrails on AI companies in response to agentic hacks, Republicans complain the feds aren’t enforcing laws already on the books.",
    "tag": "AI"
-  },
-  {
-   "title": "Flock announces major staff reduction amid ongoing backlash",
-   "url": "https://therecord.media/flock-safety-cameras-layoffs",
-   "source": "The Record",
-   "date": "2026-12-02",
-   "ts": "2026-12-02T21:30:00+00:00",
-   "summary": "Flock Safety on Wednesday said it is dismissing about 28% of its staff as it fights to stay afloat amid mounting public backlash against its automated license plate reader (ALPR) cameras.",
-   "tag": "Cyber"
   },
   {
    "title": "Law Schools Are Bracing For Another Wild Year",
@@ -81,51 +153,6 @@
    "tag": "AI"
   },
   {
-   "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
-   "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
-   "source": "TechCrunch",
-   "date": "2026-12-02",
-   "ts": "2026-12-02T20:46:53+00:00",
-   "summary": "The senator's warning comes at a time when AI is front of mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators.",
-   "tag": "AI"
-  },
-  {
-   "title": "NSA urges faster move to quantum-resistant encryption",
-   "url": "https://cyberscoop.com/nsa-post-quantum-cryptography-advisory/",
-   "source": "CyberScoop",
-   "date": "2026-12-02",
-   "ts": "2026-12-02T20:19:03+00:00",
-   "summary": "Officials say there is no immediate threat, but researchers expect attacks to improve, and the episode has made agility, not faith in any single algorithm, the real measure of readiness.",
-   "tag": "Cyber"
-  },
-  {
-   "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
-   "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
-   "source": "TechCrunch",
-   "date": "2026-12-02",
-   "ts": "2026-12-02T19:29:16+00:00",
-   "summary": "The cyberattack targeting Perplexity was carried out using an open source harness called Cairn, similar to the widely used Artex hacking tool.",
-   "tag": "AI"
-  },
-  {
-   "title": "NSO Group had ‘full access’ to data collected through spyware, Polish PM says",
-   "url": "https://therecord.media/spyware-pegasus-poland-israel",
-   "source": "The Record",
-   "date": "2026-12-02",
-   "ts": "2026-12-02T19:15:00+00:00",
-   "summary": "Polish Prime Minister Donald Tusk said the Israel-based manufacturer of powerful zero-click spyware had “full access” to private data former Polish government officials collected from political opponents, including…",
-   "tag": "Cyber"
-  },
-  {
-   "title": "Spellbook Unveils New Brand Identity, Positions Itself as ‘Infrastructure for Contracts’",
-   "url": "https://www.lawnext.com/2026/12/spellbook-unveils-new-brand-identity-positions-itself-as-infrastructure-for-contracts.html",
-   "source": "LawSites",
-   "date": "2026-12-02",
-   "ts": "2026-12-02T19:03:25+00:00",
-   "summary": "The contract AI company Spellbook yesterday launched a new brand identity built around the tagline, “Contract AI that drives business impact,” along with a refreshed website. “This is not just a visual overhaul: it…",
-   "tag": "AI"
-  },
-  {
    "title": "Lawmakers Probe Data Security at ID Verification Firms",
    "url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
    "source": "Krebs on Security",
@@ -133,33 +160,6 @@
    "ts": "2026-12-02T15:17:48+00:00",
    "summary": "Lawmakers in the House and Senate are investigating the data security and privacy practices of leading ID verification companies, following the recent data breach at IDScan.net that exposed digital scans of more than…",
    "tag": "Privacy"
-  },
-  {
-   "title": "AI Is Making Cyberattacks Faster. Can Your Law Firm Keep Up?",
-   "url": "https://abovethelaw.com/2026/12/ai-is-making-cyberattacks-faster-can-your-law-firm-keep-up/",
-   "source": "Above the Law",
-   "date": "2026-12-01",
-   "ts": "2026-12-01T21:44:00+00:00",
-   "summary": "The encouraging news is that defending against AI-powered cyberattacks does not necessarily require an entirely new cybersecurity strategy.",
-   "tag": "AI"
-  },
-  {
-   "title": "On LawNext: Ed Walters on Clio’s AI Bet — ‘Across Every Dimension, It Worked’",
-   "url": "https://www.lawnext.com/2026/12/on-lawnext-ed-walters-on-clios-ai-bet-across-every-dimension-it-worked.html",
-   "source": "LawSites",
-   "date": "2026-12-01",
-   "ts": "2026-12-01T20:40:00+00:00",
-   "summary": "Eleven months after Clio and vLex combined, Ed Walters says the strategy behind the deal has paid off beyond what he expected. “Man, across every dimension, it worked,” Walters tells host Bob Ambrogi in this episode of…",
-   "tag": "AI"
-  },
-  {
-   "title": "A New Tactic for Copyright Trolls Emerges",
-   "url": "https://www.eff.org/deeplinks/2026/12/new-tactic-copyright-trolls-emerges",
-   "source": "EFF",
-   "date": "2026-12-01",
-   "ts": "2026-12-01T20:39:48+00:00",
-   "summary": "It's already trivially easy to use copyright to censor critical speech. Copyright claims, either under the DMCA or through company policies like YouTube’s ContentID, provide a shortcut way to remove any content—true…",
-   "tag": "IP"
   },
   {
    "title": "OpenAI countersues Apple for allegedly stealing trade secrets",
