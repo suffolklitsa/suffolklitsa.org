@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-03 15:32 ET",
+ "fetched": "2026-12-04 05:32 ET",
  "status": {
   "coalition": "ok 74",
   "luma:cal-Slf1iP6ecIGwbim": "ok 3",
@@ -8,18 +8,6 @@
   "berkman": "ok 2"
  },
  "events": [
-  {
-   "date": "2026-12-03",
-   "time": "3:30–4:45pm",
-   "name": "GTM Engineering: Building AI-Powered Workflows with Claude & MCP",
-   "host": "Mass AI Coalition",
-   "venue": "Venture Development Center",
-   "cost": "Free",
-   "url": "https://luma.com/1sts0xgz",
-   "source": "luma",
-   "tier": "ai",
-   "source_key": "coalition"
-  },
   {
    "date": "2026-12-08",
    "time": "5:30–7:30pm",

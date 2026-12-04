@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-03 20:32 UTC",
+ "fetched": "2026-12-04 10:32 UTC",
  "status": {
   "LawSites": "ok 4",
   "Artificial Lawyer": "ok 4",
@@ -9,14 +9,68 @@
   "Krebs on Security": "ok 1",
   "CyberScoop": "ok 4",
   "BleepingComputer": "ok 4",
-  "Dark Reading": "ok 3",
+  "Dark Reading": "ok 4",
   "Lawfare": "ok 0",
   "FTC": "FAILED (HTTPError); kept 0",
-  "The Verge": "ok 1",
+  "The Verge": "ok 0",
   "TechCrunch": "ok 3",
   "Above the Law": "ok 3"
  },
  "items": [
+  {
+   "title": "Thomson 1.1 LLM, Simpson Does AI, Netdocuments +",
+   "url": "https://www.artificiallawyer.com/2026/12/04/thomson-1-1-llm-simpson-does-ai-netdocuments/",
+   "source": "Artificial Lawyer",
+   "date": "2026-12-04",
+   "ts": "2026-12-04T08:50:35+00:00",
+   "summary": "We start this week’s Wrap with news that Thomson Reuters has rolled out a faster and improved version of its own LLM – Thomson 1.1,...",
+   "tag": "AI"
+  },
+  {
+   "title": "Woolworths discloses data breach affecting up to 14 million Australians",
+   "url": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/",
+   "source": "BleepingComputer",
+   "date": "2026-12-04",
+   "ts": "2026-12-04T08:38:40+00:00",
+   "summary": "Woolworths Group, the largest supermarket chain in Australia and New Zealand, said today that attackers accessed a customer database containing the personal information of up to 14 million Australians.…",
+   "tag": "Cyber"
+  },
+  {
+   "title": "Hackers exploit new Acronis Backup vulnerability in the wild",
+   "url": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
+   "source": "BleepingComputer",
+   "date": "2026-12-04",
+   "ts": "2026-12-04T07:37:14+00:00",
+   "summary": "Acronis has released hotfixes for an actively exploited vulnerability in its cPanel, WebHost Manager (WHM), and Plesk backup extension.…",
+   "tag": "Cyber"
+  },
+  {
+   "title": "Simpson Thacher’s AI Plan Comes With A Million-Hour Commitment",
+   "url": "https://abovethelaw.com/2026/12/simpson-thachers-ai-plan-comes-with-a-million-hour-commitment/",
+   "source": "Above the Law",
+   "date": "2026-12-03",
+   "ts": "2026-12-03T21:44:00+00:00",
+   "summary": "The firm says clients still need lawyers’ judgment, even as AI reshapes how legal work gets done.",
+   "tag": "AI"
+  },
+  {
+   "title": "What We Missed: 1Password Breached Via GitHub Account",
+   "url": "https://www.darkreading.com/cyberattacks-data-breaches/what-we-missed-1password-breached-via-github-account",
+   "source": "Dark Reading",
+   "date": "2026-12-03",
+   "ts": "2026-12-03T20:50:06+00:00",
+   "summary": "In this video, Dark Reading editors discuss some of the news they didn't get a chance to cover, including a series of high-profile breaches against US government networks.",
+   "tag": "Cyber"
+  },
+  {
+   "title": "What This Week's Cryptography News Means for You",
+   "url": "https://www.eff.org/deeplinks/2026/12/what-weeks-cryptography-news-means-you",
+   "source": "EFF",
+   "date": "2026-12-03",
+   "ts": "2026-12-03T20:38:31+00:00",
+   "summary": "This week, news broke about encryption algorithms that will affect people’s privacy. It’s a big deal, but not the end of the world. There are already better algorithms available, and while it requires a big, urgent push…",
+   "tag": "Privacy"
+  },
   {
    "title": "The Justice Department Is Helping Patent Owners Dodge Antitrust Scrutiny",
    "url": "https://www.eff.org/deeplinks/2026/12/justice-department-helping-patent-owners-dodge-antitrust-scrutiny",
@@ -43,15 +97,6 @@
    "ts": "2026-12-03T20:13:00+00:00",
    "summary": "The executive behind the GTA VI indirectly explains why AI isn't replacing lawyers.",
    "tag": "AI"
-  },
-  {
-   "title": "Critical 21-year-old Linux flaw lets hackers bypass firewall rules",
-   "url": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/",
-   "source": "BleepingComputer",
-   "date": "2026-12-03",
-   "ts": "2026-12-03T19:21:39+00:00",
-   "summary": "A critical Linux kernel vulnerability dating back nearly 21 years could let remote attackers bypass firewall rules using specially crafted IPv6 packets.…",
-   "tag": "Cyber"
   },
   {
    "title": "Polish prime minister Donald Tusk alleges NSO Group access to eavesdropping",
@@ -108,15 +153,6 @@
    "tag": "Legal tech"
   },
   {
-   "title": "Device-code phishing campaign plants rogue devices in 305 Entra tenants",
-   "url": "https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/",
-   "source": "BleepingComputer",
-   "date": "2026-12-03",
-   "ts": "2026-12-03T14:14:17+00:00",
-   "summary": "Hackers in an ongoing device code phishing campaign registered more than 400 rogue Windows devices in Microsoft Entra ID environments across 305 organizations.…",
-   "tag": "Cyber"
-  },
-  {
    "title": "NewMods Move Centre Stage As Manifest Buys Law Firm",
    "url": "https://www.artificiallawyer.com/2026/12/03/newmods-move-centre-stage-as-manifest-buys-law-firm/",
    "source": "Artificial Lawyer",
@@ -124,15 +160,6 @@
    "ts": "2026-12-03T08:43:07+00:00",
    "summary": "The new model firms have proliferated this year. Now, Manifest, an AI native handling immigration, has in a pioneering move bought another – traditional –...",
    "tag": "AI"
-  },
-  {
-   "title": "The Agreement Layer Is Where Agents Earn Trust",
-   "url": "https://www.artificiallawyer.com/2026/12/03/the-agreement-layer-is-where-agents-earn-trust/",
-   "source": "Artificial Lawyer",
-   "date": "2026-12-03",
-   "ts": "2026-12-03T07:40:45+00:00",
-   "summary": "By Ken Priore, Deputy GC, Docusign. Trust in agreement work behaves like infrastructure. It gets built slowly, through repeated use without failure, and nobody notices...",
-   "tag": "Legal tech"
   },
   {
    "title": "House Dems foreshadow an aggressive tone on AI, regulation",
@@ -144,15 +171,6 @@
    "tag": "AI"
   },
   {
-   "title": "Law Schools Are Bracing For Another Wild Year",
-   "url": "https://abovethelaw.com/2026/12/law-schools-are-bracing-for-another-wild-year/",
-   "source": "Above the Law",
-   "date": "2026-12-02",
-   "ts": "2026-12-02T21:04:00+00:00",
-   "summary": "Accreditation upheaval, federal pressure, loan caps, and AI are all arriving at once.",
-   "tag": "AI"
-  },
-  {
    "title": "Lawmakers Probe Data Security at ID Verification Firms",
    "url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
    "source": "Krebs on Security",
@@ -160,24 +178,6 @@
    "ts": "2026-12-02T15:17:48+00:00",
    "summary": "Lawmakers in the House and Senate are investigating the data security and privacy practices of leading ID verification companies, following the recent data breach at IDScan.net that exposed digital scans of more than…",
    "tag": "Privacy"
-  },
-  {
-   "title": "OpenAI countersues Apple for allegedly stealing trade secrets",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
-   "source": "The Verge",
-   "date": "2026-11-30",
-   "ts": "2026-11-30T19:14:07+00:00",
-   "summary": "Apple sued OpenAI for allegedly stealing trade secrets a few months ago, and now OpenAI has responded, claiming that Apple stole confidential information through a former OpenAI employee. In the countersuit filed in…",
-   "tag": "AI"
-  },
-  {
-   "title": "Cyprus Becomes Espionage Target for Iranian Hackers",
-   "url": "https://www.darkreading.com/cyberattacks-data-breaches/cyprus-espionage-target-iranian-hackers",
-   "source": "Dark Reading",
-   "date": "2026-11-26",
-   "ts": "2026-11-26T08:00:00+00:00",
-   "summary": "A previously undocumented Iranian threat group called \"Volant Manticore\" is targeting Cypriot organizations as part of an intelligence-gathering effort for Tehran.",
-   "tag": "Cyber"
   }
  ]
 }
