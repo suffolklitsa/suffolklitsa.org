@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-04 10:32 UTC",
+ "fetched": "2026-12-04 20:32 UTC",
  "status": {
   "LawSites": "ok 4",
   "Artificial Lawyer": "ok 4",
@@ -18,6 +18,69 @@
  },
  "items": [
   {
+   "title": "Attackers move swiftly to exploit flaws in OpenEMR, open-source tool that serves 200 million patients",
+   "url": "https://cyberscoop.com/openemr-vulnerabilities-exploited-vulncheck-cisa-kev/",
+   "source": "CyberScoop",
+   "date": "2026-12-04",
+   "ts": "2026-12-04T19:21:23+00:00",
+   "summary": "VulnCheck said the first attacks came within 24 hours of public disclosures of the vulnerabilities.",
+   "tag": "Cyber"
+  },
+  {
+   "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
+   "url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
+   "source": "BleepingComputer",
+   "date": "2026-12-04",
+   "ts": "2026-12-04T19:18:19+00:00",
+   "summary": "Hackers are targeting JetBrains TeamCity On-Premises in attacks that exploit a critical vulnerability tracked as CVE-2026-136858 to hijack build agents.…",
+   "tag": "Cyber"
+  },
+  {
+   "title": "NIST mulls more ‘aggressive’ timeline on PQC migration as Google phases out older forms of encryption",
+   "url": "https://cyberscoop.com/nist-post-quantum-encryption-standards-deprecation-timeline/",
+   "source": "CyberScoop",
+   "date": "2026-12-04",
+   "ts": "2026-12-04T17:40:19+00:00",
+   "summary": "Some former government experts suggested the moves are more about preparing for future uncertainty than responding to a current or significant break in encryption.",
+   "tag": "Cyber"
+  },
+  {
+   "title": "DOJ issues guidance on corporate use of AI, saying it will not be a ‘general regulator’ of deployment",
+   "url": "https://therecord.media/artificial-intelligence-doj-regulation",
+   "source": "The Record",
+   "date": "2026-12-04",
+   "ts": "2026-12-04T17:30:00+00:00",
+   "summary": "The Department of Justice issued guidance on how it expects corporations to handle use of artificial intelligence and comply with existing laws while also making clear that it will not act as a “general regulator” of AI…",
+   "tag": "AI"
+  },
+  {
+   "title": "DoorDash says AI tools used to steal user data",
+   "url": "https://therecord.media/doordash-data-breach-used-ai-tools",
+   "source": "The Record",
+   "date": "2026-12-04",
+   "ts": "2026-12-04T16:47:00+00:00",
+   "summary": "DoorDash said cybercriminals stole names, phone numbers and addresses of customers but did not gain access to “full” bank account details, payment card information or passwords.",
+   "tag": "AI"
+  },
+  {
+   "title": "Vibe hacking: AI lowers the bar for tinkerers and attackers",
+   "url": "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/",
+   "source": "BleepingComputer",
+   "date": "2026-12-04",
+   "ts": "2026-12-04T15:00:10+00:00",
+   "summary": "AI-assisted \"vibe hacking\" is making it easier for people to modify their devices, conduct security research, and carry out cyberattacks. Gen Digital examines how AI is lowering the technical barriers to hacking and the…",
+   "tag": "AI"
+  },
+  {
+   "title": "EFF's Reflections from MozFest 2026",
+   "url": "https://www.eff.org/deeplinks/2026/12/effs-reflections-mozfest-2026",
+   "source": "EFF",
+   "date": "2026-12-04",
+   "ts": "2026-12-04T13:00:31+00:00",
+   "summary": "“In a moment when technology feels increasingly centralized, extractive, and controlled, Wilding is a provocation: what happens when we loosen rigid systems and create the conditions for communities and technologies to…",
+   "tag": "Privacy"
+  },
+  {
    "title": "Thomson 1.1 LLM, Simpson Does AI, Netdocuments +",
    "url": "https://www.artificiallawyer.com/2026/12/04/thomson-1-1-llm-simpson-does-ai-netdocuments/",
    "source": "Artificial Lawyer",
@@ -25,24 +88,6 @@
    "ts": "2026-12-04T08:50:35+00:00",
    "summary": "We start this week’s Wrap with news that Thomson Reuters has rolled out a faster and improved version of its own LLM – Thomson 1.1,...",
    "tag": "AI"
-  },
-  {
-   "title": "Woolworths discloses data breach affecting up to 14 million Australians",
-   "url": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/",
-   "source": "BleepingComputer",
-   "date": "2026-12-04",
-   "ts": "2026-12-04T08:38:40+00:00",
-   "summary": "Woolworths Group, the largest supermarket chain in Australia and New Zealand, said today that attackers accessed a customer database containing the personal information of up to 14 million Australians.…",
-   "tag": "Cyber"
-  },
-  {
-   "title": "Hackers exploit new Acronis Backup vulnerability in the wild",
-   "url": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
-   "source": "BleepingComputer",
-   "date": "2026-12-04",
-   "ts": "2026-12-04T07:37:14+00:00",
-   "summary": "Acronis has released hotfixes for an actively exploited vulnerability in its cPanel, WebHost Manager (WHM), and Plesk backup extension.…",
-   "tag": "Cyber"
   },
   {
    "title": "Simpson Thacher’s AI Plan Comes With A Million-Hour Commitment",
@@ -72,24 +117,6 @@
    "tag": "Privacy"
   },
   {
-   "title": "The Justice Department Is Helping Patent Owners Dodge Antitrust Scrutiny",
-   "url": "https://www.eff.org/deeplinks/2026/12/justice-department-helping-patent-owners-dodge-antitrust-scrutiny",
-   "source": "EFF",
-   "date": "2026-12-03",
-   "ts": "2026-12-03T20:30:16+00:00",
-   "summary": "A patent grants its owner a limited monopoly over a certain technology. If a patent covers technology that is integrated into a technical standard, like streaming video, it can give it's owners leverage over an entire…",
-   "tag": "IP"
-  },
-  {
-   "title": "European Commission: Meta likely broke the law by allowing scam ads",
-   "url": "https://therecord.media/ec-says-meta-likely-broke-law-scam-ads",
-   "source": "The Record",
-   "date": "2026-12-03",
-   "ts": "2026-12-03T20:18:00+00:00",
-   "summary": "An initial assessment by European authorities found that Meta repeatedly failed to protect users from scam ads on Instagram and Facebook.",
-   "tag": "Cyber"
-  },
-  {
    "title": "What Lawyers Can Learn About AI From Grand Theft Auto",
    "url": "https://abovethelaw.com/2026/12/what-lawyers-can-learn-about-ai-from-grand-theft-auto/",
    "source": "Above the Law",
@@ -97,15 +124,6 @@
    "ts": "2026-12-03T20:13:00+00:00",
    "summary": "The executive behind the GTA VI indirectly explains why AI isn't replacing lawyers.",
    "tag": "AI"
-  },
-  {
-   "title": "Polish prime minister Donald Tusk alleges NSO Group access to eavesdropping",
-   "url": "https://cyberscoop.com/poland-tusk-nso-group-pegasus-spyware-access/",
-   "source": "CyberScoop",
-   "date": "2026-12-03",
-   "ts": "2026-12-03T18:38:52+00:00",
-   "summary": "NSO has long denied having any operational or access role with its Pegasus spyware.",
-   "tag": "Cyber"
   },
   {
    "title": "The Next Decade of Data Protection: Insights from the 10th edition of the Brussels Privacy Symposium",
@@ -124,15 +142,6 @@
    "ts": "2026-12-03T17:56:08+00:00",
    "summary": "The American Bar Association’s website is down due to what the ABA described as a high volume of AI-powered malicious activity. A notice posted yesterday to the site, and still up as of this writing, said that the ABA…",
    "tag": "AI"
-  },
-  {
-   "title": "Port of Rotterdam investigating theft of employee data",
-   "url": "https://therecord.media/rotterdam-port-cyberattack-data",
-   "source": "The Record",
-   "date": "2026-12-03",
-   "ts": "2026-12-03T17:45:00+00:00",
-   "summary": "The Port of Rotterdam said it recently suffered a cyberattack that gave hackers access to the personal information of its employees.",
-   "tag": "Cyber"
   },
   {
    "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
@@ -159,15 +168,6 @@
    "date": "2026-12-03",
    "ts": "2026-12-03T08:43:07+00:00",
    "summary": "The new model firms have proliferated this year. Now, Manifest, an AI native handling immigration, has in a pioneering move bought another – traditional –...",
-   "tag": "AI"
-  },
-  {
-   "title": "House Dems foreshadow an aggressive tone on AI, regulation",
-   "url": "https://cyberscoop.com/house-democrats-ai-regulation-agentic-hacks-hearing/",
-   "source": "CyberScoop",
-   "date": "2026-12-02",
-   "ts": "2026-12-02T21:31:19+00:00",
-   "summary": "While Democrats signal a desire for new security guardrails on AI companies in response to agentic hacks, Republicans complain the feds aren’t enforcing laws already on the books.",
    "tag": "AI"
   },
   {
