@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-05 10:32 UTC",
+ "fetched": "2026-12-05 20:32 UTC",
  "status": {
   "LawSites": "ok 4",
   "Artificial Lawyer": "ok 4",
@@ -9,14 +9,23 @@
   "Krebs on Security": "ok 1",
   "CyberScoop": "ok 4",
   "BleepingComputer": "ok 4",
-  "Dark Reading": "ok 3",
+  "Dark Reading": "ok 2",
   "Lawfare": "ok 0",
   "FTC": "FAILED (HTTPError); kept 0",
   "The Verge": "ok 0",
-  "TechCrunch": "ok 3",
+  "TechCrunch": "ok 1",
   "Above the Law": "ok 3"
  },
  "items": [
+  {
+   "title": "GL.iNet admits using reverse shells on routers during breach response",
+   "url": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
+   "source": "BleepingComputer",
+   "date": "2026-12-05",
+   "ts": "2026-12-05T15:05:15+00:00",
+   "summary": "GL.iNet has confirmed it initiated reverse-shell connections to customer routers while responding to a November security breach, using an IP address security researchers had previously flagged as suspicious.…",
+   "tag": "Cyber"
+  },
   {
    "title": "Congress Could Put Encrypted Messaging at Risk in Next Week’s Defense Vote",
    "url": "https://www.eff.org/deeplinks/2026/12/congress-could-put-encrypted-messaging-risk-next-weeks-defense-vote",
@@ -69,15 +78,6 @@
    "date": "2026-12-04",
    "ts": "2026-12-04T19:21:23+00:00",
    "summary": "VulnCheck said the first attacks came within 24 hours of public disclosures of the vulnerabilities.",
-   "tag": "Cyber"
-  },
-  {
-   "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
-   "url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
-   "source": "BleepingComputer",
-   "date": "2026-12-04",
-   "ts": "2026-12-04T19:18:19+00:00",
-   "summary": "Hackers are targeting JetBrains TeamCity On-Premises in attacks that exploit a critical vulnerability tracked as CVE-2026-136858 to hijack build agents.…",
    "tag": "Cyber"
   },
   {
