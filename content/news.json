@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-06 10:32 UTC",
+ "fetched": "2026-12-06 20:31 UTC",
  "status": {
   "LawSites": "ok 4",
   "Artificial Lawyer": "ok 4",
@@ -18,22 +18,31 @@
  },
  "items": [
   {
-   "title": "Mixpanel discloses new security breach impacting customers",
-   "url": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
+   "title": "Principal Financial Group hit by cyberattack, takes systems offline",
+   "url": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
    "source": "BleepingComputer",
-   "date": "2026-12-05",
-   "ts": "2026-12-05T20:33:30+00:00",
-   "summary": "Analytics platform Mixpanel has disclosed a new security incident after threat actors exploited a vulnerability in third-party software to gain unauthorized access to its systems.…",
+   "date": "2026-12-06",
+   "ts": "2026-12-06T18:36:49+00:00",
+   "summary": "Principal Financial Group suffered a security breach that prompted the company to take all its systems offline, causing service disruptions for customers over the past several days.…",
    "tag": "Cyber"
   },
   {
-   "title": "GL.iNet admits using reverse shells on routers during breach response",
-   "url": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
+   "title": "FBI urges automated defenses against AI-powered cyberattacks",
+   "url": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
    "source": "BleepingComputer",
-   "date": "2026-12-05",
-   "ts": "2026-12-05T15:05:15+00:00",
-   "summary": "GL.iNet has confirmed it initiated reverse-shell connections to customer routers while responding to a November security breach, using an IP address security researchers had previously flagged as suspicious.…",
-   "tag": "Cyber"
+   "date": "2026-12-06",
+   "ts": "2026-12-06T17:23:14+00:00",
+   "summary": "The FBI is warning that hackers are using artificial intelligence to automate cyberattacks against government agencies and private sector organizations worldwide, urging defenders to automate incident response to…",
+   "tag": "AI"
+  },
+  {
+   "title": "OpenAI, Anthropic say their nonpublic cryptography research presents no ‘immediate threat to the public’",
+   "url": "https://cyberscoop.com/anthropic-openai-cryptography-weaknesses-post-quantum-migration/",
+   "source": "CyberScoop",
+   "date": "2026-12-06",
+   "ts": "2026-12-06T15:27:03+00:00",
+   "summary": "The joint statement strongly suggests that a cryptography apocalypse is not imminent, but the companies still recommended faster post-quantum migration.",
+   "tag": "AI"
   },
   {
    "title": "Congress Could Put Encrypted Messaging at Risk in Next Week’s Defense Vote",
@@ -78,15 +87,6 @@
    "date": "2026-12-04",
    "ts": "2026-12-04T19:21:23+00:00",
    "summary": "VulnCheck said the first attacks came within 24 hours of public disclosures of the vulnerabilities.",
-   "tag": "Cyber"
-  },
-  {
-   "title": "NIST mulls more ‘aggressive’ timeline on PQC migration as Google phases out older forms of encryption",
-   "url": "https://cyberscoop.com/nist-post-quantum-encryption-standards-deprecation-timeline/",
-   "source": "CyberScoop",
-   "date": "2026-12-04",
-   "ts": "2026-12-04T17:40:19+00:00",
-   "summary": "Some former government experts suggested the moves are more about preparing for future uncertainty than responding to a current or significant break in encryption.",
    "tag": "Cyber"
   },
   {
