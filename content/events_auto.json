@@ -1,7 +1,7 @@
 {
- "fetched": "2026-12-07 05:32 ET",
+ "fetched": "2026-12-07 15:32 ET",
  "status": {
-  "coalition": "ok 74",
+  "coalition": "ok 75",
   "luma:cal-Slf1iP6ecIGwbim": "ok 3",
   "luma:cal-emQFVlpgfBmiF0S": "ok 1",
   "bba": "ok 0",
@@ -32,6 +32,18 @@
    "tier": "boston",
    "note": "Part of the All Too Human 2026-27 Speaker Series",
    "source_key": "berkman"
+  },
+  {
+   "date": "2026-12-09",
+   "time": "5:30–8pm",
+   "name": "The Consultant's Unfair Advantage",
+   "host": "Mass AI Coalition",
+   "venue": "One Kendall Square",
+   "cost": "Free",
+   "url": "https://luma.com/kaslvz43",
+   "source": "luma",
+   "tier": "ai",
+   "source_key": "coalition"
   },
   {
    "date": "2026-12-11",

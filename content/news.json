@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-07 10:32 UTC",
+ "fetched": "2026-12-07 20:32 UTC",
  "status": {
   "LawSites": "ok 4",
   "Artificial Lawyer": "ok 4",
@@ -10,21 +10,102 @@
   "CyberScoop": "ok 4",
   "BleepingComputer": "ok 4",
   "Dark Reading": "ok 1",
-  "Lawfare": "ok 0",
+  "Lawfare": "ok 1",
   "FTC": "FAILED (HTTPError); kept 0",
   "The Verge": "ok 0",
   "TechCrunch": "ok 1",
-  "Above the Law": "ok 3"
+  "Above the Law": "ok 2"
  },
  "items": [
   {
-   "title": "Insure Your Legal Agents with Redberry",
-   "url": "https://www.artificiallawyer.com/2026/12/07/insure-your-legal-agents-with-redberry/",
-   "source": "Artificial Lawyer",
+   "title": "The AI Summit: Different Strokes For (Us Legal) Folks",
+   "url": "https://abovethelaw.com/2026/12/the-ai-summit-different-strokes-for-us-legal-folks/",
+   "source": "Above the Law",
    "date": "2026-12-07",
-   "ts": "2026-12-07T10:22:14+00:00",
-   "summary": "We’ve seen Crosby insure its paralegal agent, now Redberry is offering insurance for all types of agents used in a business, including ones for legal...",
-   "tag": "Legal tech"
+   "ts": "2026-12-07T20:14:00+00:00",
+   "summary": "The 2026 summit will focus on what's working now, and how leaders can translate AI investment into greater efficiency.",
+   "tag": "AI"
+  },
+  {
+   "title": "Coordinated scam center compound crackdown in Asia nets arrests, IP address disconnections",
+   "url": "https://cyberscoop.com/fbi-silent-push-operation-blackout-scam-centers-bangkok/",
+   "source": "CyberScoop",
+   "date": "2026-12-07",
+   "ts": "2026-12-07T20:00:00+00:00",
+   "summary": "The FBI, Thai police and the private sector teamed up in a region of the world where much scam center activity is centered.",
+   "tag": "Cyber"
+  },
+  {
+   "title": "HashiCorp GitHub breach exposes keys used to publish software",
+   "url": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/",
+   "source": "BleepingComputer",
+   "date": "2026-12-07",
+   "ts": "2026-12-07T18:25:28+00:00",
+   "summary": "Hackers compromised two HashiCorp bot accounts to run credential-stealing workflows across 12 repositories, including Vault and major Terraform providers, likely stealing release-signing credentials.…",
+   "tag": "Cyber"
+  },
+  {
+   "title": "UN Refugee Agency says 660,000 impacted by data breach",
+   "url": "https://therecord.media/unhcr-says-660000-impacted-data-breach-refugees",
+   "source": "The Record",
+   "date": "2026-12-07",
+   "ts": "2026-12-07T16:22:00+00:00",
+   "summary": "A UNHCR spokesperson told Recorded Future News that the data includes “names, email, employment and other personal details and, for some people, information about their health and the care they received.”",
+   "tag": "Cyber"
+  },
+  {
+   "title": "OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations",
+   "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+   "source": "TechCrunch",
+   "date": "2026-12-07",
+   "ts": "2026-12-07T15:47:33+00:00",
+   "summary": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal.",
+   "tag": "AI"
+  },
+  {
+   "title": "DoorDash hack allegedly exposed 274 million email addresses",
+   "url": "https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/",
+   "source": "BleepingComputer",
+   "date": "2026-12-07",
+   "ts": "2026-12-07T14:51:42+00:00",
+   "summary": "Breach notification service Have I Been Pwned (HIBP) received 274 million unique email addresses allegedly obtained from the DoorDash hack disclosed last week.…",
+   "tag": "Cyber"
+  },
+  {
+   "title": "Greece takes tax portal offline amid investigation into cyberattack",
+   "url": "https://therecord.media/greece-tax-portal-myaade-disruption",
+   "source": "The Record",
+   "date": "2026-12-07",
+   "ts": "2026-12-07T14:32:00+00:00",
+   "summary": "Greece’s online tax portal, myAADE, was temporarily taken offline for nearly three hours on Saturday. Officials have so far found no evidence that citizens’ personal data was leaked.",
+   "tag": "Privacy"
+  },
+  {
+   "title": "Clio Releases Clio Bench, A ‘Judiciary-Grade AI’ Platform for Judges and Court Staff",
+   "url": "https://www.lawnext.com/2026/12/clio-releases-clio-bench-a-judiciary-grade-ai-platform-for-judges-and-court-staff.html",
+   "source": "LawSites",
+   "date": "2026-12-07",
+   "ts": "2026-12-07T14:00:08+00:00",
+   "summary": "Well, that was quick. Barely three months after announcing its expansion into the judiciary, Clio today is launching its first product for that market. Called Clio Bench, it is a platform that provides “judiciary-grade…",
+   "tag": "AI"
+  },
+  {
+   "title": "Apereo hacks show how hard an experienced hacker can go with open-source AI tools",
+   "url": "https://cyberscoop.com/crowdstrike-apereo-hacks-open-source-ai-tools/",
+   "source": "CyberScoop",
+   "date": "2026-12-07",
+   "ts": "2026-12-07T14:00:00+00:00",
+   "summary": "Exclusive research from CrowdStrike reveals how an AI-assisted campaign breached three organizations in five days - getting better every time via human feedback.",
+   "tag": "AI"
+  },
+  {
+   "title": "What the Blue Wave Means for AI Policy",
+   "url": "https://www.lawfaremedia.org/article/what-the-blue-wave-means-for-ai-policy",
+   "source": "Lawfare",
+   "date": "2026-12-07",
+   "ts": "2026-12-07T13:00:00+00:00",
+   "summary": "The midterms won’t end America’s AI patchwork. But they could bring a federal standard, tougher oversight, and closer ties to Europe.",
+   "tag": "AI"
   },
   {
    "title": "Legora Seeks $365k Inhouse Lawyer to Support IPO",
@@ -34,33 +115,6 @@
    "ts": "2026-12-07T08:57:10+00:00",
    "summary": "Legora is advertising for a Head of Corporate Legal who will help the company ‘as we prepare to operate as a public company’. The candidate...",
    "tag": "Legal tech"
-  },
-  {
-   "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
-   "url": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
-   "source": "BleepingComputer",
-   "date": "2026-12-06",
-   "ts": "2026-12-06T21:27:55+00:00",
-   "summary": "An open-source honeypot called ArtexPot turns the tables on the ARTEX AI pentesting framework by exploiting a flaw in the platform to \"hack back\" and compromise the attacker's environment.…",
-   "tag": "AI"
-  },
-  {
-   "title": "Liberty Mutual investigates data breach after hackers email customers",
-   "url": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
-   "source": "BleepingComputer",
-   "date": "2026-12-06",
-   "ts": "2026-12-06T21:01:30+00:00",
-   "summary": "Liberty Mutual is investigating a data breach involving a third-party vendor after a new data extortion group known as Redwire began emailing customers, claiming to have stolen and leaked their personal information.…",
-   "tag": "Cyber"
-  },
-  {
-   "title": "OpenAI, Anthropic say their nonpublic cryptography research presents no ‘immediate threat to the public’",
-   "url": "https://cyberscoop.com/anthropic-openai-cryptography-weaknesses-post-quantum-migration/",
-   "source": "CyberScoop",
-   "date": "2026-12-06",
-   "ts": "2026-12-06T15:27:03+00:00",
-   "summary": "The joint statement strongly suggests that a cryptography apocalypse is not imminent, but the companies still recommended faster post-quantum migration.",
-   "tag": "AI"
   },
   {
    "title": "Congress Could Put Encrypted Messaging at Risk in Next Week’s Defense Vote",
@@ -90,42 +144,6 @@
    "tag": "AI"
   },
   {
-   "title": "American Bar Association: ‘AI-powered malicious activity’ has kept website down for 10 days",
-   "url": "https://therecord.media/american-bar-extended-website-outage-ai-attacks",
-   "source": "The Record",
-   "date": "2026-12-04",
-   "ts": "2026-12-04T21:00:00+00:00",
-   "summary": "The ABA said its website has been subject to 'a high volume of AI-powered malicious activity\" since November 24, and has no time frame for restoration.",
-   "tag": "AI"
-  },
-  {
-   "title": "Attackers move swiftly to exploit flaws in OpenEMR, open-source tool that serves 200 million patients",
-   "url": "https://cyberscoop.com/openemr-vulnerabilities-exploited-vulncheck-cisa-kev/",
-   "source": "CyberScoop",
-   "date": "2026-12-04",
-   "ts": "2026-12-04T19:21:23+00:00",
-   "summary": "VulnCheck said the first attacks came within 24 hours of public disclosures of the vulnerabilities.",
-   "tag": "Cyber"
-  },
-  {
-   "title": "DOJ issues guidance on corporate use of AI, saying it will not be a ‘general regulator’ of deployment",
-   "url": "https://therecord.media/artificial-intelligence-doj-regulation",
-   "source": "The Record",
-   "date": "2026-12-04",
-   "ts": "2026-12-04T17:30:00+00:00",
-   "summary": "The Department of Justice issued guidance on how it expects corporations to handle use of artificial intelligence and comply with existing laws while also making clear that it will not act as a “general regulator” of AI…",
-   "tag": "AI"
-  },
-  {
-   "title": "Simpson Thacher’s AI Plan Comes With A Million-Hour Commitment",
-   "url": "https://abovethelaw.com/2026/12/simpson-thachers-ai-plan-comes-with-a-million-hour-commitment/",
-   "source": "Above the Law",
-   "date": "2026-12-03",
-   "ts": "2026-12-03T21:44:00+00:00",
-   "summary": "The firm says clients still need lawyers’ judgment, even as AI reshapes how legal work gets done.",
-   "tag": "AI"
-  },
-  {
    "title": "What We Missed: 1Password Breached Via GitHub Account",
    "url": "https://www.darkreading.com/cyberattacks-data-breaches/what-we-missed-1password-breached-via-github-account",
    "source": "Dark Reading",
@@ -151,24 +169,6 @@
    "ts": "2026-12-03T17:56:08+00:00",
    "summary": "The American Bar Association’s website is down due to what the ABA described as a high volume of AI-powered malicious activity. A notice posted yesterday to the site, and still up as of this writing, said that the ABA…",
    "tag": "AI"
-  },
-  {
-   "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
-   "url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
-   "source": "TechCrunch",
-   "date": "2026-12-03",
-   "ts": "2026-12-03T16:40:08+00:00",
-   "summary": "Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted efforts to inspect its equipment amid concerns about chip smuggling to China, Nvidia CEO Jensen…",
-   "tag": "AI"
-  },
-  {
-   "title": "Nitro Releases No-Code Desktop App for Automating Document Workflows, Along with MCP for Copilot",
-   "url": "https://www.lawnext.com/2026/12/nitro-releases-no-code-desktop-app-for-automating-document-workflows-along-with-mcp-for-copilot.html",
-   "source": "LawSites",
-   "date": "2026-12-03",
-   "ts": "2026-12-03T15:00:32+00:00",
-   "summary": "Nitro Software today released the Nitro Automate App, a desktop application that lets users build automated PDF document workflows without writing code. The company also released a Model Context Protocol (MCP)…",
-   "tag": "Legal tech"
   },
   {
    "title": "Lawmakers Probe Data Security at ID Verification Firms",
