@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-07 20:32 UTC",
+ "fetched": "2026-12-08 10:32 UTC",
  "status": {
   "LawSites": "ok 4",
   "Artificial Lawyer": "ok 4",
@@ -13,10 +13,82 @@
   "Lawfare": "ok 1",
   "FTC": "FAILED (HTTPError); kept 0",
   "The Verge": "ok 0",
-  "TechCrunch": "ok 1",
+  "TechCrunch": "ok 2",
   "Above the Law": "ok 2"
  },
  "items": [
+  {
+   "title": "Legora Builds Irish Team After Japan Move",
+   "url": "https://www.artificiallawyer.com/2026/12/08/legora-builds-irish-team-after-japan-move/",
+   "source": "Artificial Lawyer",
+   "date": "2026-12-08",
+   "ts": "2026-12-08T10:08:24+00:00",
+   "summary": "Looks like it’s Legora’s month….They’ve now announced they plan to launch a permanent team in Ireland after serving the market remotely. This also follows the...",
+   "tag": "Legal tech"
+  },
+  {
+   "title": "Australia Post discloses data breach affecting 5 million customers",
+   "url": "https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/",
+   "source": "BleepingComputer",
+   "date": "2026-12-08",
+   "ts": "2026-12-08T09:57:06+00:00",
+   "summary": "Australia Post has disclosed a data breach after attackers stole the data of 5 million customers and 335,000 current and former employees.…",
+   "tag": "Cyber"
+  },
+  {
+   "title": "Beamon AI Launches DeepJur Legal Research Platform",
+   "url": "https://www.artificiallawyer.com/2026/12/08/beamon-ai-launches-deepjur-legal-research-platform/",
+   "source": "Artificial Lawyer",
+   "date": "2026-12-08",
+   "ts": "2026-12-08T09:09:01+00:00",
+   "summary": "Beamon AI – which is part of Bryter – has launched a new legal research platform, DeepJur, designed to work with AI agents. The move...",
+   "tag": "AI"
+  },
+  {
+   "title": "Woolworths shuts down website, online shopping after new breach",
+   "url": "https://www.bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach/",
+   "source": "BleepingComputer",
+   "date": "2026-12-08",
+   "ts": "2026-12-08T08:38:40+00:00",
+   "summary": "Retail giant Woolworths, which operates Australia's largest supermarket chain, has shut down its website and online shopping after a new security breach.…",
+   "tag": "Cyber"
+  },
+  {
+   "title": "Meta debuts WhatsApp scam alerts, powered by machine learning",
+   "url": "https://cyberscoop.com/meta-whatsapp-scam-alert-on-device-machine-learning/",
+   "source": "CyberScoop",
+   "date": "2026-12-08",
+   "ts": "2026-12-08T05:00:00+00:00",
+   "summary": "The optional feature prioritizes user control, no content leaving a device and no automatic reporting, the company said.",
+   "tag": "AI"
+  },
+  {
+   "title": "EFF to Supreme Court: Apple Can’t Evade Court Orders Meant to Protect Competition",
+   "url": "https://www.eff.org/deeplinks/2026/12/eff-supreme-court-apple-cant-evade-court-orders-meant-protect-competition",
+   "source": "EFF",
+   "date": "2026-12-08",
+   "ts": "2026-12-08T02:58:45+00:00",
+   "summary": "When you buy a phone, even an iPhone, you should be able to learn about cheaper ways to purchase digital content, including subscriptions, premium app features, ebooks, and games. But for years, Apple has banned app…",
+   "tag": "Legal tech"
+  },
+  {
+   "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+   "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+   "source": "TechCrunch",
+   "date": "2026-12-07",
+   "ts": "2026-12-07T21:23:35+00:00",
+   "summary": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
+   "tag": "AI"
+  },
+  {
+   "title": "Under pressure from Australia, Meta says it has removed 1.5 million under-16 accounts",
+   "url": "https://therecord.media/australia-under-16-social-media-ban-meta",
+   "source": "The Record",
+   "date": "2026-12-07",
+   "ts": "2026-12-07T20:44:00+00:00",
+   "summary": "A year into Australia's trailblazing ban of social media usage by children under 16, Meta says it's blocked more than a million accounts.",
+   "tag": "Cyber"
+  },
   {
    "title": "The AI Summit: Different Strokes For (Us Legal) Folks",
    "url": "https://abovethelaw.com/2026/12/the-ai-summit-different-strokes-for-us-legal-folks/",
@@ -27,21 +99,21 @@
    "tag": "AI"
   },
   {
+   "title": "Apps for Detecting Hidden Cameras Generally Don't Work, EFF Report Finds",
+   "url": "https://www.eff.org/press/releases/apps-detecting-hidden-cameras-generally-dont-work-eff-report-finds",
+   "source": "EFF",
+   "date": "2026-12-07",
+   "ts": "2026-12-07T20:00:33+00:00",
+   "summary": "Poor-performing Apps Could Lull Vulnerable People into False Sense of Security SAN FRANCISCO – The top 20 hidden camera detector apps on the market are highly unreliable, potentially creating a dangerous false sense of…",
+   "tag": "Privacy"
+  },
+  {
    "title": "Coordinated scam center compound crackdown in Asia nets arrests, IP address disconnections",
    "url": "https://cyberscoop.com/fbi-silent-push-operation-blackout-scam-centers-bangkok/",
    "source": "CyberScoop",
    "date": "2026-12-07",
    "ts": "2026-12-07T20:00:00+00:00",
    "summary": "The FBI, Thai police and the private sector teamed up in a region of the world where much scam center activity is centered.",
-   "tag": "Cyber"
-  },
-  {
-   "title": "HashiCorp GitHub breach exposes keys used to publish software",
-   "url": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/",
-   "source": "BleepingComputer",
-   "date": "2026-12-07",
-   "ts": "2026-12-07T18:25:28+00:00",
-   "summary": "Hackers compromised two HashiCorp bot accounts to run credential-stealing workflows across 12 repositories, including Vault and major Terraform providers, likely stealing release-signing credentials.…",
    "tag": "Cyber"
   },
   {
@@ -54,31 +126,13 @@
    "tag": "Cyber"
   },
   {
-   "title": "OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations",
+   "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
    "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
    "source": "TechCrunch",
    "date": "2026-12-07",
    "ts": "2026-12-07T15:47:33+00:00",
    "summary": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal.",
    "tag": "AI"
-  },
-  {
-   "title": "DoorDash hack allegedly exposed 274 million email addresses",
-   "url": "https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/",
-   "source": "BleepingComputer",
-   "date": "2026-12-07",
-   "ts": "2026-12-07T14:51:42+00:00",
-   "summary": "Breach notification service Have I Been Pwned (HIBP) received 274 million unique email addresses allegedly obtained from the DoorDash hack disclosed last week.…",
-   "tag": "Cyber"
-  },
-  {
-   "title": "Greece takes tax portal offline amid investigation into cyberattack",
-   "url": "https://therecord.media/greece-tax-portal-myaade-disruption",
-   "source": "The Record",
-   "date": "2026-12-07",
-   "ts": "2026-12-07T14:32:00+00:00",
-   "summary": "Greece’s online tax portal, myAADE, was temporarily taken offline for nearly three hours on Saturday. Officials have so far found no evidence that citizens’ personal data was leaked.",
-   "tag": "Privacy"
   },
   {
    "title": "Clio Releases Clio Bench, A ‘Judiciary-Grade AI’ Platform for Judges and Court Staff",
@@ -90,57 +144,12 @@
    "tag": "AI"
   },
   {
-   "title": "Apereo hacks show how hard an experienced hacker can go with open-source AI tools",
-   "url": "https://cyberscoop.com/crowdstrike-apereo-hacks-open-source-ai-tools/",
-   "source": "CyberScoop",
-   "date": "2026-12-07",
-   "ts": "2026-12-07T14:00:00+00:00",
-   "summary": "Exclusive research from CrowdStrike reveals how an AI-assisted campaign breached three organizations in five days - getting better every time via human feedback.",
-   "tag": "AI"
-  },
-  {
    "title": "What the Blue Wave Means for AI Policy",
    "url": "https://www.lawfaremedia.org/article/what-the-blue-wave-means-for-ai-policy",
    "source": "Lawfare",
    "date": "2026-12-07",
    "ts": "2026-12-07T13:00:00+00:00",
    "summary": "The midterms won’t end America’s AI patchwork. But they could bring a federal standard, tougher oversight, and closer ties to Europe.",
-   "tag": "AI"
-  },
-  {
-   "title": "Legora Seeks $365k Inhouse Lawyer to Support IPO",
-   "url": "https://www.artificiallawyer.com/2026/12/07/legora-seeks-365k-inhouse-lawyer-to-support-ipo/",
-   "source": "Artificial Lawyer",
-   "date": "2026-12-07",
-   "ts": "2026-12-07T08:57:10+00:00",
-   "summary": "Legora is advertising for a Head of Corporate Legal who will help the company ‘as we prepare to operate as a public company’. The candidate...",
-   "tag": "Legal tech"
-  },
-  {
-   "title": "Congress Could Put Encrypted Messaging at Risk in Next Week’s Defense Vote",
-   "url": "https://www.eff.org/deeplinks/2026/12/congress-could-put-encrypted-messaging-risk-next-weeks-defense-vote",
-   "source": "EFF",
-   "date": "2026-12-05",
-   "ts": "2026-12-05T00:04:57+00:00",
-   "summary": "Congress is likely to vote next week on “must-pass” legislation that could include the STOP CSAM Act, a bill that threatens the privacy and security of anyone who uses encrypted messaging. In July, Senator Josh Hawley…",
-   "tag": "Privacy"
-  },
-  {
-   "title": "How EFF and Certbot Are Working to Protect Websites",
-   "url": "https://www.eff.org/deeplinks/2026/12/how-eff-and-certbot-are-working-protect-websites",
-   "source": "EFF",
-   "date": "2026-12-04",
-   "ts": "2026-12-04T23:38:28+00:00",
-   "summary": "Earlier this week, news broke about encryption algorithms that will require an urgent push from industry to remedy. Right now, there’s a lot of work to do to protect people’s privacy, but we’re hard at work getting…",
-   "tag": "Privacy"
-  },
-  {
-   "title": "The 10th Circuit’s New AI Rules: Rules For Rules’ Sake?",
-   "url": "https://abovethelaw.com/2026/12/the-10th-circuits-new-ai-rules-rules-for-rules-sake/",
-   "source": "Above the Law",
-   "date": "2026-12-04",
-   "ts": "2026-12-04T22:34:00+00:00",
-   "summary": "Most rules directed toward AI are designed to help the courts more than the litigants.",
    "tag": "AI"
   },
   {
@@ -160,15 +169,6 @@
    "ts": "2026-12-03T18:34:16+00:00",
    "summary": "Co-author: Valentina Curatella Editors: Bianca-Ioana Marcu and Gabriela Zanfir-Fortuna This year’s Brussels Privacy Symposium, held on 13 October 2026, marked a decade of discussion and scholarship on data protection.…",
    "tag": "Privacy"
-  },
-  {
-   "title": "ABA Website Goes Down Due to AI-Powered Attacks",
-   "url": "https://www.lawnext.com/2026/12/aba-website-goes-down-due-to-ai-powered-attacks.html",
-   "source": "LawSites",
-   "date": "2026-12-03",
-   "ts": "2026-12-03T17:56:08+00:00",
-   "summary": "The American Bar Association’s website is down due to what the ABA described as a high volume of AI-powered malicious activity. A notice posted yesterday to the site, and still up as of this writing, said that the ABA…",
-   "tag": "AI"
   },
   {
    "title": "Lawmakers Probe Data Security at ID Verification Firms",
