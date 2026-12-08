@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-08 10:32 UTC",
+ "fetched": "2026-12-08 20:32 UTC",
  "status": {
   "LawSites": "ok 4",
   "Artificial Lawyer": "ok 4",
@@ -10,13 +10,121 @@
   "CyberScoop": "ok 4",
   "BleepingComputer": "ok 4",
   "Dark Reading": "ok 1",
-  "Lawfare": "ok 1",
+  "Lawfare": "ok 2",
   "FTC": "FAILED (HTTPError); kept 0",
-  "The Verge": "ok 0",
-  "TechCrunch": "ok 2",
+  "The Verge": "ok 1",
+  "TechCrunch": "ok 4",
   "Above the Law": "ok 2"
  },
  "items": [
+  {
+   "title": "Keeping the Public in the Dark? There’s an Award for That.",
+   "url": "https://www.eff.org/deeplinks/2026/12/keeping-public-dark-theres-award",
+   "source": "EFF",
+   "date": "2026-12-08",
+   "ts": "2026-12-08T20:22:30+00:00",
+   "summary": "Government secrecy deserves the spotlight. The Electronic Frontier Foundation and MuckRock are seeking nominations for the 2027 Foilies. This post was originally written by MuckRock editor Anna Massoglia and published…",
+   "tag": "Privacy"
+  },
+  {
+   "title": "DOJ’s Legal Theory For Funding Trump’s Arch With Kids’ Privacy Money Lives In A Memo You Can’t Read",
+   "url": "https://abovethelaw.com/2026/12/dojs-legal-theory-for-funding-trumps-arch-with-kids-privacy-money-lives-in-a-memo-you-cant-read/",
+   "source": "Above the Law",
+   "date": "2026-12-08",
+   "ts": "2026-12-08T20:03:00+00:00",
+   "summary": "Not a dime for the kids, but plenty for 'Me.'",
+   "tag": "Privacy"
+  },
+  {
+   "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+   "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+   "source": "TechCrunch",
+   "date": "2026-12-08",
+   "ts": "2026-12-08T19:45:07+00:00",
+   "summary": "Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms.",
+   "tag": "AI"
+  },
+  {
+   "title": "EU votes Wednesday on sanctions against Iran over French fridge hacks",
+   "url": "https://cyberscoop.com/eu-cyber-sanctions-iran-irgc-french-supermarket-refrigeration-hacks/",
+   "source": "CyberScoop",
+   "date": "2026-12-08",
+   "ts": "2026-12-08T19:31:33+00:00",
+   "summary": "The sanctions are likely to include travel restrictions and asset freezes on three Iranian members of the Islamic Revolutionary Guard Corps identified in a French government report.",
+   "tag": "Cyber"
+  },
+  {
+   "title": "Major cyber info-sharing law would get a brief reprieve under House spending bill",
+   "url": "https://therecord.media/cisa-2015-info-sharing-renewal-house-cr",
+   "source": "The Record",
+   "date": "2026-12-08",
+   "ts": "2026-12-08T19:23:00+00:00",
+   "summary": "CISA 2015, which provides legal safeguards for industry to share threat data with other organizations and the federal government, is part of the House's stopgap spending bill.",
+   "tag": "Cyber"
+  },
+  {
+   "title": "Former cyber chiefs and CISOs rally behind Kirsten Davies ahead of confirmation vote",
+   "url": "https://cyberscoop.com/kirsten-davies-national-cyber-director-nomination-endorsement/",
+   "source": "CyberScoop",
+   "date": "2026-12-08",
+   "ts": "2026-12-08T18:14:31+00:00",
+   "summary": "CyberScoop is first to report on the letter sent to the Senate panel that will vet her nomination this week.",
+   "tag": "Cyber"
+  },
+  {
+   "title": "Australian postal service hack impacts 5 million, exposes employee salary and investment data",
+   "url": "https://therecord.media/australia-post-hacked-employee-customer-data-breached",
+   "source": "The Record",
+   "date": "2026-12-08",
+   "ts": "2026-12-08T18:08:00+00:00",
+   "summary": "Australia Post's current and former employees fared worse in a recent data breach than customers did — their stolen information included salary information and retirement fund names.",
+   "tag": "Cyber"
+  },
+  {
+   "title": "Nestlé investigates cyberattack claimed by two hacking groups",
+   "url": "https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/",
+   "source": "BleepingComputer",
+   "date": "2026-12-08",
+   "ts": "2026-12-08T16:41:24+00:00",
+   "summary": "Swiss food and beverage giant Nestlé is investigating a cybersecurity incident after two hacking groups claimed they breached the company's systems and stole corporate data.…",
+   "tag": "Cyber"
+  },
+  {
+   "title": "Scaling Laws: Live at ASU Law with Dr. Nathan Johnson on Energy Abundance",
+   "url": "https://www.lawfaremedia.org/article/scaling-laws--live-at-asu-law-with-dr.-nathan-johnson-on-energy-abundance",
+   "source": "Lawfare",
+   "date": "2026-12-08",
+   "ts": "2026-12-08T14:50:45+00:00",
+   "summary": "Kevin Frazier, director of the AI Innovation and Law Program and the University of Texas School of Law and a Senior Editor at Lawfare, takes the Scaling Laws roadshow to Tempe, Arizona for a conversation about energy…",
+   "tag": "AI"
+  },
+  {
+   "title": "Study Estimates 2% of Federal Court Opinions are Written with the Assistance of AI",
+   "url": "https://www.lawnext.com/2026/12/study-estimates-2-of-federal-court-opinions-are-written-with-the-assistance-of-ai.html",
+   "source": "LawSites",
+   "date": "2026-12-08",
+   "ts": "2026-12-08T13:10:14+00:00",
+   "summary": "Some 2% of the opinions issued by federal courts in the first nine months of this year show signs of AI-assisted writing, and the percentage is higher in state supreme courts, according to a study published Dec. 3 by…",
+   "tag": "AI"
+  },
+  {
+   "title": "New York Times sues SpaceX over Grok copyright infringement",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
+   "source": "The Verge",
+   "date": "2026-12-08",
+   "ts": "2026-12-08T13:09:28+00:00",
+   "summary": "The New York Times is suing Elon Musk's SpaceX for copyright infringement, claiming the company unlawfully used its news articles to train and run its AI chatbot Grok. The lawsuit, filed in a San Francisco federal court…",
+   "tag": "AI"
+  },
+  {
+   "title": "‘We the People’ Must Write the Rules for AI",
+   "url": "https://www.lawfaremedia.org/article/we-the-people--must-write-the-rules-for-ai",
+   "source": "Lawfare",
+   "date": "2026-12-08",
+   "ts": "2026-12-08T12:40:47+00:00",
+   "summary": "Artificial intelligence needs democratic regulation, not “self-policing.”",
+   "tag": "AI"
+  },
   {
    "title": "Legora Builds Irish Team After Japan Move",
    "url": "https://www.artificiallawyer.com/2026/12/08/legora-builds-irish-team-after-japan-move/",
@@ -36,120 +144,12 @@
    "tag": "Cyber"
   },
   {
-   "title": "Beamon AI Launches DeepJur Legal Research Platform",
-   "url": "https://www.artificiallawyer.com/2026/12/08/beamon-ai-launches-deepjur-legal-research-platform/",
-   "source": "Artificial Lawyer",
-   "date": "2026-12-08",
-   "ts": "2026-12-08T09:09:01+00:00",
-   "summary": "Beamon AI – which is part of Bryter – has launched a new legal research platform, DeepJur, designed to work with AI agents. The move...",
-   "tag": "AI"
-  },
-  {
-   "title": "Woolworths shuts down website, online shopping after new breach",
-   "url": "https://www.bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach/",
-   "source": "BleepingComputer",
-   "date": "2026-12-08",
-   "ts": "2026-12-08T08:38:40+00:00",
-   "summary": "Retail giant Woolworths, which operates Australia's largest supermarket chain, has shut down its website and online shopping after a new security breach.…",
-   "tag": "Cyber"
-  },
-  {
-   "title": "Meta debuts WhatsApp scam alerts, powered by machine learning",
-   "url": "https://cyberscoop.com/meta-whatsapp-scam-alert-on-device-machine-learning/",
-   "source": "CyberScoop",
-   "date": "2026-12-08",
-   "ts": "2026-12-08T05:00:00+00:00",
-   "summary": "The optional feature prioritizes user control, no content leaving a device and no automatic reporting, the company said.",
-   "tag": "AI"
-  },
-  {
-   "title": "EFF to Supreme Court: Apple Can’t Evade Court Orders Meant to Protect Competition",
-   "url": "https://www.eff.org/deeplinks/2026/12/eff-supreme-court-apple-cant-evade-court-orders-meant-protect-competition",
-   "source": "EFF",
-   "date": "2026-12-08",
-   "ts": "2026-12-08T02:58:45+00:00",
-   "summary": "When you buy a phone, even an iPhone, you should be able to learn about cheaper ways to purchase digital content, including subscriptions, premium app features, ebooks, and games. But for years, Apple has banned app…",
-   "tag": "Legal tech"
-  },
-  {
-   "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
-   "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
-   "source": "TechCrunch",
-   "date": "2026-12-07",
-   "ts": "2026-12-07T21:23:35+00:00",
-   "summary": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
-   "tag": "AI"
-  },
-  {
-   "title": "Under pressure from Australia, Meta says it has removed 1.5 million under-16 accounts",
-   "url": "https://therecord.media/australia-under-16-social-media-ban-meta",
-   "source": "The Record",
-   "date": "2026-12-07",
-   "ts": "2026-12-07T20:44:00+00:00",
-   "summary": "A year into Australia's trailblazing ban of social media usage by children under 16, Meta says it's blocked more than a million accounts.",
-   "tag": "Cyber"
-  },
-  {
    "title": "The AI Summit: Different Strokes For (Us Legal) Folks",
    "url": "https://abovethelaw.com/2026/12/the-ai-summit-different-strokes-for-us-legal-folks/",
    "source": "Above the Law",
    "date": "2026-12-07",
    "ts": "2026-12-07T20:14:00+00:00",
    "summary": "The 2026 summit will focus on what's working now, and how leaders can translate AI investment into greater efficiency.",
-   "tag": "AI"
-  },
-  {
-   "title": "Apps for Detecting Hidden Cameras Generally Don't Work, EFF Report Finds",
-   "url": "https://www.eff.org/press/releases/apps-detecting-hidden-cameras-generally-dont-work-eff-report-finds",
-   "source": "EFF",
-   "date": "2026-12-07",
-   "ts": "2026-12-07T20:00:33+00:00",
-   "summary": "Poor-performing Apps Could Lull Vulnerable People into False Sense of Security SAN FRANCISCO – The top 20 hidden camera detector apps on the market are highly unreliable, potentially creating a dangerous false sense of…",
-   "tag": "Privacy"
-  },
-  {
-   "title": "Coordinated scam center compound crackdown in Asia nets arrests, IP address disconnections",
-   "url": "https://cyberscoop.com/fbi-silent-push-operation-blackout-scam-centers-bangkok/",
-   "source": "CyberScoop",
-   "date": "2026-12-07",
-   "ts": "2026-12-07T20:00:00+00:00",
-   "summary": "The FBI, Thai police and the private sector teamed up in a region of the world where much scam center activity is centered.",
-   "tag": "Cyber"
-  },
-  {
-   "title": "UN Refugee Agency says 660,000 impacted by data breach",
-   "url": "https://therecord.media/unhcr-says-660000-impacted-data-breach-refugees",
-   "source": "The Record",
-   "date": "2026-12-07",
-   "ts": "2026-12-07T16:22:00+00:00",
-   "summary": "A UNHCR spokesperson told Recorded Future News that the data includes “names, email, employment and other personal details and, for some people, information about their health and the care they received.”",
-   "tag": "Cyber"
-  },
-  {
-   "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
-   "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
-   "source": "TechCrunch",
-   "date": "2026-12-07",
-   "ts": "2026-12-07T15:47:33+00:00",
-   "summary": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal.",
-   "tag": "AI"
-  },
-  {
-   "title": "Clio Releases Clio Bench, A ‘Judiciary-Grade AI’ Platform for Judges and Court Staff",
-   "url": "https://www.lawnext.com/2026/12/clio-releases-clio-bench-a-judiciary-grade-ai-platform-for-judges-and-court-staff.html",
-   "source": "LawSites",
-   "date": "2026-12-07",
-   "ts": "2026-12-07T14:00:08+00:00",
-   "summary": "Well, that was quick. Barely three months after announcing its expansion into the judiciary, Clio today is launching its first product for that market. Called Clio Bench, it is a platform that provides “judiciary-grade…",
-   "tag": "AI"
-  },
-  {
-   "title": "What the Blue Wave Means for AI Policy",
-   "url": "https://www.lawfaremedia.org/article/what-the-blue-wave-means-for-ai-policy",
-   "source": "Lawfare",
-   "date": "2026-12-07",
-   "ts": "2026-12-07T13:00:00+00:00",
-   "summary": "The midterms won’t end America’s AI patchwork. But they could bring a federal standard, tougher oversight, and closer ties to Europe.",
    "tag": "AI"
   },
   {
