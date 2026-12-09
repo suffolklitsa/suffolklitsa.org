@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-09 10:32 UTC",
+ "fetched": "2026-12-09 20:32 UTC",
  "status": {
   "LawSites": "ok 4",
   "Artificial Lawyer": "ok 4",
@@ -10,21 +10,129 @@
   "CyberScoop": "ok 4",
   "BleepingComputer": "ok 4",
   "Dark Reading": "ok 2",
-  "Lawfare": "ok 2",
+  "Lawfare": "ok 0",
   "FTC": "FAILED (HTTPError); kept 0",
-  "The Verge": "ok 1",
-  "TechCrunch": "ok 4",
-  "Above the Law": "ok 1"
+  "The Verge": "ok 2",
+  "TechCrunch": "ok 3",
+  "Above the Law": "ok 3"
  },
  "items": [
   {
-   "title": "FPF Releases Third Annual Report on the State Comprehensive Privacy Law Landscape",
-   "url": "https://fpf.org/blog/fpf-releases-third-annual-report-on-the-state-comprehensive-privacy-law-landscape/",
-   "source": "Future of Privacy Forum",
+   "title": "Congress races to act on CISA 2015 extension, defense cyber provisions, surveillance powers",
+   "url": "https://cyberscoop.com/fisa-section-702-reauthorization-congress-jay-clayton-trump/",
+   "source": "CyberScoop",
    "date": "2026-12-09",
-   "ts": "2026-12-09T10:10:00+00:00",
-   "summary": "After a legislative slowdown in 2025, this year proved to be one of the busiest yet for state privacy law. Twenty-three states now have comprehensive privacy laws on the books, covering nearly half of all Americans, and…",
+   "ts": "2026-12-09T20:00:00+00:00",
+   "summary": "The language is attached to some of the biggest bills Congress is considering during the lame-duck session.",
    "tag": "Privacy"
+  },
+  {
+   "title": "Defenders warn of ‘NemesIIS’ as Microsoft breaks another Patch Tuesday record",
+   "url": "https://therecord.media/microsoft-nemesiis-bug-another-patch-tuesday-record",
+   "source": "The Record",
+   "date": "2026-12-09",
+   "ts": "2026-12-09T19:51:56+00:00",
+   "summary": "A severe vulnerability in web server software for Windows known as Internet Information Services (IIS) is top of mind for incident response firms.",
+   "tag": "Cyber"
+  },
+  {
+   "title": "The DOJ Memo That Turned A Kids’ Privacy Penalty Into Trump’s Arch Fund",
+   "url": "https://abovethelaw.com/2026/12/the-doj-memo-that-turned-a-kids-privacy-penalty-into-trumps-arch-fund/",
+   "source": "Above the Law",
+   "date": "2026-12-09",
+   "ts": "2026-12-09T19:02:00+00:00",
+   "summary": "Dated a month after the TikTok deal, and right around when $300 million landed in the Park Service's donation account.",
+   "tag": "Privacy"
+  },
+  {
+   "title": "Congress Can Take Action Now To Restore Strong Patent Reviews",
+   "url": "https://www.eff.org/deeplinks/2026/12/congress-can-take-action-now-restore-strong-patent-reviews",
+   "source": "EFF",
+   "date": "2026-12-09",
+   "ts": "2026-12-09T18:01:09+00:00",
+   "summary": "Small business owners and independent software developers are already beset by the thousands of bad software patents that get asserted every year. Now, they’re losing the rights they have to effectively challenge…",
+   "tag": "IP"
+  },
+  {
+   "title": "Why Legal Citation Verification Is Essential For AI Legal Research",
+   "url": "https://bit.ly/4jBeLHf",
+   "source": "Above the Law",
+   "date": "2026-12-09",
+   "ts": "2026-12-09T17:38:57+00:00",
+   "summary": "[Sponsored] For generations, Shepard's® has helped attorneys validate legal authority. In today's AI-powered legal landscape, that foundation is more important than ever—and it continues to evolve.",
+   "tag": "AI"
+  },
+  {
+   "title": "International Bank of Commerce says hackers stole customer data before extortion threat",
+   "url": "https://therecord.media/texas-bank-cyberattack-ransomware",
+   "source": "The Record",
+   "date": "2026-12-09",
+   "ts": "2026-12-09T17:30:00+00:00",
+   "summary": "The Texas-based parent company of International Bank of Commerce said hackers stole Social Security numbers and account details of troves of its customers during a cybersecurity incident in November.",
+   "tag": "Cyber"
+  },
+  {
+   "title": "Jason Boehmig on Building AGI for Law at OpenAI",
+   "url": "https://www.lawnext.com/2026/12/jason-boehmig-on-building-agi-for-law-at-openai.html",
+   "source": "LawSites",
+   "date": "2026-12-09",
+   "ts": "2026-12-09T17:09:04+00:00",
+   "summary": "Last June, Jason Boehmig took on a new job, joining OpenAI as the general manager leading the company’s push into the legal industry. His LinkedIn tagline puts it more bluntly. It says he’s building AGI for law. In…",
+   "tag": "AI"
+  },
+  {
+   "title": "🔞 New Year, New Age Gates | EFFector 38.22",
+   "url": "https://www.eff.org/deeplinks/2026/12/new-year-new-age-gates-effector-3822",
+   "source": "EFF",
+   "date": "2026-12-09",
+   "ts": "2026-12-09T17:02:25+00:00",
+   "summary": "Come January 2027, everyday social media browsing in two of the country's largest states will look noticeably different. Under the guise of safety, age-gating mandates in California and New York will trade away everyday…",
+   "tag": "Privacy"
+  },
+  {
+   "title": "Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE",
+   "url": "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/",
+   "source": "BleepingComputer",
+   "date": "2026-12-09",
+   "ts": "2026-12-09T15:52:58+00:00",
+   "summary": "A new vulnerability dubbed IIS2Bleed (CVE-2026-145705) in Microsoft Windows allows unauthenticated remote attackers to read server memory and steal sensitive data, potentially leading to remote code execution (RCE)…",
+   "tag": "Cyber"
+  },
+  {
+   "title": "This tiny pink gadget from Amazon listened to my conversations for four days, and everyone else’s, too",
+   "url": "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/",
+   "source": "TechCrunch",
+   "date": "2026-12-09",
+   "ts": "2026-12-09T14:00:00+00:00",
+   "summary": "Amazon's Bee Eclipse is an always-on AI device that continues a troubling onslaught of gadgets that threaten privacy.",
+   "tag": "AI"
+  },
+  {
+   "title": "New York governor says she made ‘over 500’ reforms with the help of AI",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms",
+   "source": "The Verge",
+   "date": "2026-12-09",
+   "ts": "2026-12-09T11:21:14+00:00",
+   "summary": "New York Governor Kathy Hochul announced hundreds of regulatory reforms and changes across dozens of state agencies on Wednesday as part of a sweeping effort to cut red tape using artificial intelligence - with more…",
+   "tag": "AI"
+  },
+  {
+   "title": "Emerging ransomware gang uses custom tool to take out security software",
+   "url": "https://cyberscoop.com/systemkiller-byovd-tool-emperador-ransomware-symantec/",
+   "source": "CyberScoop",
+   "date": "2026-12-09",
+   "ts": "2026-12-09T11:00:00+00:00",
+   "summary": "Emperador employs SystemKiller, which relies on fewer steps than usual to do its job, according to Symantec.",
+   "tag": "Cyber"
+  },
+  {
+   "title": "Emperador ransomware uses new SystemKiller tool to disable security",
+   "url": "https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/",
+   "source": "BleepingComputer",
+   "date": "2026-12-09",
+   "ts": "2026-12-09T11:00:00+00:00",
+   "summary": "A relatively new ransomware group called Emperador is using a Microsoft-signed, custom tool called SystemKiller that can disable security products from 30 vendors before encrypting files.…",
+   "tag": "Cyber"
   },
   {
    "title": "Legal AI Has Won the Inhouse Battle – Survey",
@@ -34,15 +142,6 @@
    "ts": "2026-12-09T09:11:58+00:00",
    "summary": "While inhouse lawyers were once sceptical about AI, or simply didn’t deploy tools that used the technology, a new survey by Relativity shows that 87%...",
    "tag": "AI"
-  },
-  {
-   "title": "NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks",
-   "url": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/",
-   "source": "BleepingComputer",
-   "date": "2026-12-09",
-   "ts": "2026-12-09T09:00:37+00:00",
-   "summary": "A critical vulnerability dubbed NemesIIS (CVE-2026-142748) in Microsoft's Internet Information Services (IIS) web server and ASP.NET can be exploited with a single unauthenticated HTTP request to breach corporate…",
-   "tag": "Cyber"
   },
   {
    "title": "BigHand Predictions: AI Will Reshape the Law Firm Pyramid",
@@ -72,111 +171,12 @@
    "tag": "Cyber"
   },
   {
-   "title": "UK launches long-delayed National Cyber Action Plan",
-   "url": "https://therecord.media/uk-national-cyber-action-plan",
-   "source": "The Record",
-   "date": "2026-12-09",
-   "ts": "2026-12-09T00:00:00+00:00",
-   "summary": "The British government is launching its long-delayed National Cyber Action Plan on Wednesday, arguing that the most important step the country can take to defend itself against criminal and state-sponsored hackers is to…",
-   "tag": "Cyber"
-  },
-  {
    "title": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
    "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
    "source": "TechCrunch",
    "date": "2026-12-08",
    "ts": "2026-12-08T23:06:51+00:00",
    "summary": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building…",
-   "tag": "AI"
-  },
-  {
-   "title": "Anthropic blocks AI-assisted cryptanalysis amid fears of ECC weakness",
-   "url": "https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/",
-   "source": "BleepingComputer",
-   "date": "2026-12-08",
-   "ts": "2026-12-08T22:56:57+00:00",
-   "summary": "Anthropic has introduced new safeguards and updated its usage policy to prevent its Claude AI models from developing new methods to break widely used cryptography, amid growing concerns over a reported weakness in…",
-   "tag": "AI"
-  },
-  {
-   "title": "UK unveils rules to ban children under 16 from social media starting in May",
-   "url": "https://therecord.media/uk-unveils-rules-to-ban-children-under-16-from-social-media",
-   "source": "The Record",
-   "date": "2026-12-08",
-   "ts": "2026-12-08T21:30:00+00:00",
-   "summary": "The newly submitted regulations are the result of months of work by the UK executive branch, which announced it was drawing up a proposal in June.",
-   "tag": "Cyber"
-  },
-  {
-   "title": "Microsoft December Patch Tuesday covers 1,329 vulnerabilities, including two under active exploitation",
-   "url": "https://cyberscoop.com/microsoft-december-2026-patch-tuesday-1329-vulnerabilities/",
-   "source": "CyberScoop",
-   "date": "2026-12-08",
-   "ts": "2026-12-08T20:49:55+00:00",
-   "summary": "Microsoft’s December Patch Tuesday addresses 1,329 vulnerabilities across its product lines, including two that the company says show signs of active exploitation, according to its Security Response Center. The release…",
-   "tag": "Cyber"
-  },
-  {
-   "title": "Keeping the Public in the Dark? There’s an Award for That.",
-   "url": "https://www.eff.org/deeplinks/2026/12/keeping-public-dark-theres-award",
-   "source": "EFF",
-   "date": "2026-12-08",
-   "ts": "2026-12-08T20:22:30+00:00",
-   "summary": "Government secrecy deserves the spotlight. The Electronic Frontier Foundation and MuckRock are seeking nominations for the 2027 Foilies. This post was originally written by MuckRock editor Anna Massoglia and published…",
-   "tag": "Privacy"
-  },
-  {
-   "title": "DOJ’s Legal Theory For Funding Trump’s Arch With Kids’ Privacy Money Lives In A Memo You Can’t Read",
-   "url": "https://abovethelaw.com/2026/12/dojs-legal-theory-for-funding-trumps-arch-with-kids-privacy-money-lives-in-a-memo-you-cant-read/",
-   "source": "Above the Law",
-   "date": "2026-12-08",
-   "ts": "2026-12-08T20:03:00+00:00",
-   "summary": "Not a dime for the kids, but plenty for 'Me.'",
-   "tag": "Privacy"
-  },
-  {
-   "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
-   "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
-   "source": "TechCrunch",
-   "date": "2026-12-08",
-   "ts": "2026-12-08T19:45:07+00:00",
-   "summary": "Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms.",
-   "tag": "AI"
-  },
-  {
-   "title": "EU votes Wednesday on sanctions against Iran over French fridge hacks",
-   "url": "https://cyberscoop.com/eu-cyber-sanctions-iran-irgc-french-supermarket-refrigeration-hacks/",
-   "source": "CyberScoop",
-   "date": "2026-12-08",
-   "ts": "2026-12-08T19:31:33+00:00",
-   "summary": "The sanctions are likely to include travel restrictions and asset freezes on three Iranian members of the Islamic Revolutionary Guard Corps identified in a French government report.",
-   "tag": "Cyber"
-  },
-  {
-   "title": "Scaling Laws: Live at ASU Law with Dr. Nathan Johnson on Energy Abundance",
-   "url": "https://www.lawfaremedia.org/article/scaling-laws--live-at-asu-law-with-dr.-nathan-johnson-on-energy-abundance",
-   "source": "Lawfare",
-   "date": "2026-12-08",
-   "ts": "2026-12-08T14:50:45+00:00",
-   "summary": "Kevin Frazier, director of the AI Innovation and Law Program and the University of Texas School of Law and a Senior Editor at Lawfare, takes the Scaling Laws roadshow to Tempe, Arizona for a conversation about energy…",
-   "tag": "AI"
-  },
-  {
-   "title": "Study Estimates 2% of Federal Court Opinions are Written with the Assistance of AI",
-   "url": "https://www.lawnext.com/2026/12/study-estimates-2-of-federal-court-opinions-are-written-with-the-assistance-of-ai.html",
-   "source": "LawSites",
-   "date": "2026-12-08",
-   "ts": "2026-12-08T13:10:14+00:00",
-   "summary": "Some 2% of the opinions issued by federal courts in the first nine months of this year show signs of AI-assisted writing, and the percentage is higher in state supreme courts, according to a study published Dec. 3 by…",
-   "tag": "AI"
-  },
-  {
-   "title": "New York Times sues SpaceX over Grok copyright infringement",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
-   "source": "The Verge",
-   "date": "2026-12-08",
-   "ts": "2026-12-08T13:09:28+00:00",
-   "summary": "The New York Times is suing Elon Musk's SpaceX for copyright infringement, claiming the company unlawfully used its news articles to train and run its AI chatbot Grok. The lawsuit, filed in a San Francisco federal court…",
    "tag": "AI"
   }
  ]
