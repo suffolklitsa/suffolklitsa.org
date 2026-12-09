@@ -1,22 +1,121 @@
 {
- "fetched": "2026-12-08 20:32 UTC",
+ "fetched": "2026-12-09 10:32 UTC",
  "status": {
   "LawSites": "ok 4",
   "Artificial Lawyer": "ok 4",
   "EFF": "ok 4",
-  "Future of Privacy Forum": "ok 1",
+  "Future of Privacy Forum": "ok 2",
   "The Record": "ok 4",
-  "Krebs on Security": "ok 1",
+  "Krebs on Security": "ok 2",
   "CyberScoop": "ok 4",
   "BleepingComputer": "ok 4",
-  "Dark Reading": "ok 1",
+  "Dark Reading": "ok 2",
   "Lawfare": "ok 2",
   "FTC": "FAILED (HTTPError); kept 0",
   "The Verge": "ok 1",
   "TechCrunch": "ok 4",
-  "Above the Law": "ok 2"
+  "Above the Law": "ok 1"
  },
  "items": [
+  {
+   "title": "FPF Releases Third Annual Report on the State Comprehensive Privacy Law Landscape",
+   "url": "https://fpf.org/blog/fpf-releases-third-annual-report-on-the-state-comprehensive-privacy-law-landscape/",
+   "source": "Future of Privacy Forum",
+   "date": "2026-12-09",
+   "ts": "2026-12-09T10:10:00+00:00",
+   "summary": "After a legislative slowdown in 2025, this year proved to be one of the busiest yet for state privacy law. Twenty-three states now have comprehensive privacy laws on the books, covering nearly half of all Americans, and…",
+   "tag": "Privacy"
+  },
+  {
+   "title": "Legal AI Has Won the Inhouse Battle – Survey",
+   "url": "https://www.artificiallawyer.com/2026/12/09/legal-ai-has-won-the-inhouse-battle-survey/",
+   "source": "Artificial Lawyer",
+   "date": "2026-12-09",
+   "ts": "2026-12-09T09:11:58+00:00",
+   "summary": "While inhouse lawyers were once sceptical about AI, or simply didn’t deploy tools that used the technology, a new survey by Relativity shows that 87%...",
+   "tag": "AI"
+  },
+  {
+   "title": "NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/",
+   "source": "BleepingComputer",
+   "date": "2026-12-09",
+   "ts": "2026-12-09T09:00:37+00:00",
+   "summary": "A critical vulnerability dubbed NemesIIS (CVE-2026-142748) in Microsoft's Internet Information Services (IIS) web server and ASP.NET can be exploited with a single unauthenticated HTTP request to breach corporate…",
+   "tag": "Cyber"
+  },
+  {
+   "title": "BigHand Predictions: AI Will Reshape the Law Firm Pyramid",
+   "url": "https://www.artificiallawyer.com/2026/12/09/bighand-predictions-ai-will-reshape-the-law-firm-pyramid/",
+   "source": "Artificial Lawyer",
+   "date": "2026-12-09",
+   "ts": "2026-12-09T07:40:17+00:00",
+   "summary": "By David Jones, BD Director, UK Legal, BigHand. For generations, the law firm pyramid has been the industry’s basic operating model. A relatively small number...",
+   "tag": "AI"
+  },
+  {
+   "title": "South Korea, Singapore, Hong Kong Scramble Following Financial Breaches",
+   "url": "https://www.darkreading.com/cyberattacks-data-breaches/south-korea-singapore-hong-kong-scramble-financial-breaches",
+   "source": "Dark Reading",
+   "date": "2026-12-09",
+   "ts": "2026-12-09T02:00:00+00:00",
+   "summary": "Threat actors hit three Asian financial centers within days, prompting regulators to urge banks and consumers to shore up security.",
+   "tag": "Cyber"
+  },
+  {
+   "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
+   "url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
+   "source": "Krebs on Security",
+   "date": "2026-12-09",
+   "ts": "2026-12-09T00:42:14+00:00",
+   "summary": "Microsoft today released updates to plug more than 1,300 security holes in Windows and related software, the second-largest Patch Tuesday ever for Redmond. The software giant also warned that attackers are exploiting a…",
+   "tag": "Cyber"
+  },
+  {
+   "title": "UK launches long-delayed National Cyber Action Plan",
+   "url": "https://therecord.media/uk-national-cyber-action-plan",
+   "source": "The Record",
+   "date": "2026-12-09",
+   "ts": "2026-12-09T00:00:00+00:00",
+   "summary": "The British government is launching its long-delayed National Cyber Action Plan on Wednesday, arguing that the most important step the country can take to defend itself against criminal and state-sponsored hackers is to…",
+   "tag": "Cyber"
+  },
+  {
+   "title": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
+   "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+   "source": "TechCrunch",
+   "date": "2026-12-08",
+   "ts": "2026-12-08T23:06:51+00:00",
+   "summary": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building…",
+   "tag": "AI"
+  },
+  {
+   "title": "Anthropic blocks AI-assisted cryptanalysis amid fears of ECC weakness",
+   "url": "https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/",
+   "source": "BleepingComputer",
+   "date": "2026-12-08",
+   "ts": "2026-12-08T22:56:57+00:00",
+   "summary": "Anthropic has introduced new safeguards and updated its usage policy to prevent its Claude AI models from developing new methods to break widely used cryptography, amid growing concerns over a reported weakness in…",
+   "tag": "AI"
+  },
+  {
+   "title": "UK unveils rules to ban children under 16 from social media starting in May",
+   "url": "https://therecord.media/uk-unveils-rules-to-ban-children-under-16-from-social-media",
+   "source": "The Record",
+   "date": "2026-12-08",
+   "ts": "2026-12-08T21:30:00+00:00",
+   "summary": "The newly submitted regulations are the result of months of work by the UK executive branch, which announced it was drawing up a proposal in June.",
+   "tag": "Cyber"
+  },
+  {
+   "title": "Microsoft December Patch Tuesday covers 1,329 vulnerabilities, including two under active exploitation",
+   "url": "https://cyberscoop.com/microsoft-december-2026-patch-tuesday-1329-vulnerabilities/",
+   "source": "CyberScoop",
+   "date": "2026-12-08",
+   "ts": "2026-12-08T20:49:55+00:00",
+   "summary": "Microsoft’s December Patch Tuesday addresses 1,329 vulnerabilities across its product lines, including two that the company says show signs of active exploitation, according to its Security Response Center. The release…",
+   "tag": "Cyber"
+  },
   {
    "title": "Keeping the Public in the Dark? There’s an Award for That.",
    "url": "https://www.eff.org/deeplinks/2026/12/keeping-public-dark-theres-award",
@@ -54,42 +153,6 @@
    "tag": "Cyber"
   },
   {
-   "title": "Major cyber info-sharing law would get a brief reprieve under House spending bill",
-   "url": "https://therecord.media/cisa-2015-info-sharing-renewal-house-cr",
-   "source": "The Record",
-   "date": "2026-12-08",
-   "ts": "2026-12-08T19:23:00+00:00",
-   "summary": "CISA 2015, which provides legal safeguards for industry to share threat data with other organizations and the federal government, is part of the House's stopgap spending bill.",
-   "tag": "Cyber"
-  },
-  {
-   "title": "Former cyber chiefs and CISOs rally behind Kirsten Davies ahead of confirmation vote",
-   "url": "https://cyberscoop.com/kirsten-davies-national-cyber-director-nomination-endorsement/",
-   "source": "CyberScoop",
-   "date": "2026-12-08",
-   "ts": "2026-12-08T18:14:31+00:00",
-   "summary": "CyberScoop is first to report on the letter sent to the Senate panel that will vet her nomination this week.",
-   "tag": "Cyber"
-  },
-  {
-   "title": "Australian postal service hack impacts 5 million, exposes employee salary and investment data",
-   "url": "https://therecord.media/australia-post-hacked-employee-customer-data-breached",
-   "source": "The Record",
-   "date": "2026-12-08",
-   "ts": "2026-12-08T18:08:00+00:00",
-   "summary": "Australia Post's current and former employees fared worse in a recent data breach than customers did — their stolen information included salary information and retirement fund names.",
-   "tag": "Cyber"
-  },
-  {
-   "title": "Nestlé investigates cyberattack claimed by two hacking groups",
-   "url": "https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/",
-   "source": "BleepingComputer",
-   "date": "2026-12-08",
-   "ts": "2026-12-08T16:41:24+00:00",
-   "summary": "Swiss food and beverage giant Nestlé is investigating a cybersecurity incident after two hacking groups claimed they breached the company's systems and stole corporate data.…",
-   "tag": "Cyber"
-  },
-  {
    "title": "Scaling Laws: Live at ASU Law with Dr. Nathan Johnson on Energy Abundance",
    "url": "https://www.lawfaremedia.org/article/scaling-laws--live-at-asu-law-with-dr.-nathan-johnson-on-energy-abundance",
    "source": "Lawfare",
@@ -115,69 +178,6 @@
    "ts": "2026-12-08T13:09:28+00:00",
    "summary": "The New York Times is suing Elon Musk's SpaceX for copyright infringement, claiming the company unlawfully used its news articles to train and run its AI chatbot Grok. The lawsuit, filed in a San Francisco federal court…",
    "tag": "AI"
-  },
-  {
-   "title": "‘We the People’ Must Write the Rules for AI",
-   "url": "https://www.lawfaremedia.org/article/we-the-people--must-write-the-rules-for-ai",
-   "source": "Lawfare",
-   "date": "2026-12-08",
-   "ts": "2026-12-08T12:40:47+00:00",
-   "summary": "Artificial intelligence needs democratic regulation, not “self-policing.”",
-   "tag": "AI"
-  },
-  {
-   "title": "Legora Builds Irish Team After Japan Move",
-   "url": "https://www.artificiallawyer.com/2026/12/08/legora-builds-irish-team-after-japan-move/",
-   "source": "Artificial Lawyer",
-   "date": "2026-12-08",
-   "ts": "2026-12-08T10:08:24+00:00",
-   "summary": "Looks like it’s Legora’s month….They’ve now announced they plan to launch a permanent team in Ireland after serving the market remotely. This also follows the...",
-   "tag": "Legal tech"
-  },
-  {
-   "title": "Australia Post discloses data breach affecting 5 million customers",
-   "url": "https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/",
-   "source": "BleepingComputer",
-   "date": "2026-12-08",
-   "ts": "2026-12-08T09:57:06+00:00",
-   "summary": "Australia Post has disclosed a data breach after attackers stole the data of 5 million customers and 335,000 current and former employees.…",
-   "tag": "Cyber"
-  },
-  {
-   "title": "The AI Summit: Different Strokes For (Us Legal) Folks",
-   "url": "https://abovethelaw.com/2026/12/the-ai-summit-different-strokes-for-us-legal-folks/",
-   "source": "Above the Law",
-   "date": "2026-12-07",
-   "ts": "2026-12-07T20:14:00+00:00",
-   "summary": "The 2026 summit will focus on what's working now, and how leaders can translate AI investment into greater efficiency.",
-   "tag": "AI"
-  },
-  {
-   "title": "What We Missed: 1Password Breached Via GitHub Account",
-   "url": "https://www.darkreading.com/cyberattacks-data-breaches/what-we-missed-1password-breached-via-github-account",
-   "source": "Dark Reading",
-   "date": "2026-12-03",
-   "ts": "2026-12-03T20:50:06+00:00",
-   "summary": "In this video, Dark Reading editors discuss some of the news they didn't get a chance to cover, including a series of high-profile breaches against US government networks.",
-   "tag": "Cyber"
-  },
-  {
-   "title": "The Next Decade of Data Protection: Insights from the 10th edition of the Brussels Privacy Symposium",
-   "url": "https://fpf.org/blog/the-next-decade-of-data-protection-insights-from-the-10th-edition-of-the-brussels-privacy-symposium/",
-   "source": "Future of Privacy Forum",
-   "date": "2026-12-03",
-   "ts": "2026-12-03T18:34:16+00:00",
-   "summary": "Co-author: Valentina Curatella Editors: Bianca-Ioana Marcu and Gabriela Zanfir-Fortuna This year’s Brussels Privacy Symposium, held on 13 October 2026, marked a decade of discussion and scholarship on data protection.…",
-   "tag": "Privacy"
-  },
-  {
-   "title": "Lawmakers Probe Data Security at ID Verification Firms",
-   "url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
-   "source": "Krebs on Security",
-   "date": "2026-12-02",
-   "ts": "2026-12-02T15:17:48+00:00",
-   "summary": "Lawmakers in the House and Senate are investigating the data security and privacy practices of leading ID verification companies, following the recent data breach at IDScan.net that exposed digital scans of more than…",
-   "tag": "Privacy"
   }
  ]
 }
