@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-09 20:32 UTC",
+ "fetched": "2026-12-10 10:32 UTC",
  "status": {
   "LawSites": "ok 4",
   "Artificial Lawyer": "ok 4",
@@ -13,26 +13,80 @@
   "Lawfare": "ok 0",
   "FTC": "FAILED (HTTPError); kept 0",
   "The Verge": "ok 2",
-  "TechCrunch": "ok 3",
+  "TechCrunch": "ok 2",
   "Above the Law": "ok 3"
  },
  "items": [
   {
-   "title": "Congress races to act on CISA 2015 extension, defense cyber provisions, surveillance powers",
-   "url": "https://cyberscoop.com/fisa-section-702-reauthorization-congress-jay-clayton-trump/",
+   "title": "Proskauer Joins AI-Enabled Services Trend",
+   "url": "https://www.artificiallawyer.com/2026/12/10/proskauer-joins-ai-enabled-services-trend/",
+   "source": "Artificial Lawyer",
+   "date": "2026-12-10",
+   "ts": "2026-12-10T09:07:33+00:00",
+   "summary": "The list of law firms now developing AI-enabled special modules or productised service lines is growing rapidly, with Proskauer joining in with the launch of...",
+   "tag": "AI"
+  },
+  {
+   "title": "Full-Stack AI: What It Takes to Complete Legal Work",
+   "url": "https://www.artificiallawyer.com/2026/12/10/full-stack-ai-what-it-takes-to-complete-legal-work/",
+   "source": "Artificial Lawyer",
+   "date": "2026-12-10",
+   "ts": "2026-12-10T07:40:44+00:00",
+   "summary": "By Niko Grupen and Julio Pereyra, Harvey. Building AI for complex legal work requires teams to test what an agent produces and use the results...",
+   "tag": "AI"
+  },
+  {
+   "title": "Russia-linked cyber spies target defense and energy organizations in Kazakhstan and Uzbekistan",
+   "url": "https://therecord.media/cyber-espionage-targets-defense-and-energy-kazakhstan-uzbekistan",
+   "source": "The Record",
+   "date": "2026-12-10",
+   "ts": "2026-12-10T00:00:00+00:00",
+   "summary": "A suspected Russian-speaking threat actor has been targeting energy producers, defense organizations and government agencies across Central Asia and the Caucasus in a cyberespionage campaign, researchers have found.",
+   "tag": "Cyber"
+  },
+  {
+   "title": "HashiCorp confirms Terraform cloud breach, suspends services",
+   "url": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/",
+   "source": "BleepingComputer",
+   "date": "2026-12-09",
+   "ts": "2026-12-09T23:05:10+00:00",
+   "summary": "IBM subsidiary HashiCorp has suspended its HCP Terraform cloud services after discovering that attackers gained unauthorized access to the environment, as the company continues to investigate a security breach disclosed…",
+   "tag": "Cyber"
+  },
+  {
+   "title": "Advocates press Congress to include Stop CSAM Act in defense bill",
+   "url": "https://cyberscoop.com/stop-csam-act-ndaa-encryption-section-230-hawley-durbin/",
    "source": "CyberScoop",
    "date": "2026-12-09",
-   "ts": "2026-12-09T20:00:00+00:00",
-   "summary": "The language is attached to some of the biggest bills Congress is considering during the lame-duck session.",
+   "ts": "2026-12-09T22:19:22+00:00",
+   "summary": "The bill would allow lawsuits against other social media sites when users post or share child sexual assault material. Digital rights groups say it will weaken encryption.",
+   "tag": "Cyber"
+  },
+  {
+   "title": "1988 VHS rental privacy law can apply to online video consumers, high court rules",
+   "url": "https://therecord.media/supreme-court-1988-vppa-online-video-ruling",
+   "source": "The Record",
+   "date": "2026-12-09",
+   "ts": "2026-12-09T21:32:00+00:00",
+   "summary": "The 1988 Video Privacy Protection Act still has legs, the Supreme Court ruled in a decision that could carry significant implications for targeted advertising and data brokers.",
    "tag": "Privacy"
   },
   {
-   "title": "Defenders warn of ‘NemesIIS’ as Microsoft breaks another Patch Tuesday record",
-   "url": "https://therecord.media/microsoft-nemesiis-bug-another-patch-tuesday-record",
-   "source": "The Record",
+   "title": "NemesIIS is living up to its name: Hackers are scanning servers for latest Microsoft vulnerability",
+   "url": "https://cyberscoop.com/nemesiis-cve-2026-142748-microsoft-aspnet-vulnerability-exploited/",
+   "source": "CyberScoop",
    "date": "2026-12-09",
-   "ts": "2026-12-09T19:51:56+00:00",
-   "summary": "A severe vulnerability in web server software for Windows known as Internet Information Services (IIS) is top of mind for incident response firms.",
+   "ts": "2026-12-09T21:04:30+00:00",
+   "summary": "Security firms are sounding the alarm as honeypots light up across the globe and warn that this vulnerability is worth urgent attention.",
+   "tag": "Cyber"
+  },
+  {
+   "title": "Bare metal host Latitude.sh breach led to customer server hacks",
+   "url": "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/",
+   "source": "BleepingComputer",
+   "date": "2026-12-09",
+   "ts": "2026-12-09T20:57:15+00:00",
+   "summary": "Cloud infrastructure provider Latitude.sh was hit by a cyberattack that caused service disruption to the management platform and virtual machines.…",
    "tag": "Cyber"
   },
   {
@@ -63,15 +117,6 @@
    "tag": "AI"
   },
   {
-   "title": "International Bank of Commerce says hackers stole customer data before extortion threat",
-   "url": "https://therecord.media/texas-bank-cyberattack-ransomware",
-   "source": "The Record",
-   "date": "2026-12-09",
-   "ts": "2026-12-09T17:30:00+00:00",
-   "summary": "The Texas-based parent company of International Bank of Commerce said hackers stole Social Security numbers and account details of troves of its customers during a cybersecurity incident in November.",
-   "tag": "Cyber"
-  },
-  {
    "title": "Jason Boehmig on Building AGI for Law at OpenAI",
    "url": "https://www.lawnext.com/2026/12/jason-boehmig-on-building-agi-for-law-at-openai.html",
    "source": "LawSites",
@@ -90,16 +135,7 @@
    "tag": "Privacy"
   },
   {
-   "title": "Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE",
-   "url": "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/",
-   "source": "BleepingComputer",
-   "date": "2026-12-09",
-   "ts": "2026-12-09T15:52:58+00:00",
-   "summary": "A new vulnerability dubbed IIS2Bleed (CVE-2026-145705) in Microsoft Windows allows unauthenticated remote attackers to read server memory and steal sensitive data, potentially leading to remote code execution (RCE)…",
-   "tag": "Cyber"
-  },
-  {
-   "title": "This tiny pink gadget from Amazon listened to my conversations for four days, and everyone else’s, too",
+   "title": "This tiny pink gadget from Amazon listened to my conversations for 4 days, and everyone else’s too",
    "url": "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/",
    "source": "TechCrunch",
    "date": "2026-12-09",
@@ -114,42 +150,6 @@
    "date": "2026-12-09",
    "ts": "2026-12-09T11:21:14+00:00",
    "summary": "New York Governor Kathy Hochul announced hundreds of regulatory reforms and changes across dozens of state agencies on Wednesday as part of a sweeping effort to cut red tape using artificial intelligence - with more…",
-   "tag": "AI"
-  },
-  {
-   "title": "Emerging ransomware gang uses custom tool to take out security software",
-   "url": "https://cyberscoop.com/systemkiller-byovd-tool-emperador-ransomware-symantec/",
-   "source": "CyberScoop",
-   "date": "2026-12-09",
-   "ts": "2026-12-09T11:00:00+00:00",
-   "summary": "Emperador employs SystemKiller, which relies on fewer steps than usual to do its job, according to Symantec.",
-   "tag": "Cyber"
-  },
-  {
-   "title": "Emperador ransomware uses new SystemKiller tool to disable security",
-   "url": "https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/",
-   "source": "BleepingComputer",
-   "date": "2026-12-09",
-   "ts": "2026-12-09T11:00:00+00:00",
-   "summary": "A relatively new ransomware group called Emperador is using a Microsoft-signed, custom tool called SystemKiller that can disable security products from 30 vendors before encrypting files.…",
-   "tag": "Cyber"
-  },
-  {
-   "title": "Legal AI Has Won the Inhouse Battle – Survey",
-   "url": "https://www.artificiallawyer.com/2026/12/09/legal-ai-has-won-the-inhouse-battle-survey/",
-   "source": "Artificial Lawyer",
-   "date": "2026-12-09",
-   "ts": "2026-12-09T09:11:58+00:00",
-   "summary": "While inhouse lawyers were once sceptical about AI, or simply didn’t deploy tools that used the technology, a new survey by Relativity shows that 87%...",
-   "tag": "AI"
-  },
-  {
-   "title": "BigHand Predictions: AI Will Reshape the Law Firm Pyramid",
-   "url": "https://www.artificiallawyer.com/2026/12/09/bighand-predictions-ai-will-reshape-the-law-firm-pyramid/",
-   "source": "Artificial Lawyer",
-   "date": "2026-12-09",
-   "ts": "2026-12-09T07:40:17+00:00",
-   "summary": "By David Jones, BD Director, UK Legal, BigHand. For generations, the law firm pyramid has been the industry’s basic operating model. A relatively small number...",
    "tag": "AI"
   },
   {

@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-09 15:32 ET",
+ "fetched": "2026-12-10 05:31 ET",
  "status": {
   "coalition": "ok 75",
   "luma:cal-Slf1iP6ecIGwbim": "ok 3",
@@ -8,18 +8,6 @@
   "berkman": "ok 1"
  },
  "events": [
-  {
-   "date": "2026-12-09",
-   "time": "5:30–8pm",
-   "name": "The Consultant's Unfair Advantage",
-   "host": "Mass AI Coalition",
-   "venue": "One Kendall Square",
-   "cost": "Free",
-   "url": "https://luma.com/kaslvz43",
-   "source": "luma",
-   "tier": "ai",
-   "source_key": "coalition"
-  },
   {
    "date": "2026-12-11",
    "time": "12–1:30pm",
