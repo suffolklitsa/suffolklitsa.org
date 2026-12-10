@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-10 10:32 UTC",
+ "fetched": "2026-12-10 20:32 UTC",
  "status": {
   "LawSites": "ok 4",
   "Artificial Lawyer": "ok 4",
@@ -9,85 +9,121 @@
   "Krebs on Security": "ok 2",
   "CyberScoop": "ok 4",
   "BleepingComputer": "ok 4",
-  "Dark Reading": "ok 2",
-  "Lawfare": "ok 0",
+  "Dark Reading": "ok 4",
+  "Lawfare": "ok 1",
   "FTC": "FAILED (HTTPError); kept 0",
   "The Verge": "ok 2",
-  "TechCrunch": "ok 2",
-  "Above the Law": "ok 3"
+  "TechCrunch": "ok 0",
+  "Above the Law": "ok 2"
  },
  "items": [
   {
-   "title": "Proskauer Joins AI-Enabled Services Trend",
-   "url": "https://www.artificiallawyer.com/2026/12/10/proskauer-joins-ai-enabled-services-trend/",
-   "source": "Artificial Lawyer",
+   "title": "ShinyHunters FBI breach exposed sensitive data of at least 100,000 people",
+   "url": "https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/",
+   "source": "BleepingComputer",
    "date": "2026-12-10",
-   "ts": "2026-12-10T09:07:33+00:00",
-   "summary": "The list of law firms now developing AI-enabled special modules or productised service lines is growing rapidly, with Proskauer joining in with the launch of...",
+   "ts": "2026-12-10T19:39:59+00:00",
+   "summary": "The FBI informed Congress that the personal information of at least 100,000 people was compromised in a September cyberattack by the ShinyHunters extortion gang, warning that the total number of affected individuals…",
+   "tag": "Cyber"
+  },
+  {
+   "title": "At least 7 state unemployment systems remain offline after cyberattacks leveraged by AI",
+   "url": "https://statescoop.com/at-least-7-state-unemployment-systems-remain-offline-after-cyberattacks-leveraged-by-ai/",
+   "source": "CyberScoop",
+   "date": "2026-12-10",
+   "ts": "2026-12-10T18:59:49+00:00",
+   "summary": "Three states, Maryland, Missouri and New Jersey, confirmed their unemployment system outages were due to cybersecurity incidents.",
    "tag": "AI"
   },
   {
-   "title": "Full-Stack AI: What It Takes to Complete Legal Work",
-   "url": "https://www.artificiallawyer.com/2026/12/10/full-stack-ai-what-it-takes-to-complete-legal-work/",
-   "source": "Artificial Lawyer",
+   "title": "Trump cyber chief nominee vows to address escalating threats, dodges questions about 2020 election",
+   "url": "https://therecord.media/national-cyber-director-trump",
+   "source": "The Record",
    "date": "2026-12-10",
-   "ts": "2026-12-10T07:40:44+00:00",
-   "summary": "By Niko Grupen and Julio Pereyra, Harvey. Building AI for complex legal work requires teams to test what an agent produces and use the results...",
+   "ts": "2026-12-10T18:45:00+00:00",
+   "summary": "President Donald Trump’s nominee to be the next White House cyber czar offered vague plans on how to address the rise of AI-enabled hacks and restore the hollowed-out federal cyber workforce.",
    "tag": "AI"
   },
   {
-   "title": "Russia-linked cyber spies target defense and energy organizations in Kazakhstan and Uzbekistan",
-   "url": "https://therecord.media/cyber-espionage-targets-defense-and-energy-kazakhstan-uzbekistan",
+   "title": "Fortinet warns of critical FortiManager flaw exploited in attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks/",
+   "source": "BleepingComputer",
+   "date": "2026-12-10",
+   "ts": "2026-12-10T17:14:11+00:00",
+   "summary": "Fortinet is warning customers that hackers are exploiting a critical authentication bypass vulnerability (CVE-2026-147577) in FortiManager and FortiAnalyzer.…",
+   "tag": "Cyber"
+  },
+  {
+   "title": "Raskin demands answers from FBI director over hacks that compromised sensitive data",
+   "url": "https://therecord.media/raskin-demands-answers-from-fbi-patel-over-data-breaches",
    "source": "The Record",
    "date": "2026-12-10",
-   "ts": "2026-12-10T00:00:00+00:00",
-   "summary": "A suspected Russian-speaking threat actor has been targeting energy producers, defense organizations and government agencies across Central Asia and the Caucasus in a cyberespionage campaign, researchers have found.",
+   "ts": "2026-12-10T17:09:00+00:00",
+   "summary": "In a letter addressed to Patel on Wednesday, Rep. Jamie Raskin of Maryland asked him to appear before the committee by the end of the year.",
    "tag": "Cyber"
   },
   {
-   "title": "HashiCorp confirms Terraform cloud breach, suspends services",
-   "url": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/",
-   "source": "BleepingComputer",
-   "date": "2026-12-09",
-   "ts": "2026-12-09T23:05:10+00:00",
-   "summary": "IBM subsidiary HashiCorp has suspended its HCP Terraform cloud services after discovering that attackers gained unauthorized access to the environment, as the company continues to investigate a security breach disclosed…",
+   "title": "Emperador Ransomware Attack Spills From One Company to Another",
+   "url": "https://www.darkreading.com/cyberattacks-data-breaches/emperador-ransomware-attack-one-company-another",
+   "source": "Dark Reading",
+   "date": "2026-12-10",
+   "ts": "2026-12-10T16:33:02+00:00",
+   "summary": "The Imperialis threat group used credentials obtained from one intrusion to target a sister company in a coordinated attack.",
    "tag": "Cyber"
   },
   {
-   "title": "Advocates press Congress to include Stop CSAM Act in defense bill",
-   "url": "https://cyberscoop.com/stop-csam-act-ndaa-encryption-section-230-hawley-durbin/",
+   "title": "Top House Dem accuses FBI director of cover-up in NCIC breach, demands testimony",
+   "url": "https://cyberscoop.com/jamie-raskin-accuses-kash-patel-fbi-ncic-breach-cover-up/",
    "source": "CyberScoop",
-   "date": "2026-12-09",
-   "ts": "2026-12-09T22:19:22+00:00",
-   "summary": "The bill would allow lawsuits against other social media sites when users post or share child sexual assault material. Digital rights groups say it will weaken encryption.",
+   "date": "2026-12-10",
+   "ts": "2026-12-10T16:04:53+00:00",
+   "summary": "Rep. Jamie Raskin, D-Md., also said a second breach compromised the information of more than 100,000 people.",
    "tag": "Cyber"
   },
   {
-   "title": "1988 VHS rental privacy law can apply to online video consumers, high court rules",
-   "url": "https://therecord.media/supreme-court-1988-vppa-online-video-ruling",
-   "source": "The Record",
-   "date": "2026-12-09",
-   "ts": "2026-12-09T21:32:00+00:00",
-   "summary": "The 1988 Video Privacy Protection Act still has legs, the Supreme Court ruled in a decision that could carry significant implications for targeted advertising and data brokers.",
-   "tag": "Privacy"
+   "title": "Export Controls Already Give the Government AI Shutdown Powers",
+   "url": "https://www.lawfaremedia.org/article/export-controls-already-give-the-government-ai-shutdown-powers",
+   "source": "Lawfare",
+   "date": "2026-12-10",
+   "ts": "2026-12-10T14:57:12+00:00",
+   "summary": "Anthropic claims its AI safety bill would modestly expand government power to regulate unreleased models. It might eliminate an existing power.",
+   "tag": "AI"
   },
   {
-   "title": "NemesIIS is living up to its name: Hackers are scanning servers for latest Microsoft vulnerability",
-   "url": "https://cyberscoop.com/nemesiis-cve-2026-142748-microsoft-aspnet-vulnerability-exploited/",
-   "source": "CyberScoop",
-   "date": "2026-12-09",
-   "ts": "2026-12-09T21:04:30+00:00",
-   "summary": "Security firms are sounding the alarm as honeypots light up across the globe and warn that this vulnerability is worth urgent attention.",
+   "title": "Proof That AI Is Changing How Inhouse Lawyers Work",
+   "url": "https://www.artificiallawyer.com/2026/12/10/proof-that-ai-is-changing-how-inhouse-lawyers-work/",
+   "source": "Artificial Lawyer",
+   "date": "2026-12-10",
+   "ts": "2026-12-10T14:09:11+00:00",
+   "summary": "A major report by Spellbook provides solid proof that AI is changing how inhouse lawyers work. The pioneering company noted that lawyers using the platform...",
+   "tag": "AI"
+  },
+  {
+   "title": "Introhive Adds New Task-Specific Relationship Tools to Its MCP Server, for Faster Answers in Claude and Copilot",
+   "url": "https://www.lawnext.com/2026/12/introhive-adds-new-task-specific-relationship-tools-to-its-mcp-server-for-faster-answers-in-claude-and-copilot.html",
+   "source": "LawSites",
+   "date": "2026-12-10",
+   "ts": "2026-12-10T14:08:47+00:00",
+   "summary": "Introhive, a relationship-intelligence platform for professional services firms, has added new workflow capabilities to its Model Context Protocol (MCP) server designed to more specifically address the questions…",
+   "tag": "Legal tech"
+  },
+  {
+   "title": "Glucose Monitor Bugs Could Open Door to Fatal Overdoses",
+   "url": "https://www.darkreading.com/vulnerabilities-threats/glucose-monitor-bugs-fatal-overdoses",
+   "source": "Dark Reading",
+   "date": "2026-12-10",
+   "ts": "2026-12-10T11:20:00+00:00",
+   "summary": "Diabetes monitors can be hacked, but certain Chinese IoT vendors aren't rushing to fix them. This poses a real, if not likely, risk to diabetes patients, especially those using automatic insulin pumps.",
    "tag": "Cyber"
   },
   {
-   "title": "Bare metal host Latitude.sh breach led to customer server hacks",
-   "url": "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/",
-   "source": "BleepingComputer",
-   "date": "2026-12-09",
-   "ts": "2026-12-09T20:57:15+00:00",
-   "summary": "Cloud infrastructure provider Latitude.sh was hit by a cyberattack that caused service disruption to the management platform and virtual machines.…",
-   "tag": "Cyber"
+   "title": "When Institutional Knowledge Becomes a Single Point of Failure",
+   "url": "https://www.artificiallawyer.com/2026/12/10/when-institutional-knowledge-becomes-a-single-point-of-failure/",
+   "source": "Artificial Lawyer",
+   "date": "2026-12-10",
+   "ts": "2026-12-10T11:00:24+00:00",
+   "summary": "By Robb Hern, VP & General Manager, Corporate Legal, LexisNexis. Picture a busy Tuesday. A sales leader needs a customer agreement reviewed by Friday. The...",
+   "tag": "Legal tech"
   },
   {
    "title": "The DOJ Memo That Turned A Kids’ Privacy Penalty Into Trump’s Arch Fund",
@@ -126,24 +162,6 @@
    "tag": "AI"
   },
   {
-   "title": "🔞 New Year, New Age Gates | EFFector 38.22",
-   "url": "https://www.eff.org/deeplinks/2026/12/new-year-new-age-gates-effector-3822",
-   "source": "EFF",
-   "date": "2026-12-09",
-   "ts": "2026-12-09T17:02:25+00:00",
-   "summary": "Come January 2027, everyday social media browsing in two of the country's largest states will look noticeably different. Under the guise of safety, age-gating mandates in California and New York will trade away everyday…",
-   "tag": "Privacy"
-  },
-  {
-   "title": "This tiny pink gadget from Amazon listened to my conversations for 4 days, and everyone else’s too",
-   "url": "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/",
-   "source": "TechCrunch",
-   "date": "2026-12-09",
-   "ts": "2026-12-09T14:00:00+00:00",
-   "summary": "Amazon's Bee Eclipse is an always-on AI device that continues a troubling onslaught of gadgets that threaten privacy.",
-   "tag": "AI"
-  },
-  {
    "title": "New York governor says she made ‘over 500’ reforms with the help of AI",
    "url": "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms",
    "source": "The Verge",
@@ -153,15 +171,6 @@
    "tag": "AI"
   },
   {
-   "title": "South Korea, Singapore, Hong Kong Scramble Following Financial Breaches",
-   "url": "https://www.darkreading.com/cyberattacks-data-breaches/south-korea-singapore-hong-kong-scramble-financial-breaches",
-   "source": "Dark Reading",
-   "date": "2026-12-09",
-   "ts": "2026-12-09T02:00:00+00:00",
-   "summary": "Threat actors hit three Asian financial centers within days, prompting regulators to urge banks and consumers to shore up security.",
-   "tag": "Cyber"
-  },
-  {
    "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
    "url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
    "source": "Krebs on Security",
@@ -169,15 +178,6 @@
    "ts": "2026-12-09T00:42:14+00:00",
    "summary": "Microsoft today released updates to plug more than 1,300 security holes in Windows and related software, the second-largest Patch Tuesday ever for Redmond. The software giant also warned that attackers are exploiting a…",
    "tag": "Cyber"
-  },
-  {
-   "title": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
-   "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
-   "source": "TechCrunch",
-   "date": "2026-12-08",
-   "ts": "2026-12-08T23:06:51+00:00",
-   "summary": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building…",
-   "tag": "AI"
   }
  ]
 }
