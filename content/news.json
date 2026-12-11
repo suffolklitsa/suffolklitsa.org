@@ -1,38 +1,92 @@
 {
- "fetched": "2026-12-11 10:32 UTC",
+ "fetched": "2026-12-11 20:32 UTC",
  "status": {
   "LawSites": "ok 4",
   "Artificial Lawyer": "ok 4",
   "EFF": "ok 4",
   "Future of Privacy Forum": "ok 2",
   "The Record": "ok 4",
-  "Krebs on Security": "ok 2",
+  "Krebs on Security": "ok 3",
   "CyberScoop": "ok 4",
   "BleepingComputer": "ok 4",
   "Dark Reading": "ok 4",
-  "Lawfare": "ok 1",
+  "Lawfare": "ok 0",
   "FTC": "FAILED (HTTPError); kept 0",
   "The Verge": "ok 2",
   "TechCrunch": "ok 0",
-  "Above the Law": "ok 2"
+  "Above the Law": "ok 4"
  },
  "items": [
   {
-   "title": "Hackers reportedly breach US Cyber Command, target Pentagon",
-   "url": "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/",
+   "title": "Ryanair data breach at payment provider impacts 500,000 passengers",
+   "url": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
    "source": "BleepingComputer",
    "date": "2026-12-11",
-   "ts": "2026-12-11T07:04:46+00:00",
-   "summary": "Unknown attackers recently breached the US Cyber Command (USCYBERCOM), which coordinates US military cyberspace operations and defends Department of Defense networks.…",
+   "ts": "2026-12-11T20:16:48+00:00",
+   "summary": "Irish airline Ryanair has disclosed that a data breach at its third-party payment service provider, APEXX, exposed the personal information of approximately 500,000 passengers.…",
    "tag": "Cyber"
   },
   {
-   "title": "Exposed ransomware server reveals 238 compromised FortiGate firewalls",
-   "url": "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/",
+   "title": "Think tank rejects idea of Cyber Force, saying it would ‘create new seams’",
+   "url": "https://therecord.media/nasem-report-rejects-idea-cyber-force",
+   "source": "The Record",
+   "date": "2026-12-11",
+   "ts": "2026-12-11T19:44:00+00:00",
+   "summary": "The National Academies of Sciences, Engineering, and Medicine (NASEM) said it \"recommends adopting workforce and acquisition reforms but recommends against starting a new cyber service.\"",
+   "tag": "Cyber"
+  },
+  {
+   "title": "US Labor Department coordinating with states after cyberattacks on unemployment systems",
+   "url": "https://therecord.media/dept-of-labor-coordinating-with-states-unemployment-incident",
+   "source": "The Record",
+   "date": "2026-12-11",
+   "ts": "2026-12-11T18:55:00+00:00",
+   "summary": "The Department of Labor told Recorded Future News that it is coordinating with multiple state agencies to address the outages, which were first reported on Thursday.",
+   "tag": "Cyber"
+  },
+  {
+   "title": "DHS General Counsel Somehow Makes Botched Judge Leak Accusation Even Worse",
+   "url": "https://abovethelaw.com/2026/12/dhs-general-counsel-somehow-makes-botched-judge-leak-accusation-even-worse/",
+   "source": "Above the Law",
+   "date": "2026-12-11",
+   "ts": "2026-12-11T18:31:00+00:00",
+   "summary": "Caught in an embarrassing mistake, DHS doubles down!",
+   "tag": "Cyber"
+  },
+  {
+   "title": "The U.S. Combined Federal Campaign Is Back",
+   "url": "https://www.eff.org/deeplinks/2026/12/cfc-back-year",
+   "source": "EFF",
+   "date": "2026-12-11",
+   "ts": "2026-12-11T17:23:06+00:00",
+   "summary": "In a surprise twist, the U.S. Office of Personnel Management (OPM) has brought the Combined Federal Campaign (CFC) back for 2026. If you are a government employee or retiree, now is the time to make your pledge and…",
+   "tag": "Privacy"
+  },
+  {
+   "title": "Police seize Chaos ransomware sites, confirm link to BlackSuit",
+   "url": "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/",
    "source": "BleepingComputer",
-   "date": "2026-12-10",
-   "ts": "2026-12-10T23:15:51+00:00",
-   "summary": "An exposed ransomware staging server has revealed a threat actor's compromise of 238 Fortinet FortiGate firewalls across 27 countries as part of a campaign to steal credentials and breach corporate networks in…",
+   "date": "2026-12-11",
+   "ts": "2026-12-11T17:09:20+00:00",
+   "summary": "In a joint press release on December 8, the Oldenburg Public Prosecutor's Office and the Lower Saxony State Criminal Police Office (LKA) said investigators had continued monitoring the ransomware gang after the July…",
+   "tag": "Cyber"
+  },
+  {
+   "title": "Trust, But Verify: Why Effective Legal AI Needs A Human In The Loop",
+   "url": "https://abovethelaw.com/2026/12/trust-but-verify-why-effective-legal-ai-needs-a-human-in-the-loop/",
+   "source": "Above the Law",
+   "date": "2026-12-11",
+   "ts": "2026-12-11T15:34:00+00:00",
+   "summary": "[Sponsored] AI can streamline legal work, but human judgment remains essential.",
+   "tag": "AI"
+  },
+  {
+   "title": "Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model",
+   "url": "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/",
+   "source": "Krebs on Security",
+   "date": "2026-12-11",
+   "ts": "2026-12-11T13:07:34+00:00",
+   "summary": "Cryptomus, a cybercrime-friendly cryptocurrency exchange recently sanctioned by the United Kingdom for processing billions of dollars in transactions benefiting Russian banks, is now undertaking its fifth reincarnation.…",
    "tag": "Cyber"
   },
   {
@@ -45,66 +99,12 @@
    "tag": "Privacy"
   },
   {
-   "title": "Cyber experts, Democrats accuse feds of being asleep at the wheel on AI hacks",
-   "url": "https://cyberscoop.com/house-homeland-security-hearing-ai-enabled-hacking-cisa-critical-infrastructure/",
-   "source": "CyberScoop",
-   "date": "2026-12-10",
-   "ts": "2026-12-10T22:56:15+00:00",
-   "summary": "As AI-powered hacks run roughshod, experts pointed to years of technical debt while Democrats decried the Trump administration’s pullback on AI safety and workforce purges.",
-   "tag": "AI"
-  },
-  {
-   "title": "Microsoft issues an emergency IIS patch two days after Patch Tuesday",
-   "url": "https://cyberscoop.com/microsoft-emergency-out-of-band-iis-patch-cve-2026-105519/",
-   "source": "CyberScoop",
-   "date": "2026-12-10",
-   "ts": "2026-12-10T22:50:49+00:00",
-   "summary": "The company is pushing an out-of-band update for a critical web server flaw just two days after its regular monthly patch release.",
-   "tag": "Cyber"
-  },
-  {
-   "title": "Researchers find novel Paragon spyware allowing unique ‘persistent’ snooping",
-   "url": "https://therecord.media/researchers-find-novel-paragon-spyware-persistent-snooping-thailand",
-   "source": "The Record",
-   "date": "2026-12-10",
-   "ts": "2026-12-10T22:01:00+00:00",
-   "summary": "Researchers said the phone of Thai opposition politician Natthaphong Ruengpanyawut was infected with a dangerous new spyware strain.",
-   "tag": "Cyber"
-  },
-  {
-   "title": "EFF Fights for the Right to Post Repair Guides Online",
-   "url": "https://www.eff.org/deeplinks/2026/12/eff-fights-right-post-repair-guides-online",
-   "source": "EFF",
-   "date": "2026-12-10",
-   "ts": "2026-12-10T21:48:27+00:00",
-   "summary": "When crucial medical devices break, people should be able to fix them. iFixit, an EFF ally, provides the public with the information necessary to do so. iFixit’s Repair Guide Database contains repair guides and manuals…",
-   "tag": "Privacy"
-  },
-  {
-   "title": "Study Estimates 2% Of Federal Court Opinions Are Written With The Assistance Of AI",
-   "url": "https://www.lawnext.com/2026/12/study-estimates-2-of-federal-court-opinions-are-written-with-the-assistance-of-ai.html",
-   "source": "Above the Law",
-   "date": "2026-12-10",
-   "ts": "2026-12-10T21:31:00+00:00",
-   "summary": "The study relied on Pangram, a commercial AI-writing detector, and the authors say Pangram’s results do not definitively prove that a judge used AI in opinion-writing.",
-   "tag": "AI"
-  },
-  {
    "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
    "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
    "source": "The Verge",
    "date": "2026-12-10",
    "ts": "2026-12-10T21:28:16+00:00",
    "summary": "Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang…",
-   "tag": "AI"
-  },
-  {
-   "title": "Trump cyber chief nominee vows to address escalating threats, dodges questions about 2020 election",
-   "url": "https://therecord.media/national-cyber-director-trump",
-   "source": "The Record",
-   "date": "2026-12-10",
-   "ts": "2026-12-10T18:45:00+00:00",
-   "summary": "President Donald Trump’s nominee to be the next White House cyber czar offered vague plans on how to address the rise of AI-enabled hacks and restore the hollowed-out federal cyber workforce.",
    "tag": "AI"
   },
   {
@@ -115,15 +115,6 @@
    "ts": "2026-12-10T16:33:02+00:00",
    "summary": "The Imperialis threat group used credentials obtained from one intrusion to target a sister company in a coordinated attack.",
    "tag": "Cyber"
-  },
-  {
-   "title": "Export Controls Already Give the Government AI Shutdown Powers",
-   "url": "https://www.lawfaremedia.org/article/export-controls-already-give-the-government-ai-shutdown-powers",
-   "source": "Lawfare",
-   "date": "2026-12-10",
-   "ts": "2026-12-10T14:57:12+00:00",
-   "summary": "Anthropic claims its AI safety bill would modestly expand government power to regulate unreleased models. It might eliminate an existing power.",
-   "tag": "AI"
   },
   {
    "title": "Proof That AI Is Changing How Inhouse Lawyers Work",
@@ -162,6 +153,24 @@
    "tag": "Legal tech"
   },
   {
+   "title": "Jason Boehmig on Building AGI for Law at OpenAI",
+   "url": "https://www.lawnext.com/2026/12/jason-boehmig-on-building-agi-for-law-at-openai.html",
+   "source": "LawSites",
+   "date": "2026-12-09",
+   "ts": "2026-12-09T17:09:04+00:00",
+   "summary": "Last June, Jason Boehmig took on a new job, joining OpenAI as the general manager leading the company’s push into the legal industry. His LinkedIn tagline puts it more bluntly. It says he’s building AGI for law. In…",
+   "tag": "AI"
+  },
+  {
+   "title": "New York governor says she made ‘over 500’ reforms with the help of AI",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms",
+   "source": "The Verge",
+   "date": "2026-12-09",
+   "ts": "2026-12-09T11:21:14+00:00",
+   "summary": "New York Governor Kathy Hochul announced hundreds of regulatory reforms and changes across dozens of state agencies on Wednesday as part of a sweeping effort to cut red tape using artificial intelligence - with more…",
+   "tag": "AI"
+  },
+  {
    "title": "FPF Releases Third Annual Report on the State Comprehensive Privacy Law Landscape",
    "url": "https://fpf.org/blog/fpf-releases-third-annual-report-on-the-state-comprehensive-privacy-law-landscape/",
    "source": "Future of Privacy Forum",
@@ -169,15 +178,6 @@
    "ts": "2026-12-09T10:10:00+00:00",
    "summary": "After a legislative slowdown in 2025, this year proved to be one of the busiest yet for state privacy law. Twenty-three states now have comprehensive privacy laws on the books, covering nearly half of all Americans, and…",
    "tag": "Privacy"
-  },
-  {
-   "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
-   "url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
-   "source": "Krebs on Security",
-   "date": "2026-12-09",
-   "ts": "2026-12-09T00:42:14+00:00",
-   "summary": "Microsoft today released updates to plug more than 1,300 security holes in Windows and related software, the second-largest Patch Tuesday ever for Redmond. The software giant also warned that attackers are exploiting a…",
-   "tag": "Cyber"
   }
  ]
 }
