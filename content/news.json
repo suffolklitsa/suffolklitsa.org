@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-10 20:32 UTC",
+ "fetched": "2026-12-11 10:32 UTC",
  "status": {
   "LawSites": "ok 4",
   "Artificial Lawyer": "ok 4",
@@ -18,21 +18,84 @@
  },
  "items": [
   {
-   "title": "ShinyHunters FBI breach exposed sensitive data of at least 100,000 people",
-   "url": "https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/",
+   "title": "Hackers reportedly breach US Cyber Command, target Pentagon",
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/",
    "source": "BleepingComputer",
-   "date": "2026-12-10",
-   "ts": "2026-12-10T19:39:59+00:00",
-   "summary": "The FBI informed Congress that the personal information of at least 100,000 people was compromised in a September cyberattack by the ShinyHunters extortion gang, warning that the total number of affected individuals…",
+   "date": "2026-12-11",
+   "ts": "2026-12-11T07:04:46+00:00",
+   "summary": "Unknown attackers recently breached the US Cyber Command (USCYBERCOM), which coordinates US military cyberspace operations and defends Department of Defense networks.…",
    "tag": "Cyber"
   },
   {
-   "title": "At least 7 state unemployment systems remain offline after cyberattacks leveraged by AI",
-   "url": "https://statescoop.com/at-least-7-state-unemployment-systems-remain-offline-after-cyberattacks-leveraged-by-ai/",
+   "title": "Exposed ransomware server reveals 238 compromised FortiGate firewalls",
+   "url": "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/",
+   "source": "BleepingComputer",
+   "date": "2026-12-10",
+   "ts": "2026-12-10T23:15:51+00:00",
+   "summary": "An exposed ransomware staging server has revealed a threat actor's compromise of 238 Fortinet FortiGate firewalls across 27 countries as part of a campaign to steal credentials and breach corporate networks in…",
+   "tag": "Cyber"
+  },
+  {
+   "title": "Unofficial “Recomps” of Grand Theft Auto 6 Spotlight the Need For Stronger User Rights",
+   "url": "https://www.eff.org/deeplinks/2026/12/unofficial-recomps-grand-theft-auto-6-spotlight-need-stronger-user-rights",
+   "source": "EFF",
+   "date": "2026-12-10",
+   "ts": "2026-12-10T23:15:22+00:00",
+   "summary": "The recent blockbuster release of Grand Theft Auto VI kicked off a frenzy of unofficial efforts to make the game playable on desktop computers. Predictably, this has launched a cat-and-mouse game between GTA’s publisher…",
+   "tag": "Privacy"
+  },
+  {
+   "title": "Cyber experts, Democrats accuse feds of being asleep at the wheel on AI hacks",
+   "url": "https://cyberscoop.com/house-homeland-security-hearing-ai-enabled-hacking-cisa-critical-infrastructure/",
    "source": "CyberScoop",
    "date": "2026-12-10",
-   "ts": "2026-12-10T18:59:49+00:00",
-   "summary": "Three states, Maryland, Missouri and New Jersey, confirmed their unemployment system outages were due to cybersecurity incidents.",
+   "ts": "2026-12-10T22:56:15+00:00",
+   "summary": "As AI-powered hacks run roughshod, experts pointed to years of technical debt while Democrats decried the Trump administration’s pullback on AI safety and workforce purges.",
+   "tag": "AI"
+  },
+  {
+   "title": "Microsoft issues an emergency IIS patch two days after Patch Tuesday",
+   "url": "https://cyberscoop.com/microsoft-emergency-out-of-band-iis-patch-cve-2026-105519/",
+   "source": "CyberScoop",
+   "date": "2026-12-10",
+   "ts": "2026-12-10T22:50:49+00:00",
+   "summary": "The company is pushing an out-of-band update for a critical web server flaw just two days after its regular monthly patch release.",
+   "tag": "Cyber"
+  },
+  {
+   "title": "Researchers find novel Paragon spyware allowing unique ‘persistent’ snooping",
+   "url": "https://therecord.media/researchers-find-novel-paragon-spyware-persistent-snooping-thailand",
+   "source": "The Record",
+   "date": "2026-12-10",
+   "ts": "2026-12-10T22:01:00+00:00",
+   "summary": "Researchers said the phone of Thai opposition politician Natthaphong Ruengpanyawut was infected with a dangerous new spyware strain.",
+   "tag": "Cyber"
+  },
+  {
+   "title": "EFF Fights for the Right to Post Repair Guides Online",
+   "url": "https://www.eff.org/deeplinks/2026/12/eff-fights-right-post-repair-guides-online",
+   "source": "EFF",
+   "date": "2026-12-10",
+   "ts": "2026-12-10T21:48:27+00:00",
+   "summary": "When crucial medical devices break, people should be able to fix them. iFixit, an EFF ally, provides the public with the information necessary to do so. iFixit’s Repair Guide Database contains repair guides and manuals…",
+   "tag": "Privacy"
+  },
+  {
+   "title": "Study Estimates 2% Of Federal Court Opinions Are Written With The Assistance Of AI",
+   "url": "https://www.lawnext.com/2026/12/study-estimates-2-of-federal-court-opinions-are-written-with-the-assistance-of-ai.html",
+   "source": "Above the Law",
+   "date": "2026-12-10",
+   "ts": "2026-12-10T21:31:00+00:00",
+   "summary": "The study relied on Pangram, a commercial AI-writing detector, and the authors say Pangram’s results do not definitively prove that a judge used AI in opinion-writing.",
+   "tag": "AI"
+  },
+  {
+   "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+   "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+   "source": "The Verge",
+   "date": "2026-12-10",
+   "ts": "2026-12-10T21:28:16+00:00",
+   "summary": "Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang…",
    "tag": "AI"
   },
   {
@@ -45,39 +108,12 @@
    "tag": "AI"
   },
   {
-   "title": "Fortinet warns of critical FortiManager flaw exploited in attacks",
-   "url": "https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks/",
-   "source": "BleepingComputer",
-   "date": "2026-12-10",
-   "ts": "2026-12-10T17:14:11+00:00",
-   "summary": "Fortinet is warning customers that hackers are exploiting a critical authentication bypass vulnerability (CVE-2026-147577) in FortiManager and FortiAnalyzer.…",
-   "tag": "Cyber"
-  },
-  {
-   "title": "Raskin demands answers from FBI director over hacks that compromised sensitive data",
-   "url": "https://therecord.media/raskin-demands-answers-from-fbi-patel-over-data-breaches",
-   "source": "The Record",
-   "date": "2026-12-10",
-   "ts": "2026-12-10T17:09:00+00:00",
-   "summary": "In a letter addressed to Patel on Wednesday, Rep. Jamie Raskin of Maryland asked him to appear before the committee by the end of the year.",
-   "tag": "Cyber"
-  },
-  {
    "title": "Emperador Ransomware Attack Spills From One Company to Another",
    "url": "https://www.darkreading.com/cyberattacks-data-breaches/emperador-ransomware-attack-one-company-another",
    "source": "Dark Reading",
    "date": "2026-12-10",
    "ts": "2026-12-10T16:33:02+00:00",
    "summary": "The Imperialis threat group used credentials obtained from one intrusion to target a sister company in a coordinated attack.",
-   "tag": "Cyber"
-  },
-  {
-   "title": "Top House Dem accuses FBI director of cover-up in NCIC breach, demands testimony",
-   "url": "https://cyberscoop.com/jamie-raskin-accuses-kash-patel-fbi-ncic-breach-cover-up/",
-   "source": "CyberScoop",
-   "date": "2026-12-10",
-   "ts": "2026-12-10T16:04:53+00:00",
-   "summary": "Rep. Jamie Raskin, D-Md., also said a second breach compromised the information of more than 100,000 people.",
    "tag": "Cyber"
   },
   {
@@ -126,49 +162,13 @@
    "tag": "Legal tech"
   },
   {
-   "title": "The DOJ Memo That Turned A Kids’ Privacy Penalty Into Trump’s Arch Fund",
-   "url": "https://abovethelaw.com/2026/12/the-doj-memo-that-turned-a-kids-privacy-penalty-into-trumps-arch-fund/",
-   "source": "Above the Law",
+   "title": "FPF Releases Third Annual Report on the State Comprehensive Privacy Law Landscape",
+   "url": "https://fpf.org/blog/fpf-releases-third-annual-report-on-the-state-comprehensive-privacy-law-landscape/",
+   "source": "Future of Privacy Forum",
    "date": "2026-12-09",
-   "ts": "2026-12-09T19:02:00+00:00",
-   "summary": "Dated a month after the TikTok deal, and right around when $300 million landed in the Park Service's donation account.",
+   "ts": "2026-12-09T10:10:00+00:00",
+   "summary": "After a legislative slowdown in 2025, this year proved to be one of the busiest yet for state privacy law. Twenty-three states now have comprehensive privacy laws on the books, covering nearly half of all Americans, and…",
    "tag": "Privacy"
-  },
-  {
-   "title": "Congress Can Take Action Now To Restore Strong Patent Reviews",
-   "url": "https://www.eff.org/deeplinks/2026/12/congress-can-take-action-now-restore-strong-patent-reviews",
-   "source": "EFF",
-   "date": "2026-12-09",
-   "ts": "2026-12-09T18:01:09+00:00",
-   "summary": "Small business owners and independent software developers are already beset by the thousands of bad software patents that get asserted every year. Now, they’re losing the rights they have to effectively challenge…",
-   "tag": "IP"
-  },
-  {
-   "title": "Why Legal Citation Verification Is Essential For AI Legal Research",
-   "url": "https://bit.ly/4jBeLHf",
-   "source": "Above the Law",
-   "date": "2026-12-09",
-   "ts": "2026-12-09T17:38:57+00:00",
-   "summary": "[Sponsored] For generations, Shepard's® has helped attorneys validate legal authority. In today's AI-powered legal landscape, that foundation is more important than ever—and it continues to evolve.",
-   "tag": "AI"
-  },
-  {
-   "title": "Jason Boehmig on Building AGI for Law at OpenAI",
-   "url": "https://www.lawnext.com/2026/12/jason-boehmig-on-building-agi-for-law-at-openai.html",
-   "source": "LawSites",
-   "date": "2026-12-09",
-   "ts": "2026-12-09T17:09:04+00:00",
-   "summary": "Last June, Jason Boehmig took on a new job, joining OpenAI as the general manager leading the company’s push into the legal industry. His LinkedIn tagline puts it more bluntly. It says he’s building AGI for law. In…",
-   "tag": "AI"
-  },
-  {
-   "title": "New York governor says she made ‘over 500’ reforms with the help of AI",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms",
-   "source": "The Verge",
-   "date": "2026-12-09",
-   "ts": "2026-12-09T11:21:14+00:00",
-   "summary": "New York Governor Kathy Hochul announced hundreds of regulatory reforms and changes across dozens of state agencies on Wednesday as part of a sweeping effort to cut red tape using artificial intelligence - with more…",
-   "tag": "AI"
   },
   {
    "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
