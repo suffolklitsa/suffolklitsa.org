@@ -1,22 +1,40 @@
 {
- "fetched": "2026-12-12 10:32 UTC",
+ "fetched": "2026-12-12 20:32 UTC",
  "status": {
   "LawSites": "ok 4",
   "Artificial Lawyer": "ok 4",
   "EFF": "ok 4",
   "Future of Privacy Forum": "ok 2",
   "The Record": "ok 4",
-  "Krebs on Security": "ok 3",
+  "Krebs on Security": "ok 2",
   "CyberScoop": "ok 4",
   "BleepingComputer": "ok 4",
   "Dark Reading": "ok 4",
   "Lawfare": "ok 0",
   "FTC": "FAILED (HTTPError); kept 0",
   "The Verge": "ok 3",
-  "TechCrunch": "ok 0",
+  "TechCrunch": "ok 1",
   "Above the Law": "ok 4"
  },
  "items": [
+  {
+   "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+   "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+   "source": "TechCrunch",
+   "date": "2026-12-12",
+   "ts": "2026-12-12T18:00:00+00:00",
+   "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
+   "tag": "AI"
+  },
+  {
+   "title": "EVE Online data breach exposes players' real-world identities",
+   "url": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
+   "source": "BleepingComputer",
+   "date": "2026-12-12",
+   "ts": "2026-12-12T17:50:56+00:00",
+   "summary": "Icelandic video game developer Fenris Creations warns it suffered a data breach affecting EVE Online players that allows a threat actor to link their in-game characters to their real-world identities.…",
+   "tag": "Cyber"
+  },
   {
    "title": "The AI Acceleration Problem And Law Firm Management: Herding Cats",
    "url": "https://abovethelaw.com/2026/12/the-ai-acceleration-problem-and-law-firm-management-herding-cats/",
@@ -151,24 +169,6 @@
    "ts": "2026-12-10T14:08:47+00:00",
    "summary": "Introhive, a relationship-intelligence platform for professional services firms, has added new workflow capabilities to its Model Context Protocol (MCP) server designed to more specifically address the questions…",
    "tag": "Legal tech"
-  },
-  {
-   "title": "When Institutional Knowledge Becomes a Single Point of Failure",
-   "url": "https://www.artificiallawyer.com/2026/12/10/when-institutional-knowledge-becomes-a-single-point-of-failure/",
-   "source": "Artificial Lawyer",
-   "date": "2026-12-10",
-   "ts": "2026-12-10T11:00:24+00:00",
-   "summary": "By Robb Hern, VP & General Manager, Corporate Legal, LexisNexis. Picture a busy Tuesday. A sales leader needs a customer agreement reviewed by Friday. The...",
-   "tag": "Legal tech"
-  },
-  {
-   "title": "Jason Boehmig on Building AGI for Law at OpenAI",
-   "url": "https://www.lawnext.com/2026/12/jason-boehmig-on-building-agi-for-law-at-openai.html",
-   "source": "LawSites",
-   "date": "2026-12-09",
-   "ts": "2026-12-09T17:09:04+00:00",
-   "summary": "Last June, Jason Boehmig took on a new job, joining OpenAI as the general manager leading the company’s push into the legal industry. His LinkedIn tagline puts it more bluntly. It says he’s building AGI for law. In…",
-   "tag": "AI"
   },
   {
    "title": "FPF Releases Third Annual Report on the State Comprehensive Privacy Law Landscape",
