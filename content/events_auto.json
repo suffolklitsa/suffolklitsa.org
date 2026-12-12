@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-11 15:32 ET",
+ "fetched": "2026-12-12 05:32 ET",
  "status": {
   "coalition": "ok 75",
   "luma:cal-Slf1iP6ecIGwbim": "ok 3",
@@ -8,18 +8,6 @@
   "berkman": "ok 1"
  },
  "events": [
-  {
-   "date": "2026-12-11",
-   "time": "12–1:30pm",
-   "name": "Becoming AI-First: Context Engineering, AI Agents & Custom Skills",
-   "host": "Mass AI Coalition",
-   "venue": "Venture Development Center",
-   "cost": "Free",
-   "url": "https://luma.com/gzrgw7b0",
-   "source": "luma",
-   "tier": "ai",
-   "source_key": "coalition"
-  },
   {
    "date": "2026-12-14",
    "time": "12:20pm",

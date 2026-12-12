@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-11 20:32 UTC",
+ "fetched": "2026-12-12 10:32 UTC",
  "status": {
   "LawSites": "ok 4",
   "Artificial Lawyer": "ok 4",
@@ -12,11 +12,65 @@
   "Dark Reading": "ok 4",
   "Lawfare": "ok 0",
   "FTC": "FAILED (HTTPError); kept 0",
-  "The Verge": "ok 2",
+  "The Verge": "ok 3",
   "TechCrunch": "ok 0",
   "Above the Law": "ok 4"
  },
  "items": [
+  {
+   "title": "The AI Acceleration Problem And Law Firm Management: Herding Cats",
+   "url": "https://abovethelaw.com/2026/12/the-ai-acceleration-problem-and-law-firm-management-herding-cats/",
+   "source": "Above the Law",
+   "date": "2026-12-11",
+   "ts": "2026-12-11T23:34:00+00:00",
+   "summary": "Where everyone controls the outcome, no one controls it.",
+   "tag": "AI"
+  },
+  {
+   "title": "Trump memo directs agencies to improve security with AI ‘wherever possible’",
+   "url": "https://fedscoop.com/trump-memo-agency-ai-security-threats-si/",
+   "source": "CyberScoop",
+   "date": "2026-12-11",
+   "ts": "2026-12-11T22:09:35+00:00",
+   "summary": "The directive comes as AI-fueled cybersecurity threats stoke fears in the public and private sectors.",
+   "tag": "AI"
+  },
+  {
+   "title": "CISA failed to test cyber tools deployed to nearly 100 federal agencies, DHS watchdog says",
+   "url": "https://therecord.media/cisa-failed-to-test-cyber-tools-deployed-to-100-federal-agencies",
+   "source": "The Record",
+   "date": "2026-12-11",
+   "ts": "2026-12-11T21:22:00+00:00",
+   "summary": "The report focuses on the agency’s Continuous Diagnostics and Mitigation (CDM) program, which provides “continuous monitoring, diagnostic and mitigation tools to strengthen the security posture” of covered federal…",
+   "tag": "Cyber"
+  },
+  {
+   "title": "International Police Take Down Chaos Ransomware, Arrest 4",
+   "url": "https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4",
+   "source": "Dark Reading",
+   "date": "2026-12-11",
+   "ts": "2026-12-11T21:13:30+00:00",
+   "summary": "It's the group's second takedown in two years. This time authorities seized less money but managed to apprehend a handful of members.",
+   "tag": "Cyber"
+  },
+  {
+   "title": "Cyberattack on investment giant Principal bars millions from accessing retirement accounts",
+   "url": "https://therecord.media/principal-investments-cyberattack-disruption-for-customers",
+   "source": "The Record",
+   "date": "2026-12-11",
+   "ts": "2026-12-11T21:02:00+00:00",
+   "summary": "After pulling its customer-facing systems offline on December 3, Principal has spent more than a week trying to restore them.",
+   "tag": "Cyber"
+  },
+  {
+   "title": "CISA approved cyber tools for agencies without proper testing, watchdog finds",
+   "url": "https://fedscoop.com/cisa-cyber-testing-fail-inspector-general-report/",
+   "source": "CyberScoop",
+   "date": "2026-12-11",
+   "ts": "2026-12-11T20:41:17+00:00",
+   "summary": "Its Continuous Diagnostics and Mitigation program supports 96 federal agencies by providing asset management, identity management and network security management tools. By Lindsey Wilkinson",
+   "tag": "Cyber"
+  },
   {
    "title": "Ryanair data breach at payment provider impacts 500,000 passengers",
    "url": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
@@ -27,31 +81,22 @@
    "tag": "Cyber"
   },
   {
-   "title": "Think tank rejects idea of Cyber Force, saying it would ‘create new seams’",
-   "url": "https://therecord.media/nasem-report-rejects-idea-cyber-force",
-   "source": "The Record",
+   "title": "Certbot 5.11.0, Out Now, Strengthens the Web’s Encryption",
+   "url": "https://www.eff.org/deeplinks/2026/12/certbot-5110-out-now-strengthens-webs-encryption",
+   "source": "EFF",
    "date": "2026-12-11",
-   "ts": "2026-12-11T19:44:00+00:00",
-   "summary": "The National Academies of Sciences, Engineering, and Medicine (NASEM) said it \"recommends adopting workforce and acquisition reforms but recommends against starting a new cyber service.\"",
-   "tag": "Cyber"
+   "ts": "2026-12-11T20:12:41+00:00",
+   "summary": "Last week we wrote about the changes to the security of popular encryption algorithms and how we were prioritizing getting Certbot users onto stronger certificates. On Tuesday, we followed through with the release of…",
+   "tag": "Privacy"
   },
   {
-   "title": "US Labor Department coordinating with states after cyberattacks on unemployment systems",
-   "url": "https://therecord.media/dept-of-labor-coordinating-with-states-unemployment-incident",
-   "source": "The Record",
+   "title": "Sneaking a warrantless wiretapping extension into Congress failed — for now",
+   "url": "https://www.theverge.com/policy/1053262/fisa-section-702-ndaa",
+   "source": "The Verge",
    "date": "2026-12-11",
-   "ts": "2026-12-11T18:55:00+00:00",
-   "summary": "The Department of Labor told Recorded Future News that it is coordinating with multiple state agencies to address the outages, which were first reported on Thursday.",
-   "tag": "Cyber"
-  },
-  {
-   "title": "DHS General Counsel Somehow Makes Botched Judge Leak Accusation Even Worse",
-   "url": "https://abovethelaw.com/2026/12/dhs-general-counsel-somehow-makes-botched-judge-leak-accusation-even-worse/",
-   "source": "Above the Law",
-   "date": "2026-12-11",
-   "ts": "2026-12-11T18:31:00+00:00",
-   "summary": "Caught in an embarrassing mistake, DHS doubles down!",
-   "tag": "Cyber"
+   "ts": "2026-12-11T17:23:51+00:00",
+   "summary": "Surveillance hawks in Congress failed to sneak a controversial warrantless wiretapping authority into the National Defense Authorization Act (NDAA), seemingly scuttling their last-ditch effort to reauthorize Section 702…",
+   "tag": "Privacy"
   },
   {
    "title": "The U.S. Combined Federal Campaign Is Back",
@@ -63,24 +108,6 @@
    "tag": "Privacy"
   },
   {
-   "title": "Police seize Chaos ransomware sites, confirm link to BlackSuit",
-   "url": "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/",
-   "source": "BleepingComputer",
-   "date": "2026-12-11",
-   "ts": "2026-12-11T17:09:20+00:00",
-   "summary": "In a joint press release on December 8, the Oldenburg Public Prosecutor's Office and the Lower Saxony State Criminal Police Office (LKA) said investigators had continued monitoring the ransomware gang after the July…",
-   "tag": "Cyber"
-  },
-  {
-   "title": "Trust, But Verify: Why Effective Legal AI Needs A Human In The Loop",
-   "url": "https://abovethelaw.com/2026/12/trust-but-verify-why-effective-legal-ai-needs-a-human-in-the-loop/",
-   "source": "Above the Law",
-   "date": "2026-12-11",
-   "ts": "2026-12-11T15:34:00+00:00",
-   "summary": "[Sponsored] AI can streamline legal work, but human judgment remains essential.",
-   "tag": "AI"
-  },
-  {
    "title": "Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model",
    "url": "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/",
    "source": "Krebs on Security",
@@ -88,15 +115,6 @@
    "ts": "2026-12-11T13:07:34+00:00",
    "summary": "Cryptomus, a cybercrime-friendly cryptocurrency exchange recently sanctioned by the United Kingdom for processing billions of dollars in transactions benefiting Russian banks, is now undertaking its fifth reincarnation.…",
    "tag": "Cyber"
-  },
-  {
-   "title": "Unofficial “Recomps” of Grand Theft Auto 6 Spotlight the Need For Stronger User Rights",
-   "url": "https://www.eff.org/deeplinks/2026/12/unofficial-recomps-grand-theft-auto-6-spotlight-need-stronger-user-rights",
-   "source": "EFF",
-   "date": "2026-12-10",
-   "ts": "2026-12-10T23:15:22+00:00",
-   "summary": "The recent blockbuster release of Grand Theft Auto VI kicked off a frenzy of unofficial efforts to make the game playable on desktop computers. Predictably, this has launched a cat-and-mouse game between GTA’s publisher…",
-   "tag": "Privacy"
   },
   {
    "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
@@ -135,15 +153,6 @@
    "tag": "Legal tech"
   },
   {
-   "title": "Glucose Monitor Bugs Could Open Door to Fatal Overdoses",
-   "url": "https://www.darkreading.com/vulnerabilities-threats/glucose-monitor-bugs-fatal-overdoses",
-   "source": "Dark Reading",
-   "date": "2026-12-10",
-   "ts": "2026-12-10T11:20:00+00:00",
-   "summary": "Diabetes monitors can be hacked, but certain Chinese IoT vendors aren't rushing to fix them. This poses a real, if not likely, risk to diabetes patients, especially those using automatic insulin pumps.",
-   "tag": "Cyber"
-  },
-  {
    "title": "When Institutional Knowledge Becomes a Single Point of Failure",
    "url": "https://www.artificiallawyer.com/2026/12/10/when-institutional-knowledge-becomes-a-single-point-of-failure/",
    "source": "Artificial Lawyer",
@@ -159,15 +168,6 @@
    "date": "2026-12-09",
    "ts": "2026-12-09T17:09:04+00:00",
    "summary": "Last June, Jason Boehmig took on a new job, joining OpenAI as the general manager leading the company’s push into the legal industry. His LinkedIn tagline puts it more bluntly. It says he’s building AGI for law. In…",
-   "tag": "AI"
-  },
-  {
-   "title": "New York governor says she made ‘over 500’ reforms with the help of AI",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms",
-   "source": "The Verge",
-   "date": "2026-12-09",
-   "ts": "2026-12-09T11:21:14+00:00",
-   "summary": "New York Governor Kathy Hochul announced hundreds of regulatory reforms and changes across dozens of state agencies on Wednesday as part of a sweeping effort to cut red tape using artificial intelligence - with more…",
    "tag": "AI"
   },
   {
