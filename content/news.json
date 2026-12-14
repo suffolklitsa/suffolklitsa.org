@@ -1,10 +1,10 @@
 {
- "fetched": "2026-12-14 10:32 UTC",
+ "fetched": "2026-12-14 20:32 UTC",
  "status": {
   "LawSites": "ok 4",
   "Artificial Lawyer": "ok 4",
   "EFF": "ok 4",
-  "Future of Privacy Forum": "ok 1",
+  "Future of Privacy Forum": "ok 3",
   "The Record": "ok 4",
   "Krebs on Security": "ok 2",
   "CyberScoop": "ok 4",
@@ -18,6 +18,105 @@
  },
  "items": [
   {
+   "title": "Kazu ransomware suspect arrested in Morocco after US, New Zealand take down infrastructure",
+   "url": "https://therecord.media/ransomware-kazu-morocco-arrest",
+   "source": "The Record",
+   "date": "2026-12-14",
+   "ts": "2026-12-14T20:00:00+00:00",
+   "summary": "An alleged key operator behind the Kazu ransomware gang was arrested in Morocco after several law enforcement agencies partnered to dismantle the group’s operation this weekend.",
+   "tag": "Cyber"
+  },
+  {
+   "title": "One label is about to change how you shop online",
+   "url": "https://www.theverge.com/policy/1055178/fcc-id-required-online-marketplaces-amazon-ebay-aliexpress-temu-etsy-tiktok",
+   "source": "The Verge",
+   "date": "2026-12-14",
+   "ts": "2026-12-14T19:41:50+00:00",
+   "summary": "People know that online marketplaces sell gadgets they probably shouldn't. Banned, hackable, misleading, unsafe, and copyright-infringing items keep popping up like sore thumbs, despite laws that should rein them in.…",
+   "tag": "Cyber"
+  },
+  {
+   "title": "Researchers baited AI agents with retro video games. It worked.",
+   "url": "https://cyberscoop.com/tracebit-research-retro-video-games-distract-ai-hacking-agents/",
+   "source": "CyberScoop",
+   "date": "2026-12-14",
+   "ts": "2026-12-14T19:18:13+00:00",
+   "summary": "Tracebit planted six games in a mock AWS environment to distract AI agents during simulated cyberattacks. The gambit slowed them down, though some found ways to cheat.",
+   "tag": "AI"
+  },
+  {
+   "title": "Emergent Aging, Caregiving, and AgeTech Data Protection and AI Legislation in 2026",
+   "url": "https://fpf.org/blog/emergent-aging-caregiving-and-agetech-data-protection-and-ai-legislation-in-2026/",
+   "source": "Future of Privacy Forum",
+   "date": "2026-12-14",
+   "ts": "2026-12-14T18:17:19+00:00",
+   "summary": "As the U.S. population ages, federal lawmakers are beginning to explore how policy should respond to the complexities of the modern care economy. While individual legislative proposals often capture headlines, they are…",
+   "tag": "AI"
+  },
+  {
+   "title": "Legislative Restrictions for Chatbots in Mental Health Treatment Contexts",
+   "url": "https://fpf.org/blog/legislative-restrictions-for-chatbots-in-mental-health-treatment-contexts/",
+   "source": "Future of Privacy Forum",
+   "date": "2026-12-14",
+   "ts": "2026-12-14T18:16:33+00:00",
+   "summary": "This article discusses mental health, self-harm, and suicidal ideation, which may be distressing for some readers. If you or someone you know is struggling, help is available. You can call or text the Suicide & Crisis…",
+   "tag": "AI"
+  },
+  {
+   "title": "Kirkland Warns Companies To Beware Anyone ‘Claiming To Be From Kirkland & Ellis’… Good Advice!",
+   "url": "https://abovethelaw.com/2026/12/kirkland-warns-companies-to-beware-anyone-claiming-to-be-from-kirkland-ellis-good-advice/",
+   "source": "Above the Law",
+   "date": "2026-12-14",
+   "ts": "2026-12-14T17:12:00+00:00",
+   "summary": "Kirkland sent out a data breach notice disclosing an October incident.",
+   "tag": "Cyber"
+  },
+  {
+   "title": "International law enforcement maneuver takes down Akira ransomware gang",
+   "url": "https://therecord.media/akira-ransomware-takedown",
+   "source": "The Record",
+   "date": "2026-12-14",
+   "ts": "2026-12-14T17:09:00+00:00",
+   "summary": "A three-year operation by multiple countries disrupted the Akira ransomware gang, one of the most effective cybercrime groups since emerging in 2023.",
+   "tag": "Cyber"
+  },
+  {
+   "title": "EFF Launches Tool to Help People Take Control of AI",
+   "url": "https://www.eff.org/press/releases/eff-launches-tool-help-people-take-control-ai",
+   "source": "EFF",
+   "date": "2026-12-14",
+   "ts": "2026-12-14T17:00:31+00:00",
+   "summary": "New Browser Extension Provides the Power of Choice Over AI Search Summaries SAN FRANCISCO – The Electronic Frontier Foundation (EFF) today introduced “ Just the Links,” a free, simple browser extension that gives people…",
+   "tag": "AI"
+  },
+  {
+   "title": "Akira ransomware disrupted in global takedown of 300 servers, domains",
+   "url": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/",
+   "source": "BleepingComputer",
+   "date": "2026-12-14",
+   "ts": "2026-12-14T16:36:17+00:00",
+   "summary": "An international law enforcement operation targeting the Akira ransomware gang has led to the arrest of a suspected member in Romania, the seizure or disruption of more than 300 servers and domains, and the seizure of…",
+   "tag": "Cyber"
+  },
+  {
+   "title": "Akira ransomware gang’s infrastructure seized in 12-country crackdown",
+   "url": "https://cyberscoop.com/akira-ransomware-gangs-infrastructure-seized-in-12-country-crackdown/",
+   "source": "CyberScoop",
+   "date": "2026-12-14",
+   "ts": "2026-12-14T15:35:45+00:00",
+   "summary": "Europol and Eurojust led the operation, which led to one arrest in Romania and more than 300 servers and domains taken down.",
+   "tag": "Cyber"
+  },
+  {
+   "title": "Backup is now a security control: Building the 2027 MSP stack",
+   "url": "https://www.bleepingcomputer.com/news/security/backup-is-now-a-security-control-building-the-2027-msp-stack/",
+   "source": "BleepingComputer",
+   "date": "2026-12-14",
+   "ts": "2026-12-14T15:01:11+00:00",
+   "summary": "Ransomware attackers are targeting backup infrastructure to destroy recovery options before encrypting systems. Kaseya explains why MSPs must treat backups as a core security control and how integrating prevention…",
+   "tag": "Cyber"
+  },
+  {
    "title": "Absorb the Knowledge! – The Borg Understand Legal AI",
    "url": "https://www.artificiallawyer.com/2026/12/14/absorb-the-knowledge-the-borg-understand-legal-ai/",
    "source": "Artificial Lawyer",
@@ -25,24 +124,6 @@
    "ts": "2026-12-14T09:23:56+00:00",
    "summary": "When I joined the world of strategy consulting in 2008, the primary merger goal of law firms was to boost their geographical footprint. Today, there...",
    "tag": "AI"
-  },
-  {
-   "title": "UK blames Russia’s FSB for cyberattack on energy sector, sanctions spy unit",
-   "url": "https://therecord.media/uk-blames-fsb-for-energy-cyberattack",
-   "source": "The Record",
-   "date": "2026-12-14",
-   "ts": "2026-12-14T00:00:00+00:00",
-   "summary": "Britain on Monday accused the signals intelligence arm of Russia’s Federal Security Service (FSB) of carrying out a cyberattack on its energy sector in June and imposed sanctions on the unit it blamed for the operation.",
-   "tag": "Cyber"
-  },
-  {
-   "title": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2",
-   "url": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/",
-   "source": "BleepingComputer",
-   "date": "2026-12-13",
-   "ts": "2026-12-13T15:26:13+00:00",
-   "summary": "Cloudflare will withdraw its 1.1.1.1 public DNS resolver from Belgium on January 2, 2027, following a court order requiring it to block access to copyright-infringing websites.…",
-   "tag": "IP"
   },
   {
    "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
@@ -54,67 +135,13 @@
    "tag": "AI"
   },
   {
-   "title": "EVE Online data breach exposes players' real-world identities",
-   "url": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
-   "source": "BleepingComputer",
-   "date": "2026-12-12",
-   "ts": "2026-12-12T17:50:56+00:00",
-   "summary": "Icelandic video game developer Fenris Creations warns it suffered a data breach affecting EVE Online players that allows a threat actor to link their in-game characters to their real-world identities.…",
-   "tag": "Cyber"
-  },
-  {
-   "title": "The AI Acceleration Problem And Law Firm Management: Herding Cats",
-   "url": "https://abovethelaw.com/2026/12/the-ai-acceleration-problem-and-law-firm-management-herding-cats/",
-   "source": "Above the Law",
-   "date": "2026-12-11",
-   "ts": "2026-12-11T23:34:00+00:00",
-   "summary": "Where everyone controls the outcome, no one controls it.",
-   "tag": "AI"
-  },
-  {
-   "title": "Trump memo directs agencies to improve security with AI ‘wherever possible’",
-   "url": "https://fedscoop.com/trump-memo-agency-ai-security-threats-si/",
-   "source": "CyberScoop",
-   "date": "2026-12-11",
-   "ts": "2026-12-11T22:09:35+00:00",
-   "summary": "The directive comes as AI-fueled cybersecurity threats stoke fears in the public and private sectors.",
-   "tag": "AI"
-  },
-  {
-   "title": "CISA failed to test cyber tools deployed to nearly 100 federal agencies, DHS watchdog says",
-   "url": "https://therecord.media/cisa-failed-to-test-cyber-tools-deployed-to-100-federal-agencies",
-   "source": "The Record",
-   "date": "2026-12-11",
-   "ts": "2026-12-11T21:22:00+00:00",
-   "summary": "The report focuses on the agency’s Continuous Diagnostics and Mitigation (CDM) program, which provides “continuous monitoring, diagnostic and mitigation tools to strengthen the security posture” of covered federal…",
-   "tag": "Cyber"
-  },
-  {
    "title": "International Police Take Down Chaos Ransomware, Arrest 4",
    "url": "https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4",
    "source": "Dark Reading",
    "date": "2026-12-11",
    "ts": "2026-12-11T21:13:30+00:00",
-   "summary": "It's the group's second takedown in two years. This time authorities seized less money but managed to apprehend a handful of members.",
+   "summary": "It's the second takedown of the group in two years. This time, authorities seized less money but managed to apprehend a handful of members.",
    "tag": "Cyber"
-  },
-  {
-   "title": "CISA approved cyber tools for agencies without proper testing, watchdog finds",
-   "url": "https://fedscoop.com/cisa-cyber-testing-fail-inspector-general-report/",
-   "source": "CyberScoop",
-   "date": "2026-12-11",
-   "ts": "2026-12-11T20:41:17+00:00",
-   "summary": "Its Continuous Diagnostics and Mitigation program supports 96 federal agencies by providing asset management, identity management and network security management tools. By Lindsey Wilkinson",
-   "tag": "Cyber"
-  },
-  {
-   "title": "Certbot 5.11.0, Out Now, Strengthens the Web’s Encryption",
-   "url": "https://www.eff.org/deeplinks/2026/12/certbot-5110-out-now-strengthens-webs-encryption",
-   "source": "EFF",
-   "date": "2026-12-11",
-   "ts": "2026-12-11T20:12:41+00:00",
-   "summary": "Last week we wrote about the changes to the security of popular encryption algorithms and how we were prioritizing getting Certbot users onto stronger certificates. On Tuesday, we followed through with the release of…",
-   "tag": "Privacy"
   },
   {
    "title": "Sneaking a warrantless wiretapping extension into Congress failed — for now",
@@ -126,15 +153,6 @@
    "tag": "Privacy"
   },
   {
-   "title": "The U.S. Combined Federal Campaign Is Back",
-   "url": "https://www.eff.org/deeplinks/2026/12/cfc-back-year",
-   "source": "EFF",
-   "date": "2026-12-11",
-   "ts": "2026-12-11T17:23:06+00:00",
-   "summary": "In a surprise twist, the U.S. Office of Personnel Management (OPM) has brought the Combined Federal Campaign (CFC) back for 2026. If you are a government employee or retiree, now is the time to make your pledge and…",
-   "tag": "Privacy"
-  },
-  {
    "title": "Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model",
    "url": "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/",
    "source": "Krebs on Security",
@@ -142,15 +160,6 @@
    "ts": "2026-12-11T13:07:34+00:00",
    "summary": "Cryptomus, a cybercrime-friendly cryptocurrency exchange recently sanctioned by the United Kingdom for processing billions of dollars in transactions benefiting Russian banks, is now undertaking its fifth reincarnation.…",
    "tag": "Cyber"
-  },
-  {
-   "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
-   "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
-   "source": "The Verge",
-   "date": "2026-12-10",
-   "ts": "2026-12-10T21:28:16+00:00",
-   "summary": "Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang…",
-   "tag": "AI"
   },
   {
    "title": "Emperador Ransomware Attack Spills From One Company to Another",
@@ -169,15 +178,6 @@
    "ts": "2026-12-10T14:08:47+00:00",
    "summary": "Introhive, a relationship-intelligence platform for professional services firms, has added new workflow capabilities to its Model Context Protocol (MCP) server designed to more specifically address the questions…",
    "tag": "Legal tech"
-  },
-  {
-   "title": "FPF Releases Third Annual Report on the State Comprehensive Privacy Law Landscape",
-   "url": "https://fpf.org/blog/fpf-releases-third-annual-report-on-the-state-comprehensive-privacy-law-landscape/",
-   "source": "Future of Privacy Forum",
-   "date": "2026-12-09",
-   "ts": "2026-12-09T10:10:00+00:00",
-   "summary": "After a legislative slowdown in 2025, this year proved to be one of the busiest yet for state privacy law. Twenty-three states now have comprehensive privacy laws on the books, covering nearly half of all Americans, and…",
-   "tag": "Privacy"
   }
  ]
 }
