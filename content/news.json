@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-13 20:32 UTC",
+ "fetched": "2026-12-14 10:32 UTC",
  "status": {
   "LawSites": "ok 4",
   "Artificial Lawyer": "ok 4",
@@ -17,6 +17,24 @@
   "Above the Law": "ok 4"
  },
  "items": [
+  {
+   "title": "Absorb the Knowledge! – The Borg Understand Legal AI",
+   "url": "https://www.artificiallawyer.com/2026/12/14/absorb-the-knowledge-the-borg-understand-legal-ai/",
+   "source": "Artificial Lawyer",
+   "date": "2026-12-14",
+   "ts": "2026-12-14T09:23:56+00:00",
+   "summary": "When I joined the world of strategy consulting in 2008, the primary merger goal of law firms was to boost their geographical footprint. Today, there...",
+   "tag": "AI"
+  },
+  {
+   "title": "UK blames Russia’s FSB for cyberattack on energy sector, sanctions spy unit",
+   "url": "https://therecord.media/uk-blames-fsb-for-energy-cyberattack",
+   "source": "The Record",
+   "date": "2026-12-14",
+   "ts": "2026-12-14T00:00:00+00:00",
+   "summary": "Britain on Monday accused the signals intelligence arm of Russia’s Federal Security Service (FSB) of carrying out a cyberattack on its energy sector in June and imposed sanctions on the unit it blamed for the operation.",
+   "tag": "Cyber"
+  },
   {
    "title": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2",
    "url": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/",
@@ -81,15 +99,6 @@
    "tag": "Cyber"
   },
   {
-   "title": "Cyberattack on investment giant Principal bars millions from accessing retirement accounts",
-   "url": "https://therecord.media/principal-investments-cyberattack-disruption-for-customers",
-   "source": "The Record",
-   "date": "2026-12-11",
-   "ts": "2026-12-11T21:02:00+00:00",
-   "summary": "After pulling its customer-facing systems offline on December 3, Principal has spent more than a week trying to restore them.",
-   "tag": "Cyber"
-  },
-  {
    "title": "CISA approved cyber tools for agencies without proper testing, watchdog finds",
    "url": "https://fedscoop.com/cisa-cyber-testing-fail-inspector-general-report/",
    "source": "CyberScoop",
@@ -151,15 +160,6 @@
    "ts": "2026-12-10T16:33:02+00:00",
    "summary": "The Imperialis threat group used credentials obtained from one intrusion to target a sister company in a coordinated attack.",
    "tag": "Cyber"
-  },
-  {
-   "title": "Proof That AI Is Changing How Inhouse Lawyers Work",
-   "url": "https://www.artificiallawyer.com/2026/12/10/proof-that-ai-is-changing-how-inhouse-lawyers-work/",
-   "source": "Artificial Lawyer",
-   "date": "2026-12-10",
-   "ts": "2026-12-10T14:09:11+00:00",
-   "summary": "A major report by Spellbook provides solid proof that AI is changing how inhouse lawyers work. The pioneering company noted that lawyers using the platform...",
-   "tag": "AI"
   },
   {
    "title": "Introhive Adds New Task-Specific Relationship Tools to Its MCP Server, for Faster Answers in Claude and Copilot",
