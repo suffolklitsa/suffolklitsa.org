@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-14 20:32 UTC",
+ "fetched": "2026-12-15 10:32 UTC",
  "status": {
   "LawSites": "ok 4",
   "Artificial Lawyer": "ok 4",
@@ -17,6 +17,51 @@
   "Above the Law": "ok 4"
  },
  "items": [
+  {
+   "title": "Hackers automate NemesIIS exploitation with self-spreading malware",
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/",
+   "source": "BleepingComputer",
+   "date": "2026-12-15",
+   "ts": "2026-12-15T08:55:30+00:00",
+   "summary": "New attacks are using self-spreading malware to scan for and exploit Microsoft IIS and ASP.NET systems vulnerable to the critical NemesIIS vulnerability tracked as CVE-2026-142748.…",
+   "tag": "Cyber"
+  },
+  {
+   "title": "Artificial Lawyer Predictions 2027 – Part One",
+   "url": "https://www.artificiallawyer.com/2026/12/15/artificial-lawyer-predictions-2027-part-one/",
+   "source": "Artificial Lawyer",
+   "date": "2026-12-15",
+   "ts": "2026-12-15T07:47:20+00:00",
+   "summary": "Welcome to Artificial Lawyer’s now famous annual predictions, featuring a range of invite-only views from experts across the sector. There are two questions: what will...",
+   "tag": "Legal tech"
+  },
+  {
+   "title": "Barnes & Noble discloses data breach exposing customer info",
+   "url": "https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/",
+   "source": "BleepingComputer",
+   "date": "2026-12-15",
+   "ts": "2026-12-15T07:29:12+00:00",
+   "summary": "US retail bookstore chain giant Barnes & Noble has warned customers that their data was exposed after hackers breached one of its service providers.…",
+   "tag": "Cyber"
+  },
+  {
+   "title": "House Rules tees up full vote on NDAA, FISA renewal",
+   "url": "https://cyberscoop.com/house-rules-committee-advances-ndaa-fisa-section-702-reauthorization/",
+   "source": "CyberScoop",
+   "date": "2026-12-14",
+   "ts": "2026-12-14T23:19:25+00:00",
+   "summary": "The committee passed both bills over the objection of Democrats, who were seeking changes to the language of both bills.",
+   "tag": "Cyber"
+  },
+  {
+   "title": "Why Did the Cop Search the Flock ALPR Data? \"Because.\"",
+   "url": "https://www.eff.org/deeplinks/2026/12/why-did-cop-search-flock-alpr-data-because",
+   "source": "EFF",
+   "date": "2026-12-14",
+   "ts": "2026-12-14T22:01:02+00:00",
+   "summary": "\"BECAUSE.\" That's the one-word reason a San Joaquin County deputy sheriff cited to justify 28 searches of automated license plate reader (ALPR) data through the Flock network in 2025. The deputy ran six other searches…",
+   "tag": "Privacy"
+  },
   {
    "title": "Kazu ransomware suspect arrested in Morocco after US, New Zealand take down infrastructure",
    "url": "https://therecord.media/ransomware-kazu-morocco-arrest",
@@ -42,15 +87,6 @@
    "date": "2026-12-14",
    "ts": "2026-12-14T19:18:13+00:00",
    "summary": "Tracebit planted six games in a mock AWS environment to distract AI agents during simulated cyberattacks. The gambit slowed them down, though some found ways to cheat.",
-   "tag": "AI"
-  },
-  {
-   "title": "Emergent Aging, Caregiving, and AgeTech Data Protection and AI Legislation in 2026",
-   "url": "https://fpf.org/blog/emergent-aging-caregiving-and-agetech-data-protection-and-ai-legislation-in-2026/",
-   "source": "Future of Privacy Forum",
-   "date": "2026-12-14",
-   "ts": "2026-12-14T18:17:19+00:00",
-   "summary": "As the U.S. population ages, federal lawmakers are beginning to explore how policy should respond to the complexities of the modern care economy. While individual legislative proposals often capture headlines, they are…",
    "tag": "AI"
   },
   {
@@ -88,33 +124,6 @@
    "ts": "2026-12-14T17:00:31+00:00",
    "summary": "New Browser Extension Provides the Power of Choice Over AI Search Summaries SAN FRANCISCO – The Electronic Frontier Foundation (EFF) today introduced “ Just the Links,” a free, simple browser extension that gives people…",
    "tag": "AI"
-  },
-  {
-   "title": "Akira ransomware disrupted in global takedown of 300 servers, domains",
-   "url": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/",
-   "source": "BleepingComputer",
-   "date": "2026-12-14",
-   "ts": "2026-12-14T16:36:17+00:00",
-   "summary": "An international law enforcement operation targeting the Akira ransomware gang has led to the arrest of a suspected member in Romania, the seizure or disruption of more than 300 servers and domains, and the seizure of…",
-   "tag": "Cyber"
-  },
-  {
-   "title": "Akira ransomware gang’s infrastructure seized in 12-country crackdown",
-   "url": "https://cyberscoop.com/akira-ransomware-gangs-infrastructure-seized-in-12-country-crackdown/",
-   "source": "CyberScoop",
-   "date": "2026-12-14",
-   "ts": "2026-12-14T15:35:45+00:00",
-   "summary": "Europol and Eurojust led the operation, which led to one arrest in Romania and more than 300 servers and domains taken down.",
-   "tag": "Cyber"
-  },
-  {
-   "title": "Backup is now a security control: Building the 2027 MSP stack",
-   "url": "https://www.bleepingcomputer.com/news/security/backup-is-now-a-security-control-building-the-2027-msp-stack/",
-   "source": "BleepingComputer",
-   "date": "2026-12-14",
-   "ts": "2026-12-14T15:01:11+00:00",
-   "summary": "Ransomware attackers are targeting backup infrastructure to destroy recovery options before encrypting systems. Kaseya explains why MSPs must treat backups as a core security control and how integrating prevention…",
-   "tag": "Cyber"
   },
   {
    "title": "Absorb the Knowledge! – The Borg Understand Legal AI",
@@ -159,15 +168,6 @@
    "date": "2026-12-11",
    "ts": "2026-12-11T13:07:34+00:00",
    "summary": "Cryptomus, a cybercrime-friendly cryptocurrency exchange recently sanctioned by the United Kingdom for processing billions of dollars in transactions benefiting Russian banks, is now undertaking its fifth reincarnation.…",
-   "tag": "Cyber"
-  },
-  {
-   "title": "Emperador Ransomware Attack Spills From One Company to Another",
-   "url": "https://www.darkreading.com/cyberattacks-data-breaches/emperador-ransomware-attack-one-company-another",
-   "source": "Dark Reading",
-   "date": "2026-12-10",
-   "ts": "2026-12-10T16:33:02+00:00",
-   "summary": "The Imperialis threat group used credentials obtained from one intrusion to target a sister company in a coordinated attack.",
    "tag": "Cyber"
   },
   {
