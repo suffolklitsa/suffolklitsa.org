@@ -1,11 +1,11 @@
 {
- "fetched": "2026-12-15 05:32 ET",
+ "fetched": "2026-12-15 15:32 ET",
  "status": {
   "coalition": "ok 75",
   "luma:cal-Slf1iP6ecIGwbim": "ok 3",
   "luma:cal-emQFVlpgfBmiF0S": "ok 1",
   "bba": "ok 0",
-  "berkman": "FAILED (RuntimeError); kept 1 from last run"
+  "berkman": "FAILED (RuntimeError); kept 0 from last run"
  },
  "events": [
   {

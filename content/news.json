@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-15 10:32 UTC",
+ "fetched": "2026-12-15 20:32 UTC",
  "status": {
   "LawSites": "ok 4",
   "Artificial Lawyer": "ok 4",
@@ -13,18 +13,81 @@
   "Lawfare": "ok 0",
   "FTC": "FAILED (HTTPError); kept 0",
   "The Verge": "ok 3",
-  "TechCrunch": "ok 1",
-  "Above the Law": "ok 4"
+  "TechCrunch": "ok 2",
+  "Above the Law": "ok 2"
  },
  "items": [
   {
-   "title": "Hackers automate NemesIIS exploitation with self-spreading malware",
-   "url": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/",
+   "title": "Chinese national charged for providing internet services to Myanmar scam compounds",
+   "url": "https://therecord.media/myanmar-scam-centers-chinese-national-charged-internet-services",
+   "source": "The Record",
+   "date": "2026-12-15",
+   "ts": "2026-12-15T19:31:00+00:00",
+   "summary": "U.S. prosecutors said Wu Huagang ran Laos Mobile, a company set up to offer internet access and proxy services to scam centers located in Myanmar.",
+   "tag": "Cyber"
+  },
+  {
+   "title": "MetLife confirms cyberattack that exposed data on employee benefits portals",
+   "url": "https://therecord.media/metlife-confirms-cyberattack-that-exposed-data-on-employee-benefits-portals",
+   "source": "The Record",
+   "date": "2026-12-15",
+   "ts": "2026-12-15T18:26:00+00:00",
+   "summary": "The New York City-based insurance giant told the Securities and Exchange Commission Tuesday that it took certain systems offline for several hours after discovering the incident, but those systems are now “operational…",
+   "tag": "Cyber"
+  },
+  {
+   "title": "Justice, Treasury strike out at Southeast Asia scam compound abetters",
+   "url": "https://cyberscoop.com/doj-treasury-sanctions-charges-southeast-asia-scam-compounds-laos-mobile/",
+   "source": "CyberScoop",
+   "date": "2026-12-15",
+   "ts": "2026-12-15T17:51:08+00:00",
+   "summary": "The joint action included the unsealing of charges against a Chinese man and sanctions against six companies and two individuals.",
+   "tag": "Cyber"
+  },
+  {
+   "title": "Trend Micro discloses data breach after NemesIIS attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
    "source": "BleepingComputer",
    "date": "2026-12-15",
-   "ts": "2026-12-15T08:55:30+00:00",
-   "summary": "New attacks are using self-spreading malware to scan for and exploit Microsoft IIS and ASP.NET systems vulnerable to the critical NemesIIS vulnerability tracked as CVE-2026-142748.…",
+   "ts": "2026-12-15T16:00:30+00:00",
+   "summary": "Cybersecurity company Trend Micro warns it suffered a data breach after threat actors exploited the widely targeted Microsoft IIS NemesIIS vulnerability to steal customer information, including partner portal…",
    "tag": "Cyber"
+  },
+  {
+   "title": "Nvidia reportedly pauses AI chip shipments to China",
+   "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+   "source": "TechCrunch",
+   "date": "2026-12-15",
+   "ts": "2026-12-15T15:11:14+00:00",
+   "summary": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export-control laws.",
+   "tag": "AI"
+  },
+  {
+   "title": "Guest Post: Five Actions Law Firms Can Still Take to Improve Year-End Cash Flow",
+   "url": "https://www.lawnext.com/2026/12/guest-post-five-actions-law-firms-can-still-take-to-improve-year-end-cash-flow.html",
+   "source": "LawSites",
+   "date": "2026-12-15",
+   "ts": "2026-12-15T14:08:03+00:00",
+   "summary": "Law firms have worked harder this year, while much of what they have earned is still sitting in the pipeline. Firms have until Dec. 31 to turn as much of it as possible into cash. Collections are not keeping pace with…",
+   "tag": "Legal tech"
+  },
+  {
+   "title": "IP Solutions Company Questel Unveils MCP Servers for Its Orbit and Equinox Corporate Platforms",
+   "url": "https://www.lawnext.com/2026/12/ip-solutions-company-questel-unveils-mcp-servers-for-its-orbit-and-equinox-corporate-platforms.html",
+   "source": "LawSites",
+   "date": "2026-12-15",
+   "ts": "2026-12-15T12:55:36+00:00",
+   "summary": "Questel, an intellectual property software and services company, today launched Model Context Protocol (MCP) servers that connect AI assistants such as Claude and ChatGPT to its two core platforms, enabling users to…",
+   "tag": "AI"
+  },
+  {
+   "title": "The Gardening Problem: Your Tech Estate Is Overwhelming You",
+   "url": "https://www.artificiallawyer.com/2026/12/15/the-gardening-problem-your-tech-estate-is-overwhelming-you/",
+   "source": "Artificial Lawyer",
+   "date": "2026-12-15",
+   "ts": "2026-12-15T10:57:13+00:00",
+   "summary": "By Jennie Strickland, Clio. Technology is like gardening. Every solution you buy is a plant. You put it in the ground, and for as long...",
+   "tag": "Legal tech"
   },
   {
    "title": "Artificial Lawyer Predictions 2027 – Part One",
@@ -34,15 +97,6 @@
    "ts": "2026-12-15T07:47:20+00:00",
    "summary": "Welcome to Artificial Lawyer’s now famous annual predictions, featuring a range of invite-only views from experts across the sector. There are two questions: what will...",
    "tag": "Legal tech"
-  },
-  {
-   "title": "Barnes & Noble discloses data breach exposing customer info",
-   "url": "https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/",
-   "source": "BleepingComputer",
-   "date": "2026-12-15",
-   "ts": "2026-12-15T07:29:12+00:00",
-   "summary": "US retail bookstore chain giant Barnes & Noble has warned customers that their data was exposed after hackers breached one of its service providers.…",
-   "tag": "Cyber"
   },
   {
    "title": "House Rules tees up full vote on NDAA, FISA renewal",
@@ -63,15 +117,6 @@
    "tag": "Privacy"
   },
   {
-   "title": "Kazu ransomware suspect arrested in Morocco after US, New Zealand take down infrastructure",
-   "url": "https://therecord.media/ransomware-kazu-morocco-arrest",
-   "source": "The Record",
-   "date": "2026-12-14",
-   "ts": "2026-12-14T20:00:00+00:00",
-   "summary": "An alleged key operator behind the Kazu ransomware gang was arrested in Morocco after several law enforcement agencies partnered to dismantle the group’s operation this weekend.",
-   "tag": "Cyber"
-  },
-  {
    "title": "One label is about to change how you shop online",
    "url": "https://www.theverge.com/policy/1055178/fcc-id-required-online-marketplaces-amazon-ebay-aliexpress-temu-etsy-tiktok",
    "source": "The Verge",
@@ -79,15 +124,6 @@
    "ts": "2026-12-14T19:41:50+00:00",
    "summary": "People know that online marketplaces sell gadgets they probably shouldn't. Banned, hackable, misleading, unsafe, and copyright-infringing items keep popping up like sore thumbs, despite laws that should rein them in.…",
    "tag": "Cyber"
-  },
-  {
-   "title": "Researchers baited AI agents with retro video games. It worked.",
-   "url": "https://cyberscoop.com/tracebit-research-retro-video-games-distract-ai-hacking-agents/",
-   "source": "CyberScoop",
-   "date": "2026-12-14",
-   "ts": "2026-12-14T19:18:13+00:00",
-   "summary": "Tracebit planted six games in a mock AWS environment to distract AI agents during simulated cyberattacks. The gambit slowed them down, though some found ways to cheat.",
-   "tag": "AI"
   },
   {
    "title": "Legislative Restrictions for Chatbots in Mental Health Treatment Contexts",
@@ -108,30 +144,12 @@
    "tag": "Cyber"
   },
   {
-   "title": "International law enforcement maneuver takes down Akira ransomware gang",
-   "url": "https://therecord.media/akira-ransomware-takedown",
-   "source": "The Record",
-   "date": "2026-12-14",
-   "ts": "2026-12-14T17:09:00+00:00",
-   "summary": "A three-year operation by multiple countries disrupted the Akira ransomware gang, one of the most effective cybercrime groups since emerging in 2023.",
-   "tag": "Cyber"
-  },
-  {
    "title": "EFF Launches Tool to Help People Take Control of AI",
    "url": "https://www.eff.org/press/releases/eff-launches-tool-help-people-take-control-ai",
    "source": "EFF",
    "date": "2026-12-14",
    "ts": "2026-12-14T17:00:31+00:00",
    "summary": "New Browser Extension Provides the Power of Choice Over AI Search Summaries SAN FRANCISCO – The Electronic Frontier Foundation (EFF) today introduced “ Just the Links,” a free, simple browser extension that gives people…",
-   "tag": "AI"
-  },
-  {
-   "title": "Absorb the Knowledge! – The Borg Understand Legal AI",
-   "url": "https://www.artificiallawyer.com/2026/12/14/absorb-the-knowledge-the-borg-understand-legal-ai/",
-   "source": "Artificial Lawyer",
-   "date": "2026-12-14",
-   "ts": "2026-12-14T09:23:56+00:00",
-   "summary": "When I joined the world of strategy consulting in 2008, the primary merger goal of law firms was to boost their geographical footprint. Today, there...",
    "tag": "AI"
   },
   {
@@ -153,15 +171,6 @@
    "tag": "Cyber"
   },
   {
-   "title": "Sneaking a warrantless wiretapping extension into Congress failed — for now",
-   "url": "https://www.theverge.com/policy/1053262/fisa-section-702-ndaa",
-   "source": "The Verge",
-   "date": "2026-12-11",
-   "ts": "2026-12-11T17:23:51+00:00",
-   "summary": "Surveillance hawks in Congress failed to sneak a controversial warrantless wiretapping authority into the National Defense Authorization Act (NDAA), seemingly scuttling their last-ditch effort to reauthorize Section 702…",
-   "tag": "Privacy"
-  },
-  {
    "title": "Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model",
    "url": "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/",
    "source": "Krebs on Security",
@@ -169,15 +178,6 @@
    "ts": "2026-12-11T13:07:34+00:00",
    "summary": "Cryptomus, a cybercrime-friendly cryptocurrency exchange recently sanctioned by the United Kingdom for processing billions of dollars in transactions benefiting Russian banks, is now undertaking its fifth reincarnation.…",
    "tag": "Cyber"
-  },
-  {
-   "title": "Introhive Adds New Task-Specific Relationship Tools to Its MCP Server, for Faster Answers in Claude and Copilot",
-   "url": "https://www.lawnext.com/2026/12/introhive-adds-new-task-specific-relationship-tools-to-its-mcp-server-for-faster-answers-in-claude-and-copilot.html",
-   "source": "LawSites",
-   "date": "2026-12-10",
-   "ts": "2026-12-10T14:08:47+00:00",
-   "summary": "Introhive, a relationship-intelligence platform for professional services firms, has added new workflow capabilities to its Model Context Protocol (MCP) server designed to more specifically address the questions…",
-   "tag": "Legal tech"
   }
  ]
 }
