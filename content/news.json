@@ -1,22 +1,130 @@
 {
- "fetched": "2026-12-15 20:32 UTC",
+ "fetched": "2026-12-16 10:32 UTC",
  "status": {
   "LawSites": "ok 4",
   "Artificial Lawyer": "ok 4",
   "EFF": "ok 4",
-  "Future of Privacy Forum": "ok 3",
+  "Future of Privacy Forum": "ok 4",
   "The Record": "ok 4",
-  "Krebs on Security": "ok 2",
+  "Krebs on Security": "ok 3",
   "CyberScoop": "ok 4",
   "BleepingComputer": "ok 4",
   "Dark Reading": "ok 4",
-  "Lawfare": "ok 0",
+  "Lawfare": "ok 1",
   "FTC": "FAILED (HTTPError); kept 0",
   "The Verge": "ok 3",
-  "TechCrunch": "ok 2",
+  "TechCrunch": "ok 1",
   "Above the Law": "ok 2"
  },
  "items": [
+  {
+   "title": "AL Interview: Jason Boehmig – OpenAI + Astra for Law",
+   "url": "https://www.artificiallawyer.com/2026/12/16/al-interview-jason-boehmig-openai-astra-for-law/",
+   "source": "Artificial Lawyer",
+   "date": "2026-12-16",
+   "ts": "2026-12-16T09:12:42+00:00",
+   "summary": "In this in-depth Artificial Lawyer interview with Jason Boehmig, who is heading OpenAI’s Astra for Law, we explore many important questions, such as: is OpenAI...",
+   "tag": "AI"
+  },
+  {
+   "title": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
+   "url": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/",
+   "source": "BleepingComputer",
+   "date": "2026-12-16",
+   "ts": "2026-12-16T08:29:14+00:00",
+   "summary": "Ransomware gangs are now actively exploiting a VMware Tools authentication bypass flaw, the US Cybersecurity and Infrastructure Security Agency (CISA) warned on Tuesday.…",
+   "tag": "Cyber"
+  },
+  {
+   "title": "Artificial Lawyer Predictions 2027 – Part Two",
+   "url": "https://www.artificiallawyer.com/2026/12/16/artificial-lawyer-predictions-2027-part-two/",
+   "source": "Artificial Lawyer",
+   "date": "2026-12-16",
+   "ts": "2026-12-16T07:42:30+00:00",
+   "summary": "Welcome to Part Two of Artificial Lawyer’s landmark annual predictions, featuring a range of views from experts across the sector. There are two questions: what...",
+   "tag": "Legal tech"
+  },
+  {
+   "title": "Insurance giant MetLife discloses breach of groups benefits portals",
+   "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/",
+   "source": "BleepingComputer",
+   "date": "2026-12-16",
+   "ts": "2026-12-16T07:19:18+00:00",
+   "summary": "MetLife, one of the world's largest financial services companies, confirmed Tuesday that it was forced to take some of its systems offline after a breach of its US group benefits portals.…",
+   "tag": "Cyber"
+  },
+  {
+   "title": "Hackers target Israeli company with military ties in destructive cyberattack",
+   "url": "https://therecord.media/hackers-target-israeli-company-with-military-ties-iran",
+   "source": "The Record",
+   "date": "2026-12-16",
+   "ts": "2026-12-16T07:00:00+00:00",
+   "summary": "The attack involved a previously undocumented strain of data-wiping malware dubbed RandReaper that was deployed across multiple computers on the company’s network, according to new research by Slovak cybersecurity firm…",
+   "tag": "Cyber"
+  },
+  {
+   "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
+   "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+   "source": "Krebs on Security",
+   "date": "2026-12-16",
+   "ts": "2026-12-16T03:00:29+00:00",
+   "summary": "The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Security experts warn…",
+   "tag": "AI"
+  },
+  {
+   "title": "Jason Boehmig On Building AGI For Law At OpenAI",
+   "url": "https://www.lawnext.com/2026/12/jason-boehmig-on-building-agi-for-law-at-openai.html",
+   "source": "Above the Law",
+   "date": "2026-12-15",
+   "ts": "2026-12-15T23:16:00+00:00",
+   "summary": "He discusses why he joined OpenAI, what he means by AGI for law, whether OpenAI is a partner to legal tech companies or a competitor, what the benchmarks actually tell us, and where access to justice fits in.",
+   "tag": "AI"
+  },
+  {
+   "title": "Kryptos Logic's Ties to Intellexa Reveals Scope of Spyware Ecosystem",
+   "url": "https://www.darkreading.com/threat-intelligence/kryptos-logics-ties-intellexa-reveals-scope-spyware-ecosystem",
+   "source": "Dark Reading",
+   "date": "2026-12-15",
+   "ts": "2026-12-15T22:27:20+00:00",
+   "summary": "The cybersecurity firm that helped curb the WannaCry ransomware attacks was behind several dangerous spyware exploits like DarkSword, according to new research.",
+   "tag": "Cyber"
+  },
+  {
+   "title": "Financial regulators confident on bank security, mostly mum on technical details",
+   "url": "https://fedscoop.com/ai-agents-banking-system-cybersecurity-risks-occ-fed-fdic/",
+   "source": "CyberScoop",
+   "date": "2026-12-15",
+   "ts": "2026-12-15T22:19:53+00:00",
+   "summary": "",
+   "tag": "Cyber"
+  },
+  {
+   "title": "FPF releases report on Emerging Trends for Data Protection Enforcement in Latin America",
+   "url": "https://fpf.org/blog/fpf-releases-report-on-emerging-trends-for-data-protection-enforcement-in-latin-america/",
+   "source": "Future of Privacy Forum",
+   "date": "2026-12-15",
+   "ts": "2026-12-15T22:10:12+00:00",
+   "summary": "Author: Francia Pietrasanta This report examines selected data protection decisions and enforcement actions from Argentina, Brazil, Chile, Colombia, Ecuador, and Peru to show how data protection obligations have been…",
+   "tag": "Privacy"
+  },
+  {
+   "title": "Scaling Laws: Live at Johns Hopkins with Ben Buchanan and Dean Ball",
+   "url": "https://www.lawfaremedia.org/article/scaling-laws--live-at-johns-hopkins-with-ben-buchanan-and-dean-ball",
+   "source": "Lawfare",
+   "date": "2026-12-15",
+   "ts": "2026-12-15T21:30:06+00:00",
+   "summary": "Kevin Frazier and Alex Bores, co-founder of Who Decides, interview Professor Ben Buchanan, the White House Advisor on AI during the Biden Administration, and Dean Ball, Head of Strategic Futures at OpenAI and previously…",
+   "tag": "AI"
+  },
+  {
+   "title": "'SoftSeal' Flaw Let Hackers Spoof 100+ Brands via Microsoft 365",
+   "url": "https://www.darkreading.com/perimeter/softseal-flaw-hackers-spoof-100-brands-microsoft-365",
+   "source": "Dark Reading",
+   "date": "2026-12-15",
+   "ts": "2026-12-15T21:06:58+00:00",
+   "summary": "Attackers chained four legitimate Microsoft 365 features together to send tens of millions of emails impersonating GitHub, Cisco, Hilton, and dozens more.",
+   "tag": "Cyber"
+  },
   {
    "title": "Chinese national charged for providing internet services to Myanmar scam compounds",
    "url": "https://therecord.media/myanmar-scam-centers-chinese-national-charged-internet-services",
@@ -27,30 +135,12 @@
    "tag": "Cyber"
   },
   {
-   "title": "MetLife confirms cyberattack that exposed data on employee benefits portals",
-   "url": "https://therecord.media/metlife-confirms-cyberattack-that-exposed-data-on-employee-benefits-portals",
-   "source": "The Record",
-   "date": "2026-12-15",
-   "ts": "2026-12-15T18:26:00+00:00",
-   "summary": "The New York City-based insurance giant told the Securities and Exchange Commission Tuesday that it took certain systems offline for several hours after discovering the incident, but those systems are now “operational…",
-   "tag": "Cyber"
-  },
-  {
    "title": "Justice, Treasury strike out at Southeast Asia scam compound abetters",
    "url": "https://cyberscoop.com/doj-treasury-sanctions-charges-southeast-asia-scam-compounds-laos-mobile/",
    "source": "CyberScoop",
    "date": "2026-12-15",
    "ts": "2026-12-15T17:51:08+00:00",
    "summary": "The joint action included the unsealing of charges against a Chinese man and sanctions against six companies and two individuals.",
-   "tag": "Cyber"
-  },
-  {
-   "title": "Trend Micro discloses data breach after NemesIIS attacks",
-   "url": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
-   "source": "BleepingComputer",
-   "date": "2026-12-15",
-   "ts": "2026-12-15T16:00:30+00:00",
-   "summary": "Cybersecurity company Trend Micro warns it suffered a data breach after threat actors exploited the widely targeted Microsoft IIS NemesIIS vulnerability to steal customer information, including partner portal…",
    "tag": "Cyber"
   },
   {
@@ -72,42 +162,6 @@
    "tag": "Legal tech"
   },
   {
-   "title": "IP Solutions Company Questel Unveils MCP Servers for Its Orbit and Equinox Corporate Platforms",
-   "url": "https://www.lawnext.com/2026/12/ip-solutions-company-questel-unveils-mcp-servers-for-its-orbit-and-equinox-corporate-platforms.html",
-   "source": "LawSites",
-   "date": "2026-12-15",
-   "ts": "2026-12-15T12:55:36+00:00",
-   "summary": "Questel, an intellectual property software and services company, today launched Model Context Protocol (MCP) servers that connect AI assistants such as Claude and ChatGPT to its two core platforms, enabling users to…",
-   "tag": "AI"
-  },
-  {
-   "title": "The Gardening Problem: Your Tech Estate Is Overwhelming You",
-   "url": "https://www.artificiallawyer.com/2026/12/15/the-gardening-problem-your-tech-estate-is-overwhelming-you/",
-   "source": "Artificial Lawyer",
-   "date": "2026-12-15",
-   "ts": "2026-12-15T10:57:13+00:00",
-   "summary": "By Jennie Strickland, Clio. Technology is like gardening. Every solution you buy is a plant. You put it in the ground, and for as long...",
-   "tag": "Legal tech"
-  },
-  {
-   "title": "Artificial Lawyer Predictions 2027 – Part One",
-   "url": "https://www.artificiallawyer.com/2026/12/15/artificial-lawyer-predictions-2027-part-one/",
-   "source": "Artificial Lawyer",
-   "date": "2026-12-15",
-   "ts": "2026-12-15T07:47:20+00:00",
-   "summary": "Welcome to Artificial Lawyer’s now famous annual predictions, featuring a range of invite-only views from experts across the sector. There are two questions: what will...",
-   "tag": "Legal tech"
-  },
-  {
-   "title": "House Rules tees up full vote on NDAA, FISA renewal",
-   "url": "https://cyberscoop.com/house-rules-committee-advances-ndaa-fisa-section-702-reauthorization/",
-   "source": "CyberScoop",
-   "date": "2026-12-14",
-   "ts": "2026-12-14T23:19:25+00:00",
-   "summary": "The committee passed both bills over the objection of Democrats, who were seeking changes to the language of both bills.",
-   "tag": "Cyber"
-  },
-  {
    "title": "Why Did the Cop Search the Flock ALPR Data? \"Because.\"",
    "url": "https://www.eff.org/deeplinks/2026/12/why-did-cop-search-flock-alpr-data-because",
    "source": "EFF",
@@ -123,60 +177,6 @@
    "date": "2026-12-14",
    "ts": "2026-12-14T19:41:50+00:00",
    "summary": "People know that online marketplaces sell gadgets they probably shouldn't. Banned, hackable, misleading, unsafe, and copyright-infringing items keep popping up like sore thumbs, despite laws that should rein them in.…",
-   "tag": "Cyber"
-  },
-  {
-   "title": "Legislative Restrictions for Chatbots in Mental Health Treatment Contexts",
-   "url": "https://fpf.org/blog/legislative-restrictions-for-chatbots-in-mental-health-treatment-contexts/",
-   "source": "Future of Privacy Forum",
-   "date": "2026-12-14",
-   "ts": "2026-12-14T18:16:33+00:00",
-   "summary": "This article discusses mental health, self-harm, and suicidal ideation, which may be distressing for some readers. If you or someone you know is struggling, help is available. You can call or text the Suicide & Crisis…",
-   "tag": "AI"
-  },
-  {
-   "title": "Kirkland Warns Companies To Beware Anyone ‘Claiming To Be From Kirkland & Ellis’… Good Advice!",
-   "url": "https://abovethelaw.com/2026/12/kirkland-warns-companies-to-beware-anyone-claiming-to-be-from-kirkland-ellis-good-advice/",
-   "source": "Above the Law",
-   "date": "2026-12-14",
-   "ts": "2026-12-14T17:12:00+00:00",
-   "summary": "Kirkland sent out a data breach notice disclosing an October incident.",
-   "tag": "Cyber"
-  },
-  {
-   "title": "EFF Launches Tool to Help People Take Control of AI",
-   "url": "https://www.eff.org/press/releases/eff-launches-tool-help-people-take-control-ai",
-   "source": "EFF",
-   "date": "2026-12-14",
-   "ts": "2026-12-14T17:00:31+00:00",
-   "summary": "New Browser Extension Provides the Power of Choice Over AI Search Summaries SAN FRANCISCO – The Electronic Frontier Foundation (EFF) today introduced “ Just the Links,” a free, simple browser extension that gives people…",
-   "tag": "AI"
-  },
-  {
-   "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
-   "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
-   "source": "TechCrunch",
-   "date": "2026-12-12",
-   "ts": "2026-12-12T18:00:00+00:00",
-   "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
-   "tag": "AI"
-  },
-  {
-   "title": "International Police Take Down Chaos Ransomware, Arrest 4",
-   "url": "https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4",
-   "source": "Dark Reading",
-   "date": "2026-12-11",
-   "ts": "2026-12-11T21:13:30+00:00",
-   "summary": "It's the second takedown of the group in two years. This time, authorities seized less money but managed to apprehend a handful of members.",
-   "tag": "Cyber"
-  },
-  {
-   "title": "Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model",
-   "url": "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/",
-   "source": "Krebs on Security",
-   "date": "2026-12-11",
-   "ts": "2026-12-11T13:07:34+00:00",
-   "summary": "Cryptomus, a cybercrime-friendly cryptocurrency exchange recently sanctioned by the United Kingdom for processing billions of dollars in transactions benefiting Russian banks, is now undertaking its fifth reincarnation.…",
    "tag": "Cyber"
   }
  ]
