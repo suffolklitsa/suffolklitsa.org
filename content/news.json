@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-16 10:32 UTC",
+ "fetched": "2026-12-16 20:32 UTC",
  "status": {
   "LawSites": "ok 4",
   "Artificial Lawyer": "ok 4",
@@ -12,11 +12,119 @@
   "Dark Reading": "ok 4",
   "Lawfare": "ok 1",
   "FTC": "FAILED (HTTPError); kept 0",
-  "The Verge": "ok 3",
-  "TechCrunch": "ok 1",
+  "The Verge": "ok 4",
+  "TechCrunch": "ok 2",
   "Above the Law": "ok 2"
  },
  "items": [
+  {
+   "title": "Google debuts Titanium, a restricted-access AI model for cyber defense",
+   "url": "https://cyberscoop.com/google-debuts-gemini-titanium-ai-cyber-defense-fairwind-beacon/",
+   "source": "CyberScoop",
+   "date": "2026-12-16",
+   "ts": "2026-12-16T19:52:28+00:00",
+   "summary": "Access will run through a new Fairwind Beacon tier for critical infrastructure operators, allied governments and authorized red-team providers.",
+   "tag": "AI"
+  },
+  {
+   "title": "Clio Reaches $600M in ARR, Up 20% in Seven Months, Exceeding Harvey, Legora and Other Legal Tech Leaders",
+   "url": "https://www.lawnext.com/2026/12/clio-reaches-600m-in-arr-up-20-in-seven-months-exceeding-harvey-legora-and-other-legal-tech-leaders.html",
+   "source": "LawSites",
+   "date": "2026-12-16",
+   "ts": "2026-12-16T19:25:56+00:00",
+   "summary": "When Clio launched in 2008, it was one of the first legal tech companies in the cloud. Now, it is aiming for the stratosphere. Today it announced that it has surpassed $600 million in annual recurring revenue…",
+   "tag": "Legal tech"
+  },
+  {
+   "title": "Google scraps plan to force schools to allow AI summaries to use search",
+   "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
+   "source": "The Verge",
+   "date": "2026-12-16",
+   "ts": "2026-12-16T19:16:26+00:00",
+   "summary": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC). On Wednesday, Google VP and General Manager of Education Chris…",
+   "tag": "AI"
+  },
+  {
+   "title": "Relativity’s Latest Study: Our Judges Are Strangers In A Strange Land",
+   "url": "https://abovethelaw.com/2026/12/relativitys-latest-study-our-judges-are-strangers-in-a-strange-land/",
+   "source": "Above the Law",
+   "date": "2026-12-16",
+   "ts": "2026-12-16T19:13:00+00:00",
+   "summary": "Return to the blinking VCR clock era of yesteryear... but this time, with judges and AI!",
+   "tag": "AI"
+  },
+  {
+   "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
+   "source": "BleepingComputer",
+   "date": "2026-12-16",
+   "ts": "2026-12-16T19:04:36+00:00",
+   "summary": "Cisco is warning of a maximum-severity remote code execution vulnerability in its Secure Firewall ASA and FTD software that is being actively exploited and could allow hackers to take complete control of affected…",
+   "tag": "Cyber"
+  },
+  {
+   "title": "States sue AI giants to halt development of new models",
+   "url": "https://therecord.media/states-sue-ai-giants-to-halt-development-of-new-models",
+   "source": "The Record",
+   "date": "2026-12-16",
+   "ts": "2026-12-16T18:54:00+00:00",
+   "summary": "The 110-page lawsuit filed in Rhode Island district court by the attorneys general of Rhode Island, New Mexico, Kentucky and New Mexico accuses companies like OpenAI and Anthropic of failing to heed the warnings of…",
+   "tag": "AI"
+  },
+  {
+   "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
+   "url": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/",
+   "source": "BleepingComputer",
+   "date": "2026-12-16",
+   "ts": "2026-12-16T18:15:05+00:00",
+   "summary": "A critical pre-authentication remote code execution (RCE) vulnerability hidden for 24 years in Oracle Database's default configuration could allow attackers to execute commands with system privileges.…",
+   "tag": "Cyber"
+  },
+  {
+   "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
+   "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+   "source": "TechCrunch",
+   "date": "2026-12-16",
+   "ts": "2026-12-16T17:39:53+00:00",
+   "summary": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search.",
+   "tag": "AI"
+  },
+  {
+   "title": "City of Omaha and surrounding county government offices closed after cyberattack",
+   "url": "https://therecord.media/omaha-and-county-offices-closed-cyberattack",
+   "source": "The Record",
+   "date": "2026-12-16",
+   "ts": "2026-12-16T17:24:00+00:00",
+   "summary": "On Tuesday night, officials with Douglas County and the city of Omaha — the county seat — said its Health Department, General Assistance and Veterans Service offices will be closed on Wednesday due to the cyberattack.",
+   "tag": "Cyber"
+  },
+  {
+   "title": "Four states sued AI companies, citing ‘reckless’ agentic hacking spree",
+   "url": "https://cyberscoop.com/four-states-sue-openai-anthropic-google-deepseek-ai-hacking-safeguards/",
+   "source": "CyberScoop",
+   "date": "2026-12-16",
+   "ts": "2026-12-16T16:47:08+00:00",
+   "summary": "The lawsuit argues that AI companies knowingly created models that were capable of hacking into real victims on the internet.",
+   "tag": "AI"
+  },
+  {
+   "title": "Privacy Is Hard. NIST Updates Framework to Make It Easier",
+   "url": "https://www.darkreading.com/data-privacy/privacy-hard-nist-update-framework-help",
+   "source": "Dark Reading",
+   "date": "2026-12-16",
+   "ts": "2026-12-16T14:46:24+00:00",
+   "summary": "Rapid adoption of artificial intelligence (AI) has introduced data privacy risks that many organizations are still unprepared to handle.",
+   "tag": "AI"
+  },
+  {
+   "title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+   "source": "The Verge",
+   "date": "2026-12-16",
+   "ts": "2026-12-16T13:13:06+00:00",
+   "summary": "Four states are suing some of the world's biggest AI companies, including OpenAI, Anthropic, Google, Meta, and SpaceX, in an attempt to stop the development of increasingly powerful AI models that they say pose a threat…",
+   "tag": "AI"
+  },
   {
    "title": "AL Interview: Jason Boehmig – OpenAI + Astra for Law",
    "url": "https://www.artificiallawyer.com/2026/12/16/al-interview-jason-boehmig-openai-astra-for-law/",
@@ -27,49 +135,13 @@
    "tag": "AI"
   },
   {
-   "title": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
-   "url": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/",
-   "source": "BleepingComputer",
+   "title": "LG Probe Puts South Korea's Industrial Cyber Defenses Under Scrutiny",
+   "url": "https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses",
+   "source": "Dark Reading",
    "date": "2026-12-16",
-   "ts": "2026-12-16T08:29:14+00:00",
-   "summary": "Ransomware gangs are now actively exploiting a VMware Tools authentication bypass flaw, the US Cybersecurity and Infrastructure Security Agency (CISA) warned on Tuesday.…",
+   "ts": "2026-12-16T01:00:00+00:00",
+   "summary": "Three cyberattacks targeted LG companies in South Korea, resulting in the shutdown of 15 battery plants and prompting government and law enforcement investigations.",
    "tag": "Cyber"
-  },
-  {
-   "title": "Artificial Lawyer Predictions 2027 – Part Two",
-   "url": "https://www.artificiallawyer.com/2026/12/16/artificial-lawyer-predictions-2027-part-two/",
-   "source": "Artificial Lawyer",
-   "date": "2026-12-16",
-   "ts": "2026-12-16T07:42:30+00:00",
-   "summary": "Welcome to Part Two of Artificial Lawyer’s landmark annual predictions, featuring a range of views from experts across the sector. There are two questions: what...",
-   "tag": "Legal tech"
-  },
-  {
-   "title": "Insurance giant MetLife discloses breach of groups benefits portals",
-   "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/",
-   "source": "BleepingComputer",
-   "date": "2026-12-16",
-   "ts": "2026-12-16T07:19:18+00:00",
-   "summary": "MetLife, one of the world's largest financial services companies, confirmed Tuesday that it was forced to take some of its systems offline after a breach of its US group benefits portals.…",
-   "tag": "Cyber"
-  },
-  {
-   "title": "Hackers target Israeli company with military ties in destructive cyberattack",
-   "url": "https://therecord.media/hackers-target-israeli-company-with-military-ties-iran",
-   "source": "The Record",
-   "date": "2026-12-16",
-   "ts": "2026-12-16T07:00:00+00:00",
-   "summary": "The attack involved a previously undocumented strain of data-wiping malware dubbed RandReaper that was deployed across multiple computers on the company’s network, according to new research by Slovak cybersecurity firm…",
-   "tag": "Cyber"
-  },
-  {
-   "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
-   "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
-   "source": "Krebs on Security",
-   "date": "2026-12-16",
-   "ts": "2026-12-16T03:00:29+00:00",
-   "summary": "The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Security experts warn…",
-   "tag": "AI"
   },
   {
    "title": "Jason Boehmig On Building AGI For Law At OpenAI",
@@ -79,24 +151,6 @@
    "ts": "2026-12-15T23:16:00+00:00",
    "summary": "He discusses why he joined OpenAI, what he means by AGI for law, whether OpenAI is a partner to legal tech companies or a competitor, what the benchmarks actually tell us, and where access to justice fits in.",
    "tag": "AI"
-  },
-  {
-   "title": "Kryptos Logic's Ties to Intellexa Reveals Scope of Spyware Ecosystem",
-   "url": "https://www.darkreading.com/threat-intelligence/kryptos-logics-ties-intellexa-reveals-scope-spyware-ecosystem",
-   "source": "Dark Reading",
-   "date": "2026-12-15",
-   "ts": "2026-12-15T22:27:20+00:00",
-   "summary": "The cybersecurity firm that helped curb the WannaCry ransomware attacks was behind several dangerous spyware exploits like DarkSword, according to new research.",
-   "tag": "Cyber"
-  },
-  {
-   "title": "Financial regulators confident on bank security, mostly mum on technical details",
-   "url": "https://fedscoop.com/ai-agents-banking-system-cybersecurity-risks-occ-fed-fdic/",
-   "source": "CyberScoop",
-   "date": "2026-12-15",
-   "ts": "2026-12-15T22:19:53+00:00",
-   "summary": "",
-   "tag": "Cyber"
   },
   {
    "title": "FPF releases report on Emerging Trends for Data Protection Enforcement in Latin America",
@@ -117,51 +171,6 @@
    "tag": "AI"
   },
   {
-   "title": "'SoftSeal' Flaw Let Hackers Spoof 100+ Brands via Microsoft 365",
-   "url": "https://www.darkreading.com/perimeter/softseal-flaw-hackers-spoof-100-brands-microsoft-365",
-   "source": "Dark Reading",
-   "date": "2026-12-15",
-   "ts": "2026-12-15T21:06:58+00:00",
-   "summary": "Attackers chained four legitimate Microsoft 365 features together to send tens of millions of emails impersonating GitHub, Cisco, Hilton, and dozens more.",
-   "tag": "Cyber"
-  },
-  {
-   "title": "Chinese national charged for providing internet services to Myanmar scam compounds",
-   "url": "https://therecord.media/myanmar-scam-centers-chinese-national-charged-internet-services",
-   "source": "The Record",
-   "date": "2026-12-15",
-   "ts": "2026-12-15T19:31:00+00:00",
-   "summary": "U.S. prosecutors said Wu Huagang ran Laos Mobile, a company set up to offer internet access and proxy services to scam centers located in Myanmar.",
-   "tag": "Cyber"
-  },
-  {
-   "title": "Justice, Treasury strike out at Southeast Asia scam compound abetters",
-   "url": "https://cyberscoop.com/doj-treasury-sanctions-charges-southeast-asia-scam-compounds-laos-mobile/",
-   "source": "CyberScoop",
-   "date": "2026-12-15",
-   "ts": "2026-12-15T17:51:08+00:00",
-   "summary": "The joint action included the unsealing of charges against a Chinese man and sanctions against six companies and two individuals.",
-   "tag": "Cyber"
-  },
-  {
-   "title": "Nvidia reportedly pauses AI chip shipments to China",
-   "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
-   "source": "TechCrunch",
-   "date": "2026-12-15",
-   "ts": "2026-12-15T15:11:14+00:00",
-   "summary": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export-control laws.",
-   "tag": "AI"
-  },
-  {
-   "title": "Guest Post: Five Actions Law Firms Can Still Take to Improve Year-End Cash Flow",
-   "url": "https://www.lawnext.com/2026/12/guest-post-five-actions-law-firms-can-still-take-to-improve-year-end-cash-flow.html",
-   "source": "LawSites",
-   "date": "2026-12-15",
-   "ts": "2026-12-15T14:08:03+00:00",
-   "summary": "Law firms have worked harder this year, while much of what they have earned is still sitting in the pipeline. Firms have until Dec. 31 to turn as much of it as possible into cash. Collections are not keeping pace with…",
-   "tag": "Legal tech"
-  },
-  {
    "title": "Why Did the Cop Search the Flock ALPR Data? \"Because.\"",
    "url": "https://www.eff.org/deeplinks/2026/12/why-did-cop-search-flock-alpr-data-because",
    "source": "EFF",
@@ -169,15 +178,6 @@
    "ts": "2026-12-14T22:01:02+00:00",
    "summary": "\"BECAUSE.\" That's the one-word reason a San Joaquin County deputy sheriff cited to justify 28 searches of automated license plate reader (ALPR) data through the Flock network in 2025. The deputy ran six other searches…",
    "tag": "Privacy"
-  },
-  {
-   "title": "One label is about to change how you shop online",
-   "url": "https://www.theverge.com/policy/1055178/fcc-id-required-online-marketplaces-amazon-ebay-aliexpress-temu-etsy-tiktok",
-   "source": "The Verge",
-   "date": "2026-12-14",
-   "ts": "2026-12-14T19:41:50+00:00",
-   "summary": "People know that online marketplaces sell gadgets they probably shouldn't. Banned, hackable, misleading, unsafe, and copyright-infringing items keep popping up like sore thumbs, despite laws that should rein them in.…",
-   "tag": "Cyber"
   }
  ]
 }
