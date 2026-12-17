@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-17 10:32 UTC",
+ "fetched": "2026-12-17 20:32 UTC",
  "status": {
   "LawSites": "ok 4",
   "Artificial Lawyer": "ok 4",
@@ -10,30 +10,120 @@
   "CyberScoop": "ok 4",
   "BleepingComputer": "ok 4",
   "Dark Reading": "ok 4",
-  "Lawfare": "ok 0",
+  "Lawfare": "ok 1",
   "FTC": "FAILED (HTTPError); kept 0",
-  "The Verge": "ok 4",
+  "The Verge": "ok 3",
   "TechCrunch": "ok 2",
   "Above the Law": "ok 3"
  },
  "items": [
   {
-   "title": "Scammers deploy new Android and iOS malware to target victims’ crypto savings",
-   "url": "https://therecord.media/scam-malware-android-ios-ghostbroker-darkswordbroker",
-   "source": "The Record",
+   "title": "Booking.com warns of third-party breach exposing ID verification data",
+   "url": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
+   "source": "BleepingComputer",
    "date": "2026-12-17",
-   "ts": "2026-12-17T10:00:00+00:00",
-   "summary": "Researchers at ESET identified previously undocumented malware that crypto-thieving cybercriminals offered to victims through a bogus investment platform known as AuroraEx.",
+   "ts": "2026-12-17T20:19:23+00:00",
+   "summary": "Booking.com is warning about a data breach at a third-party identity verification service provider that exposed potentially sensitive personal information, including identification document data.…",
    "tag": "Cyber"
   },
   {
-   "title": "AL Interview: Robert Mahari, Head of Claude for Legal",
-   "url": "https://www.artificiallawyer.com/2026/12/17/al-interview-robert-mahari-head-of-claude-for-legal/",
+   "title": "Iranian espionage campaign targeting academics, former officials tracks alongside war",
+   "url": "https://cyberscoop.com/iranian-hackers-fake-cbs-news-atlantic-council-randapp-dotnetagent/",
+   "source": "CyberScoop",
+   "date": "2026-12-17",
+   "ts": "2026-12-17T19:41:41+00:00",
+   "summary": "Iru said the likely Iranian government-connected campaign lured potential victims with lookalike CBS News and Atlantic Council websites, including with fake guest booking forms.",
+   "tag": "Cyber"
+  },
+  {
+   "title": "Spyware maker Candiru developed zero-click exploit targeting WeChat users, researchers say",
+   "url": "https://therecord.media/spyware-maker-candiru-developed-zero-click-exploit-targeting-wechat",
+   "source": "The Record",
+   "date": "2026-12-17",
+   "ts": "2026-12-17T19:33:00+00:00",
+   "summary": "The logs showed that the tool had been deployed against a small number of phone numbers in Israel, Finland, China and Yemen, though the researchers believe the server was used for development and testing rather than…",
+   "tag": "Cyber"
+  },
+  {
+   "title": "Redis suffers security breach exposing customer database backups",
+   "url": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
+   "source": "BleepingComputer",
+   "date": "2026-12-17",
+   "ts": "2026-12-17T19:24:00+00:00",
+   "summary": "Redis has disclosed a security incident in which attackers gained unauthorized access to its development and software release infrastructure.…",
+   "tag": "Cyber"
+  },
+  {
+   "title": "AI Company Audits Under Illinois Law Could Raise the Bar for the Industry",
+   "url": "https://www.lawfaremedia.org/article/ai-company-audits-under-illinois-law-could-raise-the-bar-for-the-industry",
+   "source": "Lawfare",
+   "date": "2026-12-17",
+   "ts": "2026-12-17T19:00:02+00:00",
+   "summary": "Illinois has become the first state with a law requiring frontier AI companies to retain auditors, a major step for AI oversight. Officials can take steps now to ensure audits are conducted with the depth and rigor…",
+   "tag": "AI"
+  },
+  {
+   "title": "Canada’s Alberta province says citizen data stolen during cyberattack",
+   "url": "https://therecord.media/canada-alberta-cyberattack-data",
+   "source": "The Record",
+   "date": "2026-12-17",
+   "ts": "2026-12-17T17:45:00+00:00",
+   "summary": "More than five million residents of Canada’s Alberta province were warned on Wednesday evening of a cyberattack on the local government that exposed personal information.",
+   "tag": "Cyber"
+  },
+  {
+   "title": "Law Firm Presidio Legal Launches AI-Assisted Venture Financing Portal Built with Tech from August",
+   "url": "https://www.lawnext.com/2026/12/law-firm-presidio-legal-launches-ai-assisted-venture-financing-portal-built-with-tech-from-august.html",
+   "source": "LawSites",
+   "date": "2026-12-17",
+   "ts": "2026-12-17T17:07:26+00:00",
+   "summary": "Presidio Legal, a San Francisco-based law firm that represents venture-backed startups, today launched an AI-assisted portal that lets founders submit the details of a financing round and get draft documents faster. The…",
+   "tag": "AI"
+  },
+  {
+   "title": "Finland sounds alarm over Russian spies targeting Signal users",
+   "url": "https://cyberscoop.com/finland-supo-warns-russian-intelligence-signal-account-hijacking/",
+   "source": "CyberScoop",
+   "date": "2026-12-17",
+   "ts": "2026-12-17T15:09:11+00:00",
+   "summary": "The alert joins a bevy of them over the last two years about attempts to penetrate messaging apps.",
+   "tag": "Cyber"
+  },
+  {
+   "title": "The State of State AI: Legislative Approaches to AI in 2026",
+   "url": "https://fpf.org/blog/the-state-of-state-ai-legislative-approaches-to-ai-in-2026/",
+   "source": "Future of Privacy Forum",
+   "date": "2026-12-17",
+   "ts": "2026-12-17T14:37:02+00:00",
+   "summary": "",
+   "tag": "AI"
+  },
+  {
+   "title": "Brazil Passes Crucial Law Stepping Up Digital Competition",
+   "url": "https://www.eff.org/deeplinks/2026/12/brazil-passes-crucial-law-stepping-digital-competition",
+   "source": "EFF",
+   "date": "2026-12-17",
+   "ts": "2026-12-17T14:36:13+00:00",
+   "summary": "Brazil has just passed a powerful new Digital Markets law to rein in Big Tech ( PL 4675/2025 ). The new law will help ensure that digital markets are competitive, with more options for consumers and more space for…",
+   "tag": "Privacy"
+  },
+  {
+   "title": "The Artificial Lawyer Christmas Message",
+   "url": "https://www.artificiallawyer.com/2026/12/17/the-artificial-lawyer-christmas-message/",
    "source": "Artificial Lawyer",
    "date": "2026-12-17",
-   "ts": "2026-12-17T08:01:35+00:00",
-   "summary": "Anthropic made a major splash when it launched into the legal vertical. In this AL Interview, Robert Mahari, Head of Claude for Legal, and who...",
-   "tag": "AI"
+   "ts": "2026-12-17T11:15:46+00:00",
+   "summary": "Artificial Lawyer is about to go on editorial holiday until January 6th, but before then here are some thoughts on what were the most important...",
+   "tag": "Legal tech"
+  },
+  {
+   "title": "California’s Incarcerated Youth Need Access to Technology as Law Requires",
+   "url": "https://www.eff.org/press/releases/californias-incarcerated-youth-need-access-technology-law-requires",
+   "source": "EFF",
+   "date": "2026-12-17",
+   "ts": "2026-12-17T08:00:00+00:00",
+   "summary": "New Report Raises Serious Concerns About Juvenile Detention Facilities’ Compliance with AB 2448 SAN FRANCISCO — California county probation facilities appear to be falling short of their obligations under state law to…",
+   "tag": "Privacy"
   },
   {
    "title": "UAE, Saudi Institutions Targeted by Hackers for Hire",
@@ -43,42 +133,6 @@
    "ts": "2026-12-17T06:00:00+00:00",
    "summary": "A mysterious threat group working on behalf of unknown clients is collecting data on Gulf region policies and investment strategies.",
    "tag": "Cyber"
-  },
-  {
-   "title": "US Justice Department confirms cyberattack amid AI hacking wave",
-   "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
-   "source": "BleepingComputer",
-   "date": "2026-12-17",
-   "ts": "2026-12-17T01:34:34+00:00",
-   "summary": "The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyberattack exploiting the critical NemesIIS vulnerability.…",
-   "tag": "AI"
-  },
-  {
-   "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
-   "url": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
-   "source": "BleepingComputer",
-   "date": "2026-12-16",
-   "ts": "2026-12-16T22:32:21+00:00",
-   "summary": "Luxury Swiss watchmaker OMEGA disclosed that hackers exploited a vulnerability in a third-party component to access customers' personal data.…",
-   "tag": "Privacy"
-  },
-  {
-   "title": "ESET identifies new wiper malware targeting Israeli critical infrastructure",
-   "url": "https://cyberscoop.com/eset-randreaper-uefi-wiper-malware-israeli-firm-iran-aligned/",
-   "source": "CyberScoop",
-   "date": "2026-12-16",
-   "ts": "2026-12-16T21:09:31+00:00",
-   "summary": "The company does not attribute the event to a known state agency or hacking group, but said the malicious code used shares technical overlaps with previous Iranian campaigns.",
-   "tag": "Cyber"
-  },
-  {
-   "title": "Warner plans AI focus as Senate Intel Committee chair",
-   "url": "https://therecord.media/warner-senate-intelligence-ai",
-   "source": "The Record",
-   "date": "2026-12-16",
-   "ts": "2026-12-16T21:00:00+00:00",
-   "summary": "The incoming chair of the Senate Intelligence Committee is eyeing a broad agenda for next year centered on artificial intelligence, rejuvenating a beleaguered spy community and refocusing U.S. national security posture…",
-   "tag": "AI"
   },
   {
    "title": "State AGs say they don’t need new laws to rein in frontier AI",
@@ -99,15 +153,6 @@
    "tag": "AI"
   },
   {
-   "title": "Cryptography Research Ban from OpenAI and Anthropic Doesn’t Make Us Safer",
-   "url": "https://www.eff.org/deeplinks/2026/12/cryptography-research-ban-openai-and-anthropic-doesnt-make-us-safer",
-   "source": "EFF",
-   "date": "2026-12-16",
-   "ts": "2026-12-16T20:20:49+00:00",
-   "summary": "Recently news broke about cryptographic weaknesses, discovered independently by OpenAI and Anthropic. The details of the weaknesses are still a secret, but those who secure the internet ( including EFF and Let’s Encrypt…",
-   "tag": "AI"
-  },
-  {
    "title": "Google scraps plan to force schools to allow AI summaries to use search",
    "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
    "source": "The Verge",
@@ -115,24 +160,6 @@
    "ts": "2026-12-16T20:13:54+00:00",
    "summary": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC). On Wednesday, Google VP and General Manager of Education Chris…",
    "tag": "AI"
-  },
-  {
-   "title": "Google debuts Titanium, a restricted-access AI model for cyber defense",
-   "url": "https://cyberscoop.com/google-debuts-gemini-titanium-ai-cyber-defense-fairwind-beacon/",
-   "source": "CyberScoop",
-   "date": "2026-12-16",
-   "ts": "2026-12-16T19:52:28+00:00",
-   "summary": "Access will run through a new Fairwind Beacon tier for critical infrastructure operators, allied governments and authorized red-team providers.",
-   "tag": "AI"
-  },
-  {
-   "title": "Clio Reaches $600M in ARR, Up 20% in Seven Months, Exceeding Harvey, Legora and Other Legal Tech Leaders",
-   "url": "https://www.lawnext.com/2026/12/clio-reaches-600m-in-arr-up-20-in-seven-months-exceeding-harvey-legora-and-other-legal-tech-leaders.html",
-   "source": "LawSites",
-   "date": "2026-12-16",
-   "ts": "2026-12-16T19:25:56+00:00",
-   "summary": "When Clio launched in 2008, it was one of the first legal tech companies in the cloud. Now, it is aiming for the stratosphere. Today it announced that it has surpassed $600 million in annual recurring revenue…",
-   "tag": "Legal tech"
   },
   {
    "title": "Relativity’s Latest Study: Our Judges Are Strangers In A Strange Land",
@@ -144,40 +171,13 @@
    "tag": "AI"
   },
   {
-   "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
-   "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
-   "source": "TechCrunch",
+   "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
+   "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+   "source": "Krebs on Security",
    "date": "2026-12-16",
-   "ts": "2026-12-16T17:39:53+00:00",
-   "summary": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search.",
+   "ts": "2026-12-16T03:00:29+00:00",
+   "summary": "The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Security experts warn…",
    "tag": "AI"
-  },
-  {
-   "title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
-   "source": "The Verge",
-   "date": "2026-12-16",
-   "ts": "2026-12-16T13:13:06+00:00",
-   "summary": "Four states are suing some of the world's biggest AI companies, including OpenAI, Anthropic, Google, Meta, and SpaceX, in an attempt to stop the development of increasingly powerful AI models that they say pose a threat…",
-   "tag": "AI"
-  },
-  {
-   "title": "FPF releases report on Emerging Trends for Data Protection Enforcement in Latin America",
-   "url": "https://fpf.org/blog/fpf-releases-report-on-emerging-trends-for-data-protection-enforcement-in-latin-america/",
-   "source": "Future of Privacy Forum",
-   "date": "2026-12-15",
-   "ts": "2026-12-15T22:10:12+00:00",
-   "summary": "Author: Francia Pietrasanta This report examines selected data protection decisions and enforcement actions from Argentina, Brazil, Chile, Colombia, Ecuador, and Peru to show how data protection obligations have been…",
-   "tag": "Privacy"
-  },
-  {
-   "title": "Why Did the Cop Search the Flock ALPR Data? \"Because.\"",
-   "url": "https://www.eff.org/deeplinks/2026/12/why-did-cop-search-flock-alpr-data-because",
-   "source": "EFF",
-   "date": "2026-12-14",
-   "ts": "2026-12-14T22:01:02+00:00",
-   "summary": "\"BECAUSE.\" That's the one-word reason a San Joaquin County deputy sheriff cited to justify 28 searches of automated license plate reader (ALPR) data through the Flock network in 2025. The deputy ran six other searches…",
-   "tag": "Privacy"
   }
  ]
 }
