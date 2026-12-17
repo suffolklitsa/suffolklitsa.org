@@ -1,10 +1,10 @@
 {
- "fetched": "2026-12-16 15:32 ET",
+ "fetched": "2026-12-17 05:31 ET",
  "status": {
   "coalition": "ok 75",
   "luma:cal-Slf1iP6ecIGwbim": "ok 3",
   "luma:cal-emQFVlpgfBmiF0S": "ok 1",
-  "bba": "ok 0",
+  "bba": "ok 1",
   "berkman": "FAILED (RuntimeError); kept 0 from last run"
  },
  "events": [
@@ -19,6 +19,18 @@
    "source": "luma",
    "tier": "ai",
    "source_key": "coalition"
+  },
+  {
+   "date": "2027-02-09",
+   "time": "12–1pm",
+   "name": "Practical AI for Solo and Small Firm Lawyers",
+   "host": "Boston Bar Association",
+   "venue": "See event page",
+   "cost": "See event page",
+   "url": "https://bostonbar.my.site.com/LightningMemberPortal/eventapi__router?event=a1Yj2000000JVhd",
+   "source": "bba",
+   "tier": "boston",
+   "source_key": "bba"
   }
  ]
 }

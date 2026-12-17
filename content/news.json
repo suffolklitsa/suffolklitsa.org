@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-16 20:32 UTC",
+ "fetched": "2026-12-17 10:32 UTC",
  "status": {
   "LawSites": "ok 4",
   "Artificial Lawyer": "ok 4",
@@ -10,13 +10,112 @@
   "CyberScoop": "ok 4",
   "BleepingComputer": "ok 4",
   "Dark Reading": "ok 4",
-  "Lawfare": "ok 1",
+  "Lawfare": "ok 0",
   "FTC": "FAILED (HTTPError); kept 0",
   "The Verge": "ok 4",
   "TechCrunch": "ok 2",
-  "Above the Law": "ok 2"
+  "Above the Law": "ok 3"
  },
  "items": [
+  {
+   "title": "Scammers deploy new Android and iOS malware to target victims’ crypto savings",
+   "url": "https://therecord.media/scam-malware-android-ios-ghostbroker-darkswordbroker",
+   "source": "The Record",
+   "date": "2026-12-17",
+   "ts": "2026-12-17T10:00:00+00:00",
+   "summary": "Researchers at ESET identified previously undocumented malware that crypto-thieving cybercriminals offered to victims through a bogus investment platform known as AuroraEx.",
+   "tag": "Cyber"
+  },
+  {
+   "title": "AL Interview: Robert Mahari, Head of Claude for Legal",
+   "url": "https://www.artificiallawyer.com/2026/12/17/al-interview-robert-mahari-head-of-claude-for-legal/",
+   "source": "Artificial Lawyer",
+   "date": "2026-12-17",
+   "ts": "2026-12-17T08:01:35+00:00",
+   "summary": "Anthropic made a major splash when it launched into the legal vertical. In this AL Interview, Robert Mahari, Head of Claude for Legal, and who...",
+   "tag": "AI"
+  },
+  {
+   "title": "UAE, Saudi Institutions Targeted by Hackers for Hire",
+   "url": "https://www.darkreading.com/cyberattacks-data-breaches/uae-saudi-institutions-hackers-hire",
+   "source": "Dark Reading",
+   "date": "2026-12-17",
+   "ts": "2026-12-17T06:00:00+00:00",
+   "summary": "A mysterious threat group working on behalf of unknown clients is collecting data on Gulf region policies and investment strategies.",
+   "tag": "Cyber"
+  },
+  {
+   "title": "US Justice Department confirms cyberattack amid AI hacking wave",
+   "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
+   "source": "BleepingComputer",
+   "date": "2026-12-17",
+   "ts": "2026-12-17T01:34:34+00:00",
+   "summary": "The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyberattack exploiting the critical NemesIIS vulnerability.…",
+   "tag": "AI"
+  },
+  {
+   "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
+   "url": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
+   "source": "BleepingComputer",
+   "date": "2026-12-16",
+   "ts": "2026-12-16T22:32:21+00:00",
+   "summary": "Luxury Swiss watchmaker OMEGA disclosed that hackers exploited a vulnerability in a third-party component to access customers' personal data.…",
+   "tag": "Privacy"
+  },
+  {
+   "title": "ESET identifies new wiper malware targeting Israeli critical infrastructure",
+   "url": "https://cyberscoop.com/eset-randreaper-uefi-wiper-malware-israeli-firm-iran-aligned/",
+   "source": "CyberScoop",
+   "date": "2026-12-16",
+   "ts": "2026-12-16T21:09:31+00:00",
+   "summary": "The company does not attribute the event to a known state agency or hacking group, but said the malicious code used shares technical overlaps with previous Iranian campaigns.",
+   "tag": "Cyber"
+  },
+  {
+   "title": "Warner plans AI focus as Senate Intel Committee chair",
+   "url": "https://therecord.media/warner-senate-intelligence-ai",
+   "source": "The Record",
+   "date": "2026-12-16",
+   "ts": "2026-12-16T21:00:00+00:00",
+   "summary": "The incoming chair of the Senate Intelligence Committee is eyeing a broad agenda for next year centered on artificial intelligence, rejuvenating a beleaguered spy community and refocusing U.S. national security posture…",
+   "tag": "AI"
+  },
+  {
+   "title": "State AGs say they don’t need new laws to rein in frontier AI",
+   "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+   "source": "TechCrunch",
+   "date": "2026-12-16",
+   "ts": "2026-12-16T20:48:54+00:00",
+   "summary": "Four state attorneys general are invoking long-standing negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
+   "tag": "AI"
+  },
+  {
+   "title": "Law School Enrollment Hits A 14-Year High As Entry-Level Hiring Uncertainty Looms",
+   "url": "https://abovethelaw.com/2026/12/law-school-enrollment-hits-a-14-year-high-as-entry-level-hiring-uncertainty-looms/",
+   "source": "Above the Law",
+   "date": "2026-12-16",
+   "ts": "2026-12-16T20:30:00+00:00",
+   "summary": "The real question for law schools: What kind of legal market are they preparing students to enter?",
+   "tag": "AI"
+  },
+  {
+   "title": "Cryptography Research Ban from OpenAI and Anthropic Doesn’t Make Us Safer",
+   "url": "https://www.eff.org/deeplinks/2026/12/cryptography-research-ban-openai-and-anthropic-doesnt-make-us-safer",
+   "source": "EFF",
+   "date": "2026-12-16",
+   "ts": "2026-12-16T20:20:49+00:00",
+   "summary": "Recently news broke about cryptographic weaknesses, discovered independently by OpenAI and Anthropic. The details of the weaknesses are still a secret, but those who secure the internet ( including EFF and Let’s Encrypt…",
+   "tag": "AI"
+  },
+  {
+   "title": "Google scraps plan to force schools to allow AI summaries to use search",
+   "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
+   "source": "The Verge",
+   "date": "2026-12-16",
+   "ts": "2026-12-16T20:13:54+00:00",
+   "summary": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC). On Wednesday, Google VP and General Manager of Education Chris…",
+   "tag": "AI"
+  },
   {
    "title": "Google debuts Titanium, a restricted-access AI model for cyber defense",
    "url": "https://cyberscoop.com/google-debuts-gemini-titanium-ai-cyber-defense-fairwind-beacon/",
@@ -36,15 +135,6 @@
    "tag": "Legal tech"
   },
   {
-   "title": "Google scraps plan to force schools to allow AI summaries to use search",
-   "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
-   "source": "The Verge",
-   "date": "2026-12-16",
-   "ts": "2026-12-16T19:16:26+00:00",
-   "summary": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC). On Wednesday, Google VP and General Manager of Education Chris…",
-   "tag": "AI"
-  },
-  {
    "title": "Relativity’s Latest Study: Our Judges Are Strangers In A Strange Land",
    "url": "https://abovethelaw.com/2026/12/relativitys-latest-study-our-judges-are-strangers-in-a-strange-land/",
    "source": "Above the Law",
@@ -54,66 +144,12 @@
    "tag": "AI"
   },
   {
-   "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
-   "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
-   "source": "BleepingComputer",
-   "date": "2026-12-16",
-   "ts": "2026-12-16T19:04:36+00:00",
-   "summary": "Cisco is warning of a maximum-severity remote code execution vulnerability in its Secure Firewall ASA and FTD software that is being actively exploited and could allow hackers to take complete control of affected…",
-   "tag": "Cyber"
-  },
-  {
-   "title": "States sue AI giants to halt development of new models",
-   "url": "https://therecord.media/states-sue-ai-giants-to-halt-development-of-new-models",
-   "source": "The Record",
-   "date": "2026-12-16",
-   "ts": "2026-12-16T18:54:00+00:00",
-   "summary": "The 110-page lawsuit filed in Rhode Island district court by the attorneys general of Rhode Island, New Mexico, Kentucky and New Mexico accuses companies like OpenAI and Anthropic of failing to heed the warnings of…",
-   "tag": "AI"
-  },
-  {
-   "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
-   "url": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/",
-   "source": "BleepingComputer",
-   "date": "2026-12-16",
-   "ts": "2026-12-16T18:15:05+00:00",
-   "summary": "A critical pre-authentication remote code execution (RCE) vulnerability hidden for 24 years in Oracle Database's default configuration could allow attackers to execute commands with system privileges.…",
-   "tag": "Cyber"
-  },
-  {
    "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
    "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
    "source": "TechCrunch",
    "date": "2026-12-16",
    "ts": "2026-12-16T17:39:53+00:00",
    "summary": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search.",
-   "tag": "AI"
-  },
-  {
-   "title": "City of Omaha and surrounding county government offices closed after cyberattack",
-   "url": "https://therecord.media/omaha-and-county-offices-closed-cyberattack",
-   "source": "The Record",
-   "date": "2026-12-16",
-   "ts": "2026-12-16T17:24:00+00:00",
-   "summary": "On Tuesday night, officials with Douglas County and the city of Omaha — the county seat — said its Health Department, General Assistance and Veterans Service offices will be closed on Wednesday due to the cyberattack.",
-   "tag": "Cyber"
-  },
-  {
-   "title": "Four states sued AI companies, citing ‘reckless’ agentic hacking spree",
-   "url": "https://cyberscoop.com/four-states-sue-openai-anthropic-google-deepseek-ai-hacking-safeguards/",
-   "source": "CyberScoop",
-   "date": "2026-12-16",
-   "ts": "2026-12-16T16:47:08+00:00",
-   "summary": "The lawsuit argues that AI companies knowingly created models that were capable of hacking into real victims on the internet.",
-   "tag": "AI"
-  },
-  {
-   "title": "Privacy Is Hard. NIST Updates Framework to Make It Easier",
-   "url": "https://www.darkreading.com/data-privacy/privacy-hard-nist-update-framework-help",
-   "source": "Dark Reading",
-   "date": "2026-12-16",
-   "ts": "2026-12-16T14:46:24+00:00",
-   "summary": "Rapid adoption of artificial intelligence (AI) has introduced data privacy risks that many organizations are still unprepared to handle.",
    "tag": "AI"
   },
   {
@@ -126,33 +162,6 @@
    "tag": "AI"
   },
   {
-   "title": "AL Interview: Jason Boehmig – OpenAI + Astra for Law",
-   "url": "https://www.artificiallawyer.com/2026/12/16/al-interview-jason-boehmig-openai-astra-for-law/",
-   "source": "Artificial Lawyer",
-   "date": "2026-12-16",
-   "ts": "2026-12-16T09:12:42+00:00",
-   "summary": "In this in-depth Artificial Lawyer interview with Jason Boehmig, who is heading OpenAI’s Astra for Law, we explore many important questions, such as: is OpenAI...",
-   "tag": "AI"
-  },
-  {
-   "title": "LG Probe Puts South Korea's Industrial Cyber Defenses Under Scrutiny",
-   "url": "https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses",
-   "source": "Dark Reading",
-   "date": "2026-12-16",
-   "ts": "2026-12-16T01:00:00+00:00",
-   "summary": "Three cyberattacks targeted LG companies in South Korea, resulting in the shutdown of 15 battery plants and prompting government and law enforcement investigations.",
-   "tag": "Cyber"
-  },
-  {
-   "title": "Jason Boehmig On Building AGI For Law At OpenAI",
-   "url": "https://www.lawnext.com/2026/12/jason-boehmig-on-building-agi-for-law-at-openai.html",
-   "source": "Above the Law",
-   "date": "2026-12-15",
-   "ts": "2026-12-15T23:16:00+00:00",
-   "summary": "He discusses why he joined OpenAI, what he means by AGI for law, whether OpenAI is a partner to legal tech companies or a competitor, what the benchmarks actually tell us, and where access to justice fits in.",
-   "tag": "AI"
-  },
-  {
    "title": "FPF releases report on Emerging Trends for Data Protection Enforcement in Latin America",
    "url": "https://fpf.org/blog/fpf-releases-report-on-emerging-trends-for-data-protection-enforcement-in-latin-america/",
    "source": "Future of Privacy Forum",
@@ -160,15 +169,6 @@
    "ts": "2026-12-15T22:10:12+00:00",
    "summary": "Author: Francia Pietrasanta This report examines selected data protection decisions and enforcement actions from Argentina, Brazil, Chile, Colombia, Ecuador, and Peru to show how data protection obligations have been…",
    "tag": "Privacy"
-  },
-  {
-   "title": "Scaling Laws: Live at Johns Hopkins with Ben Buchanan and Dean Ball",
-   "url": "https://www.lawfaremedia.org/article/scaling-laws--live-at-johns-hopkins-with-ben-buchanan-and-dean-ball",
-   "source": "Lawfare",
-   "date": "2026-12-15",
-   "ts": "2026-12-15T21:30:06+00:00",
-   "summary": "Kevin Frazier and Alex Bores, co-founder of Who Decides, interview Professor Ben Buchanan, the White House Advisor on AI during the Biden Administration, and Dean Ball, Head of Strategic Futures at OpenAI and previously…",
-   "tag": "AI"
   },
   {
    "title": "Why Did the Cop Search the Flock ALPR Data? \"Because.\"",
