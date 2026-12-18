@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-17 20:32 UTC",
+ "fetched": "2026-12-18 10:32 UTC",
  "status": {
   "LawSites": "ok 4",
   "Artificial Lawyer": "ok 4",
@@ -12,19 +12,100 @@
   "Dark Reading": "ok 4",
   "Lawfare": "ok 1",
   "FTC": "FAILED (HTTPError); kept 0",
-  "The Verge": "ok 3",
+  "The Verge": "ok 2",
   "TechCrunch": "ok 2",
   "Above the Law": "ok 3"
  },
  "items": [
   {
-   "title": "Booking.com warns of third-party breach exposing ID verification data",
-   "url": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
+   "title": "Deloitte data breach exposed info of nearly 390,000 employees",
+   "url": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
    "source": "BleepingComputer",
-   "date": "2026-12-17",
-   "ts": "2026-12-17T20:19:23+00:00",
-   "summary": "Booking.com is warning about a data breach at a third-party identity verification service provider that exposed potentially sensitive personal information, including identification document data.…",
+   "date": "2026-12-18",
+   "ts": "2026-12-18T10:20:40+00:00",
+   "summary": "Deloitte, one of the world's largest accounting firms, revealed earlier this week that attackers stole the payroll data of nearly 390,000 employees in a September hack.…",
    "tag": "Cyber"
+  },
+  {
+   "title": "1Password links November security breach to fake job interview",
+   "url": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
+   "source": "BleepingComputer",
+   "date": "2026-12-18",
+   "ts": "2026-12-18T08:13:51+00:00",
+   "summary": "1Password says that attackers who stole customer data in a November breach first infected a 1Password developer's personal computer with malware in a fake job interview.…",
+   "tag": "Cyber"
+  },
+  {
+   "title": "Crypto thefts top record $10 billion in 2026, with North Korea behind most losses",
+   "url": "https://therecord.media/crypto-thefts-hit-record-ten-billion",
+   "source": "The Record",
+   "date": "2026-12-18",
+   "ts": "2026-12-18T00:00:00+00:00",
+   "summary": "Hackers stole more than $10 billion in cryptocurrency in 2026, setting a record, with North Korean groups responsible for most of the losses, according to new research from blockchain analysis firm Chainalysis.",
+   "tag": "Cyber"
+  },
+  {
+   "title": "Russian hacker jailed for attacks on U.S. and European energy facilities",
+   "url": "https://therecord.media/russian-hacker-artem-revenskii-sentenced",
+   "source": "The Record",
+   "date": "2026-12-18",
+   "ts": "2026-12-18T00:00:00+00:00",
+   "summary": "A Russian national was sentenced to 100 months in prison after pleading guilty to charges related to multiple cyberattacks he launched on U.S. and European energy infrastructure and hotels.",
+   "tag": "Cyber"
+  },
+  {
+   "title": "Russian man gets 100 months in prison for role in oil and gas hacking conspiracy",
+   "url": "https://cyberscoop.com/russian-access-broker-artem-revenskii-100-months-prison-sector16-scada/",
+   "source": "CyberScoop",
+   "date": "2026-12-17",
+   "ts": "2026-12-17T23:20:14+00:00",
+   "summary": "A 31-year-old Russian man was sentenced to 100 months in prison for conspiring with a Russian government-sponsored hacking group to attack oil and gas infrastructure in the United States and Europe, and for a scheme…",
+   "tag": "Cyber"
+  },
+  {
+   "title": "An Illinois Judge Throws The AI Baby Out With The Bathwater",
+   "url": "https://abovethelaw.com/2026/12/an-illinois-judge-throws-the-ai-baby-out-with-the-bathwater/",
+   "source": "Above the Law",
+   "date": "2026-12-17",
+   "ts": "2026-12-17T23:16:00+00:00",
+   "summary": "Arguments should be evaluated on their merits, not on where they came from.",
+   "tag": "AI"
+  },
+  {
+   "title": "Abbott Suffers 14M+ Data Breach & Class 1 Device Recall",
+   "url": "https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall",
+   "source": "Dark Reading",
+   "date": "2026-12-17",
+   "ts": "2026-12-17T22:35:32+00:00",
+   "summary": "The healthcare giant is juggling cyber incidents across two separate divisions, which affect millions.",
+   "tag": "Cyber"
+  },
+  {
+   "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+   "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+   "source": "TechCrunch",
+   "date": "2026-12-17",
+   "ts": "2026-12-17T22:16:36+00:00",
+   "summary": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
+   "tag": "AI"
+  },
+  {
+   "title": "Google, Don’t Stop with Schools. Give Everyone a Choice Over AI in Search.",
+   "url": "https://www.eff.org/deeplinks/2026/12/google-dont-stop-schools-give-everyone-choice-over-ai-search",
+   "source": "EFF",
+   "date": "2026-12-17",
+   "ts": "2026-12-17T21:52:28+00:00",
+   "summary": "Google announced that as part of an FTC settlement, it will let schools choose a version of its search tools without AI features. This is a big win for the growing movement of parents and educators demanding more…",
+   "tag": "AI"
+  },
+  {
+   "title": "What We Missed: Chinese Code Found in Air Force's Platform One",
+   "url": "https://www.darkreading.com/application-security/what-we-missed-chinese-code-air-force-platform-one",
+   "source": "Dark Reading",
+   "date": "2026-12-17",
+   "ts": "2026-12-17T21:30:07+00:00",
+   "summary": "In this video, Dark Reading editors discuss some of the news they didn't get a chance to cover, including a major breach at HashiCorp and a new warning from Microsoft regarding AI safety.",
+   "tag": "AI"
   },
   {
    "title": "Iranian espionage campaign targeting academics, former officials tracks alongside war",
@@ -36,42 +117,6 @@
    "tag": "Cyber"
   },
   {
-   "title": "Spyware maker Candiru developed zero-click exploit targeting WeChat users, researchers say",
-   "url": "https://therecord.media/spyware-maker-candiru-developed-zero-click-exploit-targeting-wechat",
-   "source": "The Record",
-   "date": "2026-12-17",
-   "ts": "2026-12-17T19:33:00+00:00",
-   "summary": "The logs showed that the tool had been deployed against a small number of phone numbers in Israel, Finland, China and Yemen, though the researchers believe the server was used for development and testing rather than…",
-   "tag": "Cyber"
-  },
-  {
-   "title": "Redis suffers security breach exposing customer database backups",
-   "url": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
-   "source": "BleepingComputer",
-   "date": "2026-12-17",
-   "ts": "2026-12-17T19:24:00+00:00",
-   "summary": "Redis has disclosed a security incident in which attackers gained unauthorized access to its development and software release infrastructure.…",
-   "tag": "Cyber"
-  },
-  {
-   "title": "AI Company Audits Under Illinois Law Could Raise the Bar for the Industry",
-   "url": "https://www.lawfaremedia.org/article/ai-company-audits-under-illinois-law-could-raise-the-bar-for-the-industry",
-   "source": "Lawfare",
-   "date": "2026-12-17",
-   "ts": "2026-12-17T19:00:02+00:00",
-   "summary": "Illinois has become the first state with a law requiring frontier AI companies to retain auditors, a major step for AI oversight. Officials can take steps now to ensure audits are conducted with the depth and rigor…",
-   "tag": "AI"
-  },
-  {
-   "title": "Canada’s Alberta province says citizen data stolen during cyberattack",
-   "url": "https://therecord.media/canada-alberta-cyberattack-data",
-   "source": "The Record",
-   "date": "2026-12-17",
-   "ts": "2026-12-17T17:45:00+00:00",
-   "summary": "More than five million residents of Canada’s Alberta province were warned on Wednesday evening of a cyberattack on the local government that exposed personal information.",
-   "tag": "Cyber"
-  },
-  {
    "title": "Law Firm Presidio Legal Launches AI-Assisted Venture Financing Portal Built with Tech from August",
    "url": "https://www.lawnext.com/2026/12/law-firm-presidio-legal-launches-ai-assisted-venture-financing-portal-built-with-tech-from-august.html",
    "source": "LawSites",
@@ -79,15 +124,6 @@
    "ts": "2026-12-17T17:07:26+00:00",
    "summary": "Presidio Legal, a San Francisco-based law firm that represents venture-backed startups, today launched an AI-assisted portal that lets founders submit the details of a financing round and get draft documents faster. The…",
    "tag": "AI"
-  },
-  {
-   "title": "Finland sounds alarm over Russian spies targeting Signal users",
-   "url": "https://cyberscoop.com/finland-supo-warns-russian-intelligence-signal-account-hijacking/",
-   "source": "CyberScoop",
-   "date": "2026-12-17",
-   "ts": "2026-12-17T15:09:11+00:00",
-   "summary": "The alert joins a bevy of them over the last two years about attempts to penetrate messaging apps.",
-   "tag": "Cyber"
   },
   {
    "title": "The State of State AI: Legislative Approaches to AI in 2026",
@@ -117,24 +153,6 @@
    "tag": "Legal tech"
   },
   {
-   "title": "California’s Incarcerated Youth Need Access to Technology as Law Requires",
-   "url": "https://www.eff.org/press/releases/californias-incarcerated-youth-need-access-technology-law-requires",
-   "source": "EFF",
-   "date": "2026-12-17",
-   "ts": "2026-12-17T08:00:00+00:00",
-   "summary": "New Report Raises Serious Concerns About Juvenile Detention Facilities’ Compliance with AB 2448 SAN FRANCISCO — California county probation facilities appear to be falling short of their obligations under state law to…",
-   "tag": "Privacy"
-  },
-  {
-   "title": "UAE, Saudi Institutions Targeted by Hackers for Hire",
-   "url": "https://www.darkreading.com/cyberattacks-data-breaches/uae-saudi-institutions-hackers-hire",
-   "source": "Dark Reading",
-   "date": "2026-12-17",
-   "ts": "2026-12-17T06:00:00+00:00",
-   "summary": "A mysterious threat group working on behalf of unknown clients is collecting data on Gulf region policies and investment strategies.",
-   "tag": "Cyber"
-  },
-  {
    "title": "State AGs say they don’t need new laws to rein in frontier AI",
    "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
    "source": "TechCrunch",
@@ -144,30 +162,12 @@
    "tag": "AI"
   },
   {
-   "title": "Law School Enrollment Hits A 14-Year High As Entry-Level Hiring Uncertainty Looms",
-   "url": "https://abovethelaw.com/2026/12/law-school-enrollment-hits-a-14-year-high-as-entry-level-hiring-uncertainty-looms/",
-   "source": "Above the Law",
-   "date": "2026-12-16",
-   "ts": "2026-12-16T20:30:00+00:00",
-   "summary": "The real question for law schools: What kind of legal market are they preparing students to enter?",
-   "tag": "AI"
-  },
-  {
    "title": "Google scraps plan to force schools to allow AI summaries to use search",
    "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
    "source": "The Verge",
    "date": "2026-12-16",
    "ts": "2026-12-16T20:13:54+00:00",
    "summary": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC). On Wednesday, Google VP and General Manager of Education Chris…",
-   "tag": "AI"
-  },
-  {
-   "title": "Relativity’s Latest Study: Our Judges Are Strangers In A Strange Land",
-   "url": "https://abovethelaw.com/2026/12/relativitys-latest-study-our-judges-are-strangers-in-a-strange-land/",
-   "source": "Above the Law",
-   "date": "2026-12-16",
-   "ts": "2026-12-16T19:13:00+00:00",
-   "summary": "Return to the blinking VCR clock era of yesteryear... but this time, with judges and AI!",
    "tag": "AI"
   },
   {
