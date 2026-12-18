@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-18 10:32 UTC",
+ "fetched": "2026-12-18 20:32 UTC",
  "status": {
   "LawSites": "ok 4",
   "Artificial Lawyer": "ok 4",
@@ -10,13 +10,85 @@
   "CyberScoop": "ok 4",
   "BleepingComputer": "ok 4",
   "Dark Reading": "ok 4",
-  "Lawfare": "ok 1",
+  "Lawfare": "ok 0",
   "FTC": "FAILED (HTTPError); kept 0",
   "The Verge": "ok 2",
-  "TechCrunch": "ok 2",
-  "Above the Law": "ok 3"
+  "TechCrunch": "ok 1",
+  "Above the Law": "ok 1"
  },
  "items": [
+  {
+   "title": "The Copyright Office Belongs in a Library, Not in the President’s Hands",
+   "url": "https://www.eff.org/deeplinks/2026/12/copyright-office-belongs-library-not-presidents-hands",
+   "source": "EFF",
+   "date": "2026-12-18",
+   "ts": "2026-12-18T20:11:08+00:00",
+   "summary": "Congress has handed the president control over the U.S. Copyright Office, a change that big entertainment and publishing companies have been pushing for more than a decade, and that EFF has opposed just as long. The…",
+   "tag": "IP"
+  },
+  {
+   "title": "FPF Roundtable Looks Inside AI Agents to Map Privacy Risks and Safeguards",
+   "url": "https://fpf.org/blog/fpf-roundtable-looks-inside-ai-agents-to-map-privacy-risks-and-safeguards/",
+   "source": "Future of Privacy Forum",
+   "date": "2026-12-18",
+   "ts": "2026-12-18T19:39:51+00:00",
+   "summary": "On December 15, 2026, the FPF Center for Artificial Intelligence held the second session of its four-part virtual roundtable series on agentic AI. In this roundtable, Agentic Data Flows: A Closer Look at Data Realities…",
+   "tag": "AI"
+  },
+  {
+   "title": "Italy passes social media bill for young teens, joining wave of countries banning access",
+   "url": "https://therecord.media/italy-social-media-ban-children",
+   "source": "The Record",
+   "date": "2026-12-18",
+   "ts": "2026-12-18T18:32:00+00:00",
+   "summary": "Italy's proposed law for social media use by children sets the bar at 13 years or younger. It would join Turkey, Australia, Indonesia and Malaysia in enacting a ban.",
+   "tag": "Cyber"
+  },
+  {
+   "title": "Microsoft joins tech industry push for faster post-quantum encryption adoption",
+   "url": "https://cyberscoop.com/microsoft-accelerates-post-quantum-cryptography-2027-linux-foundation/",
+   "source": "CyberScoop",
+   "date": "2026-12-18",
+   "ts": "2026-12-18T17:00:00+00:00",
+   "summary": "Citing an AI-accelerated threat landscape, Microsoft moves up its migration deadline to the end of 2027 and joins a Linux Foundation alliance to standardize the switch.",
+   "tag": "AI"
+  },
+  {
+   "title": "Reclaiming Control: We’ve Launched a Zine!",
+   "url": "https://www.eff.org/deeplinks/2026/12/reclaiming-control-weve-launched-zine",
+   "source": "EFF",
+   "date": "2026-12-18",
+   "ts": "2026-12-18T16:46:21+00:00",
+   "summary": "We’ve launched a zine! That might sound like an anachronism at a time when all our essential services are being moved online—but this is exactly why we’re doing it. The zine was first presented earlier this year in…",
+   "tag": "Privacy"
+  },
+  {
+   "title": "New FPF Report Examines State AI Legislative Landscape & What’s Ahead in 2027",
+   "url": "https://fpf.org/press-releases/new-fpf-report-examines-state-ai-legislative-landscape-whats-ahead-in-2027/",
+   "source": "Future of Privacy Forum",
+   "date": "2026-12-18",
+   "ts": "2026-12-18T16:37:38+00:00",
+   "summary": "New analysis looks at policy trends, including a bipartisan interest in chatbots and how states are shifting to distinct regulatory models, along with federal-state dynamics WASHINGTON, D.C. – The Future of Privacy…",
+   "tag": "AI"
+  },
+  {
+   "title": "British tax agency was hacked and never told 8.5 million people their data was stolen",
+   "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
+   "source": "The Record",
+   "date": "2026-12-18",
+   "ts": "2026-12-18T15:22:00+00:00",
+   "summary": "The Information Commission, Britain’s data protection watchdog, reprimanded HMRC on Friday over its failure to patch CVE-2017-10271 — an “easily exploitable” vulnerability in Oracle’s WebLogic server first disclosed in…",
+   "tag": "Cyber"
+  },
+  {
+   "title": "Chatbots Are Your Frontline and Your Biggest Risk",
+   "url": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
+   "source": "BleepingComputer",
+   "date": "2026-12-18",
+   "ts": "2026-12-18T15:00:10+00:00",
+   "summary": "AI chatbots can violate company policies, disclose sensitive information, and create regulatory risks even when interacting with well-intentioned users. Anaconda explains why organizations need automated security…",
+   "tag": "AI"
+  },
   {
    "title": "Deloitte data breach exposed info of nearly 390,000 employees",
    "url": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
@@ -24,33 +96,6 @@
    "date": "2026-12-18",
    "ts": "2026-12-18T10:20:40+00:00",
    "summary": "Deloitte, one of the world's largest accounting firms, revealed earlier this week that attackers stole the payroll data of nearly 390,000 employees in a September hack.…",
-   "tag": "Cyber"
-  },
-  {
-   "title": "1Password links November security breach to fake job interview",
-   "url": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
-   "source": "BleepingComputer",
-   "date": "2026-12-18",
-   "ts": "2026-12-18T08:13:51+00:00",
-   "summary": "1Password says that attackers who stole customer data in a November breach first infected a 1Password developer's personal computer with malware in a fake job interview.…",
-   "tag": "Cyber"
-  },
-  {
-   "title": "Crypto thefts top record $10 billion in 2026, with North Korea behind most losses",
-   "url": "https://therecord.media/crypto-thefts-hit-record-ten-billion",
-   "source": "The Record",
-   "date": "2026-12-18",
-   "ts": "2026-12-18T00:00:00+00:00",
-   "summary": "Hackers stole more than $10 billion in cryptocurrency in 2026, setting a record, with North Korean groups responsible for most of the losses, according to new research from blockchain analysis firm Chainalysis.",
-   "tag": "Cyber"
-  },
-  {
-   "title": "Russian hacker jailed for attacks on U.S. and European energy facilities",
-   "url": "https://therecord.media/russian-hacker-artem-revenskii-sentenced",
-   "source": "The Record",
-   "date": "2026-12-18",
-   "ts": "2026-12-18T00:00:00+00:00",
-   "summary": "A Russian national was sentenced to 100 months in prison after pleading guilty to charges related to multiple cyberattacks he launched on U.S. and European energy infrastructure and hotels.",
    "tag": "Cyber"
   },
   {
@@ -86,16 +131,7 @@
    "source": "TechCrunch",
    "date": "2026-12-17",
    "ts": "2026-12-17T22:16:36+00:00",
-   "summary": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
-   "tag": "AI"
-  },
-  {
-   "title": "Google, Don’t Stop with Schools. Give Everyone a Choice Over AI in Search.",
-   "url": "https://www.eff.org/deeplinks/2026/12/google-dont-stop-schools-give-everyone-choice-over-ai-search",
-   "source": "EFF",
-   "date": "2026-12-17",
-   "ts": "2026-12-17T21:52:28+00:00",
-   "summary": "Google announced that as part of an FTC settlement, it will let schools choose a version of its search tools without AI features. This is a big win for the growing movement of parents and educators demanding more…",
+   "summary": "The chatbot allegedly encouraged a 27-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
    "tag": "AI"
   },
   {
@@ -108,15 +144,6 @@
    "tag": "AI"
   },
   {
-   "title": "Iranian espionage campaign targeting academics, former officials tracks alongside war",
-   "url": "https://cyberscoop.com/iranian-hackers-fake-cbs-news-atlantic-council-randapp-dotnetagent/",
-   "source": "CyberScoop",
-   "date": "2026-12-17",
-   "ts": "2026-12-17T19:41:41+00:00",
-   "summary": "Iru said the likely Iranian government-connected campaign lured potential victims with lookalike CBS News and Atlantic Council websites, including with fake guest booking forms.",
-   "tag": "Cyber"
-  },
-  {
    "title": "Law Firm Presidio Legal Launches AI-Assisted Venture Financing Portal Built with Tech from August",
    "url": "https://www.lawnext.com/2026/12/law-firm-presidio-legal-launches-ai-assisted-venture-financing-portal-built-with-tech-from-august.html",
    "source": "LawSites",
@@ -126,24 +153,6 @@
    "tag": "AI"
   },
   {
-   "title": "The State of State AI: Legislative Approaches to AI in 2026",
-   "url": "https://fpf.org/blog/the-state-of-state-ai-legislative-approaches-to-ai-in-2026/",
-   "source": "Future of Privacy Forum",
-   "date": "2026-12-17",
-   "ts": "2026-12-17T14:37:02+00:00",
-   "summary": "",
-   "tag": "AI"
-  },
-  {
-   "title": "Brazil Passes Crucial Law Stepping Up Digital Competition",
-   "url": "https://www.eff.org/deeplinks/2026/12/brazil-passes-crucial-law-stepping-digital-competition",
-   "source": "EFF",
-   "date": "2026-12-17",
-   "ts": "2026-12-17T14:36:13+00:00",
-   "summary": "Brazil has just passed a powerful new Digital Markets law to rein in Big Tech ( PL 4675/2025 ). The new law will help ensure that digital markets are competitive, with more options for consumers and more space for…",
-   "tag": "Privacy"
-  },
-  {
    "title": "The Artificial Lawyer Christmas Message",
    "url": "https://www.artificiallawyer.com/2026/12/17/the-artificial-lawyer-christmas-message/",
    "source": "Artificial Lawyer",
@@ -151,15 +160,6 @@
    "ts": "2026-12-17T11:15:46+00:00",
    "summary": "Artificial Lawyer is about to go on editorial holiday until January 6th, but before then here are some thoughts on what were the most important...",
    "tag": "Legal tech"
-  },
-  {
-   "title": "State AGs say they don’t need new laws to rein in frontier AI",
-   "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
-   "source": "TechCrunch",
-   "date": "2026-12-16",
-   "ts": "2026-12-16T20:48:54+00:00",
-   "summary": "Four state attorneys general are invoking long-standing negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
-   "tag": "AI"
   },
   {
    "title": "Google scraps plan to force schools to allow AI summaries to use search",
