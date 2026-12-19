@@ -1,22 +1,58 @@
 {
- "fetched": "2026-12-18 20:32 UTC",
+ "fetched": "2026-12-19 10:32 UTC",
  "status": {
   "LawSites": "ok 4",
   "Artificial Lawyer": "ok 4",
   "EFF": "ok 4",
   "Future of Privacy Forum": "ok 4",
   "The Record": "ok 4",
-  "Krebs on Security": "ok 3",
+  "Krebs on Security": "ok 2",
   "CyberScoop": "ok 4",
   "BleepingComputer": "ok 4",
   "Dark Reading": "ok 4",
   "Lawfare": "ok 0",
   "FTC": "FAILED (HTTPError); kept 0",
-  "The Verge": "ok 2",
+  "The Verge": "ok 3",
   "TechCrunch": "ok 1",
-  "Above the Law": "ok 1"
+  "Above the Law": "ok 2"
  },
  "items": [
+  {
+   "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
+   "url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
+   "source": "BleepingComputer",
+   "date": "2026-12-18",
+   "ts": "2026-12-18T22:41:27+00:00",
+   "summary": "Clinical laboratory giant Quest Diagnostics has confirmed that a data breach disclosed in October has exposed the personal and medical information of approximately 2.45 million individuals.…",
+   "tag": "Cyber"
+  },
+  {
+   "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+   "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+   "source": "The Verge",
+   "date": "2026-12-18",
+   "ts": "2026-12-18T22:37:33+00:00",
+   "summary": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the…",
+   "tag": "AI"
+  },
+  {
+   "title": "Defense Firms: We Gotta Mind The Gap",
+   "url": "https://abovethelaw.com/2026/12/defense-firms-we-gotta-mind-the-gap/",
+   "source": "Above the Law",
+   "date": "2026-12-18",
+   "ts": "2026-12-18T22:15:00+00:00",
+   "summary": "For defense firms that bill by the hour, technology and AI decrease billable time and profit.",
+   "tag": "AI"
+  },
+  {
+   "title": "Hackers Hit 2 Polish Energy Companies, Cause Disruption",
+   "url": "https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption",
+   "source": "Dark Reading",
+   "date": "2026-12-18",
+   "ts": "2026-12-18T21:36:22+00:00",
+   "summary": "Governments are warning that major attacks on critical infrastructure targets like Poland's will grow more and more common in the AI era.",
+   "tag": "AI"
+  },
   {
    "title": "The Copyright Office Belongs in a Library, Not in the President’s Hands",
    "url": "https://www.eff.org/deeplinks/2026/12/copyright-office-belongs-library-not-presidents-hands",
@@ -90,15 +126,6 @@
    "tag": "AI"
   },
   {
-   "title": "Deloitte data breach exposed info of nearly 390,000 employees",
-   "url": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
-   "source": "BleepingComputer",
-   "date": "2026-12-18",
-   "ts": "2026-12-18T10:20:40+00:00",
-   "summary": "Deloitte, one of the world's largest accounting firms, revealed earlier this week that attackers stole the payroll data of nearly 390,000 employees in a September hack.…",
-   "tag": "Cyber"
-  },
-  {
    "title": "Russian man gets 100 months in prison for role in oil and gas hacking conspiracy",
    "url": "https://cyberscoop.com/russian-access-broker-artem-revenskii-100-months-prison-sector16-scada/",
    "source": "CyberScoop",
@@ -117,30 +144,12 @@
    "tag": "AI"
   },
   {
-   "title": "Abbott Suffers 14M+ Data Breach & Class 1 Device Recall",
-   "url": "https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall",
-   "source": "Dark Reading",
-   "date": "2026-12-17",
-   "ts": "2026-12-17T22:35:32+00:00",
-   "summary": "The healthcare giant is juggling cyber incidents across two separate divisions, which affect millions.",
-   "tag": "Cyber"
-  },
-  {
    "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
    "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
    "source": "TechCrunch",
    "date": "2026-12-17",
    "ts": "2026-12-17T22:16:36+00:00",
    "summary": "The chatbot allegedly encouraged a 27-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
-   "tag": "AI"
-  },
-  {
-   "title": "What We Missed: Chinese Code Found in Air Force's Platform One",
-   "url": "https://www.darkreading.com/application-security/what-we-missed-chinese-code-air-force-platform-one",
-   "source": "Dark Reading",
-   "date": "2026-12-17",
-   "ts": "2026-12-17T21:30:07+00:00",
-   "summary": "In this video, Dark Reading editors discuss some of the news they didn't get a chance to cover, including a major breach at HashiCorp and a new warning from Microsoft regarding AI safety.",
    "tag": "AI"
   },
   {
@@ -160,15 +169,6 @@
    "ts": "2026-12-17T11:15:46+00:00",
    "summary": "Artificial Lawyer is about to go on editorial holiday until January 6th, but before then here are some thoughts on what were the most important...",
    "tag": "Legal tech"
-  },
-  {
-   "title": "Google scraps plan to force schools to allow AI summaries to use search",
-   "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
-   "source": "The Verge",
-   "date": "2026-12-16",
-   "ts": "2026-12-16T20:13:54+00:00",
-   "summary": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC). On Wednesday, Google VP and General Manager of Education Chris…",
-   "tag": "AI"
   },
   {
    "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
