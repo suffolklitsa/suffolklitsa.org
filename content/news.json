@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-20 10:32 UTC",
+ "fetched": "2026-12-20 20:32 UTC",
  "status": {
   "LawSites": "ok 4",
   "Artificial Lawyer": "ok 4",
@@ -18,21 +18,39 @@
  },
  "items": [
   {
+   "title": "Senate approves FISA renewal, sending it to Trump",
+   "url": "https://therecord.media/senate-approves-fisa-renewal-sending-it-to-trump",
+   "source": "The Record",
+   "date": "2026-12-20",
+   "ts": "2026-12-20T16:43:00+00:00",
+   "summary": "Lawmakers voted 73-25 to reauthorize Section 702 of the Foreign Intelligence Surveillance Act in a final flurry of legislating before Democrats retake control of Congress next month.",
+   "tag": "Privacy"
+  },
+  {
+   "title": "Cyber czar nominee in jeopardy as lawmakers adjourn for the year",
+   "url": "https://therecord.media/cyber-czar-nominee-in-jeopardy-as-congress-adjourns",
+   "source": "The Record",
+   "date": "2026-12-20",
+   "ts": "2026-12-20T16:22:00+00:00",
+   "summary": "Kirsten Davies, the nominee to be the new National Cyber Director, wasn’t taken up by Congress — and it’s unclear whether she will be before Democrats retake the majority in January.",
+   "tag": "Cyber"
+  },
+  {
+   "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
+   "url": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
+   "source": "BleepingComputer",
+   "date": "2026-12-20",
+   "ts": "2026-12-20T15:26:44+00:00",
+   "summary": "A hacker has been sentenced to 100 months in prison for working with a Russian state-sponsored attack group to breach and disrupt systems at oil and gas infrastructure facilities in the United States.…",
+   "tag": "Cyber"
+  },
+  {
    "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
    "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
    "source": "BleepingComputer",
    "date": "2026-12-19",
    "ts": "2026-12-19T15:17:34+00:00",
    "summary": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 2003 on its online store, Konami Style.…",
-   "tag": "Cyber"
-  },
-  {
-   "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
-   "url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
-   "source": "BleepingComputer",
-   "date": "2026-12-18",
-   "ts": "2026-12-18T22:41:27+00:00",
-   "summary": "Clinical laboratory giant Quest Diagnostics has confirmed that a data breach disclosed in October has exposed the personal and medical information of approximately 2.45 million individuals.…",
    "tag": "Cyber"
   },
   {
@@ -81,15 +99,6 @@
    "tag": "AI"
   },
   {
-   "title": "Italy passes social media bill for young teens, joining wave of countries banning access",
-   "url": "https://therecord.media/italy-social-media-ban-children",
-   "source": "The Record",
-   "date": "2026-12-18",
-   "ts": "2026-12-18T18:32:00+00:00",
-   "summary": "Italy's proposed law for social media use by children sets the bar at 13 years or younger. It would join Turkey, Australia, Indonesia and Malaysia in enacting a ban.",
-   "tag": "Cyber"
-  },
-  {
    "title": "Microsoft joins tech industry push for faster post-quantum encryption adoption",
    "url": "https://cyberscoop.com/microsoft-accelerates-post-quantum-cryptography-2027-linux-foundation/",
    "source": "CyberScoop",
@@ -115,15 +124,6 @@
    "ts": "2026-12-18T16:37:38+00:00",
    "summary": "New analysis looks at policy trends, including a bipartisan interest in chatbots and how states are shifting to distinct regulatory models, along with federal-state dynamics WASHINGTON, D.C. – The Future of Privacy…",
    "tag": "AI"
-  },
-  {
-   "title": "British tax agency was hacked and never told 8.5 million people their data was stolen",
-   "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
-   "source": "The Record",
-   "date": "2026-12-18",
-   "ts": "2026-12-18T15:22:00+00:00",
-   "summary": "The Information Commission, Britain’s data protection watchdog, reprimanded HMRC on Friday over its failure to patch CVE-2017-10271 — an “easily exploitable” vulnerability in Oracle’s WebLogic server first disclosed in…",
-   "tag": "Cyber"
   },
   {
    "title": "Russian man gets 100 months in prison for role in oil and gas hacking conspiracy",
