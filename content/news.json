@@ -1,12 +1,12 @@
 {
- "fetched": "2026-12-21 10:33 UTC",
+ "fetched": "2026-12-21 20:32 UTC",
  "status": {
   "LawSites": "ok 4",
   "Artificial Lawyer": "ok 4",
   "EFF": "ok 4",
   "Future of Privacy Forum": "ok 4",
   "The Record": "ok 4",
-  "Krebs on Security": "ok 2",
+  "Krebs on Security": "ok 1",
   "CyberScoop": "ok 4",
   "BleepingComputer": "ok 4",
   "Dark Reading": "ok 4",
@@ -18,48 +18,102 @@
  },
  "items": [
   {
-   "title": "Senate GOP signals Davies’ nomination for national cyber director is dead",
-   "url": "https://cyberscoop.com/senate-adjourns-without-vote-kirsten-davies-national-cyber-director/",
+   "title": "The AI-powered attack wave is real, but it’s built on old mistakes",
+   "url": "https://cyberscoop.com/ai-powered-cyberattacks-artex-cyberstrike-ai-xalgorix-security-hygiene/",
    "source": "CyberScoop",
-   "date": "2026-12-20",
-   "ts": "2026-12-20T20:52:37+00:00",
-   "summary": "The Senate withdrew cloture, ending her chances for confirmation this year, as incoming majority Democrats signal their opposition.",
-   "tag": "Cyber"
+   "date": "2026-12-21",
+   "ts": "2026-12-21T19:59:49+00:00",
+   "summary": "Open-source AI hacking frameworks are speeding up attacks on outdated, insecure systems. Yet, defenders who keep up with basic security hygiene can blunt much of the damage.",
+   "tag": "AI"
   },
   {
-   "title": "Senate approves FISA renewal, sending it to Trump",
-   "url": "https://therecord.media/senate-approves-fisa-renewal-sending-it-to-trump",
-   "source": "The Record",
-   "date": "2026-12-20",
-   "ts": "2026-12-20T16:43:00+00:00",
-   "summary": "Lawmakers voted 73-25 to reauthorize Section 702 of the Foreign Intelligence Surveillance Act in a final flurry of legislating before Democrats retake control of Congress next month.",
+   "title": "Victory! New York Governor Vetoes Threat to the Open Web",
+   "url": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web",
+   "source": "EFF",
+   "date": "2026-12-21",
+   "ts": "2026-12-21T18:54:10+00:00",
+   "summary": "New York’s Stealth Crawler Protection Act, a bill that would have made it impossible for automated tools to gather information from the public web without disclosing the identity and purpose of the people behind the…",
    "tag": "Privacy"
   },
   {
-   "title": "Cyber czar nominee in jeopardy as lawmakers adjourn for the year",
-   "url": "https://therecord.media/cyber-czar-nominee-in-jeopardy-as-congress-adjourns",
+   "title": "Year in Review 2026",
+   "url": "https://fpf.org/blog/year-in-review-2026/",
+   "source": "Future of Privacy Forum",
+   "date": "2026-12-21",
+   "ts": "2026-12-21T17:59:26+00:00",
+   "summary": "Author: Paige Garvin, FPF Communications Intern In 2026, FPF expanded its work across key areas of data governance, advancing activities across a broad range of issues including artificial intelligence, youth privacy…",
+   "tag": "AI"
+  },
+  {
+   "title": "Proton takes on Google Translate with a privacy-focused translation service",
+   "url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
+   "source": "TechCrunch",
+   "date": "2026-12-21",
+   "ts": "2026-12-21T17:42:29+00:00",
+   "summary": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models.",
+   "tag": "AI"
+  },
+  {
+   "title": "Nothing To See Here: Supreme Court Walls Off ‘The Justices’ Actions In Response To The Dobbs Leak’",
+   "url": "https://abovethelaw.com/2026/12/nothing-to-see-here-supreme-court-walls-off-the-justices-actions-in-response-to-the-dobbs-leak/",
+   "source": "Above the Law",
+   "date": "2026-12-21",
+   "ts": "2026-12-21T16:31:00+00:00",
+   "summary": "The institution that called the leak a 'singular and egregious breach' would really prefer you didn't look too closely.",
+   "tag": "Cyber"
+  },
+  {
+   "title": "Quest Diagnostics says data stolen in cyberattack affects more than 2.4 million people",
+   "url": "https://therecord.media/quest-cyberattack-data-sec",
    "source": "The Record",
-   "date": "2026-12-20",
-   "ts": "2026-12-20T16:22:00+00:00",
-   "summary": "Kirsten Davies, the nominee to be the new National Cyber Director, wasn’t taken up by Congress — and it’s unclear whether she will be before Democrats retake the majority in January.",
+   "date": "2026-12-21",
+   "ts": "2026-12-21T16:15:00+00:00",
+   "summary": "Nearly two-and-a-half million people had sensitive data stolen during a cyberattack on a key system used by Quest Diagnostics to manage medical test results, the company told the Securities and Exchange Commission.",
    "tag": "Cyber"
   },
   {
-   "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
-   "url": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
-   "source": "BleepingComputer",
-   "date": "2026-12-20",
-   "ts": "2026-12-20T15:26:44+00:00",
-   "summary": "A hacker has been sentenced to 100 months in prison for working with a Russian state-sponsored attack group to breach and disrupt systems at oil and gas infrastructure facilities in the United States.…",
+   "title": "Microsoft’s Nadella says cyber defense is becoming a ‘permanent tax’ on the world",
+   "url": "https://cyberscoop.com/satya-nadella-microsoft-ai-cyber-defense-economics-permanent-tax/",
+   "source": "CyberScoop",
+   "date": "2026-12-21",
+   "ts": "2026-12-21T15:53:57+00:00",
+   "summary": "In a year-end essay, Microsoft’s chief executive says attackers now exploit flaws faster than defenders can patch, and argues for giving defenders a “structural advantage.”",
    "tag": "Cyber"
   },
   {
-   "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
-   "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+   "title": "Coinbase discloses vendor data breach exposing KYC verification info",
+   "url": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/",
    "source": "BleepingComputer",
-   "date": "2026-12-19",
-   "ts": "2026-12-19T15:17:34+00:00",
-   "summary": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 2003 on its online store, Konami Style.…",
+   "date": "2026-12-21",
+   "ts": "2026-12-21T15:26:55+00:00",
+   "summary": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers who hacked identity verification service provider AU10TIX stole some of its customers' KYC (Know Your Customer) verification…",
+   "tag": "Cyber"
+  },
+  {
+   "title": "Hackers target Libyan state-owned telecom provider, disrupting government services",
+   "url": "https://therecord.media/libya-telecommunications-ltt-cyberattack-websites-disrupted",
+   "source": "The Record",
+   "date": "2026-12-21",
+   "ts": "2026-12-21T15:00:00+00:00",
+   "summary": "Tripoli-based Libya Telecom and Technology (LTT) and government responders said they were working to contain an attack on the company, determine its origin and fully restore affected services.",
+   "tag": "Cyber"
+  },
+  {
+   "title": "Five Big Questions (and Zero Predictions) for the U.S. Privacy, AI, and Youth Online Safety Landscape in 2027",
+   "url": "https://fpf.org/blog/five-big-questions-and-zero-predictions-for-the-u-s-privacy-ai-and-youth-online-safety-landscape-in-2027/",
+   "source": "Future of Privacy Forum",
+   "date": "2026-12-21",
+   "ts": "2026-12-21T13:45:00+00:00",
+   "summary": "Last year, we noted how intertwined privacy, youth, and AI policy debates had become. A year later, the lines between them are harder to find at all. More enforcement actions now allege privacy violations, deceptive…",
+   "tag": "AI"
+  },
+  {
+   "title": "Nestlé data breach exposed information of 1 million accounts",
+   "url": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/",
+   "source": "BleepingComputer",
+   "date": "2026-12-21",
+   "ts": "2026-12-21T12:56:24+00:00",
+   "summary": "Breach notification service Have I Been Pwned (HIBP) says attackers who breached the systems of Swiss food and beverage giant Nestlé stole the email addresses and other personal information of more than 1 million…",
    "tag": "Cyber"
   },
   {
@@ -97,60 +151,6 @@
    "ts": "2026-12-18T20:11:08+00:00",
    "summary": "Congress has handed the president control over the U.S. Copyright Office, a change that big entertainment and publishing companies have been pushing for more than a decade, and that EFF has opposed just as long. The…",
    "tag": "IP"
-  },
-  {
-   "title": "FPF Roundtable Looks Inside AI Agents to Map Privacy Risks and Safeguards",
-   "url": "https://fpf.org/blog/fpf-roundtable-looks-inside-ai-agents-to-map-privacy-risks-and-safeguards/",
-   "source": "Future of Privacy Forum",
-   "date": "2026-12-18",
-   "ts": "2026-12-18T19:39:51+00:00",
-   "summary": "On December 15, 2026, the FPF Center for Artificial Intelligence held the second session of its four-part virtual roundtable series on agentic AI. In this roundtable, Agentic Data Flows: A Closer Look at Data Realities…",
-   "tag": "AI"
-  },
-  {
-   "title": "Microsoft joins tech industry push for faster post-quantum encryption adoption",
-   "url": "https://cyberscoop.com/microsoft-accelerates-post-quantum-cryptography-2027-linux-foundation/",
-   "source": "CyberScoop",
-   "date": "2026-12-18",
-   "ts": "2026-12-18T17:00:00+00:00",
-   "summary": "Citing an AI-accelerated threat landscape, Microsoft moves up its migration deadline to the end of 2027 and joins a Linux Foundation alliance to standardize the switch.",
-   "tag": "AI"
-  },
-  {
-   "title": "Reclaiming Control: We’ve Launched a Zine!",
-   "url": "https://www.eff.org/deeplinks/2026/12/reclaiming-control-weve-launched-zine",
-   "source": "EFF",
-   "date": "2026-12-18",
-   "ts": "2026-12-18T16:46:21+00:00",
-   "summary": "We’ve launched a zine! That might sound like an anachronism at a time when all our essential services are being moved online—but this is exactly why we’re doing it. The zine was first presented earlier this year in…",
-   "tag": "Privacy"
-  },
-  {
-   "title": "New FPF Report Examines State AI Legislative Landscape & What’s Ahead in 2027",
-   "url": "https://fpf.org/press-releases/new-fpf-report-examines-state-ai-legislative-landscape-whats-ahead-in-2027/",
-   "source": "Future of Privacy Forum",
-   "date": "2026-12-18",
-   "ts": "2026-12-18T16:37:38+00:00",
-   "summary": "New analysis looks at policy trends, including a bipartisan interest in chatbots and how states are shifting to distinct regulatory models, along with federal-state dynamics WASHINGTON, D.C. – The Future of Privacy…",
-   "tag": "AI"
-  },
-  {
-   "title": "An Illinois Judge Throws The AI Baby Out With The Bathwater",
-   "url": "https://abovethelaw.com/2026/12/an-illinois-judge-throws-the-ai-baby-out-with-the-bathwater/",
-   "source": "Above the Law",
-   "date": "2026-12-17",
-   "ts": "2026-12-17T23:16:00+00:00",
-   "summary": "Arguments should be evaluated on their merits, not on where they came from.",
-   "tag": "AI"
-  },
-  {
-   "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
-   "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
-   "source": "TechCrunch",
-   "date": "2026-12-17",
-   "ts": "2026-12-17T22:16:36+00:00",
-   "summary": "The chatbot allegedly encouraged a 27-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
-   "tag": "AI"
   },
   {
    "title": "Law Firm Presidio Legal Launches AI-Assisted Venture Financing Portal Built with Tech from August",
