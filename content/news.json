@@ -1,30 +1,93 @@
 {
- "fetched": "2026-12-21 20:32 UTC",
+ "fetched": "2026-12-22 10:32 UTC",
  "status": {
   "LawSites": "ok 4",
   "Artificial Lawyer": "ok 4",
   "EFF": "ok 4",
   "Future of Privacy Forum": "ok 4",
   "The Record": "ok 4",
-  "Krebs on Security": "ok 1",
+  "Krebs on Security": "ok 2",
   "CyberScoop": "ok 4",
   "BleepingComputer": "ok 4",
   "Dark Reading": "ok 4",
   "Lawfare": "ok 0",
   "FTC": "FAILED (HTTPError); kept 0",
-  "The Verge": "ok 3",
+  "The Verge": "ok 4",
   "TechCrunch": "ok 1",
-  "Above the Law": "ok 2"
+  "Above the Law": "ok 3"
  },
  "items": [
   {
-   "title": "The AI-powered attack wave is real, but it’s built on old mistakes",
-   "url": "https://cyberscoop.com/ai-powered-cyberattacks-artex-cyberstrike-ai-xalgorix-security-hygiene/",
+   "title": "US charges ShinyHunters members of operating BreachForums hacker forum",
+   "url": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/",
+   "source": "BleepingComputer",
+   "date": "2026-12-22",
+   "ts": "2026-12-22T09:01:11+00:00",
+   "summary": "The US Department of Justice announced charges against two French nationals for their involvement in the ShinyHunters extortion group and for operating the BreachForums cybercrime forum.…",
+   "tag": "Cyber"
+  },
+  {
+   "title": "In This Challenge, We All Win",
+   "url": "https://www.eff.org/deeplinks/2026/12/challenge-we-all-win",
+   "source": "EFF",
+   "date": "2026-12-22",
+   "ts": "2026-12-22T08:06:07+00:00",
+   "summary": "We are at an inflection point of extraordinary technological possibility and peril— exactly what EFF was purpose-built to tackle. All we need is you on our side. Donate TODAY Join THE MOVEMENT FOR PRIVACY & FREE…",
+   "tag": "Privacy"
+  },
+  {
+   "title": "Law Firm AI Procurement Strategy: No Easy Button",
+   "url": "https://abovethelaw.com/2026/12/law-firm-ai-procurement-strategy-no-easy-button/",
+   "source": "Above the Law",
+   "date": "2026-12-21",
+   "ts": "2026-12-21T23:15:00+00:00",
+   "summary": "Know what the exit costs before you sign, not after. Don’t let any one tool become so embedded that switching means starting over.",
+   "tag": "AI"
+  },
+  {
+   "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
+   "url": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
+   "source": "Krebs on Security",
+   "date": "2026-12-21",
+   "ts": "2026-12-21T23:05:56+00:00",
+   "summary": "The Department of Justice (DOJ) today unsealed an indictment against two French nationals wanted for alleged involvement with ShinyHunters, a prolific data theft and cyber extortion group. Meanwhile, the alleged leader…",
+   "tag": "Cyber"
+  },
+  {
+   "title": "Yazio data breach exposes personal data of 26.5 million users",
+   "url": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
+   "source": "BleepingComputer",
+   "date": "2026-12-21",
+   "ts": "2026-12-21T23:00:16+00:00",
+   "summary": "Calorie-tracking app Yazio has suffered a data breach in an internal data analytics environment, exposing the personal information of more than 26 million users.…",
+   "tag": "Privacy"
+  },
+  {
+   "title": "Congress approves warrantless surveillance — but swears change is coming",
+   "url": "https://www.theverge.com/tech/1060653/fisa-section-702-extension-passed",
+   "source": "The Verge",
+   "date": "2026-12-21",
+   "ts": "2026-12-21T22:41:50+00:00",
+   "summary": "After a long, drawn-out battle and a late-night vote, Congress finally succeeded in reauthorizing Section 702 of the Foreign Intelligence Surveillance Act, a controversial spying authority that lets the federal…",
+   "tag": "Privacy"
+  },
+  {
+   "title": "1Password Breach Illustrates the Dangers of Fake Interviews",
+   "url": "https://www.darkreading.com/cyberattacks-data-breaches/1password-breach-dangers-fake-interviews",
+   "source": "Dark Reading",
+   "date": "2026-12-21",
+   "ts": "2026-12-21T21:48:37+00:00",
+   "summary": "A phony \"live coding challenge\" posed to a developer shows how attackers can jump from personal devices to the corporate network in just a few steps.",
+   "tag": "Cyber"
+  },
+  {
+   "title": "Section 702 spying powers re-upped temporarily, with some changes and an uncertain future",
+   "url": "https://cyberscoop.com/fisa-section-702-temporary-six-month-reauthorization-june-2027/",
    "source": "CyberScoop",
    "date": "2026-12-21",
-   "ts": "2026-12-21T19:59:49+00:00",
-   "summary": "Open-source AI hacking frameworks are speeding up attacks on outdated, insecure systems. Yet, defenders who keep up with basic security hygiene can blunt much of the damage.",
-   "tag": "AI"
+   "ts": "2026-12-21T20:35:50+00:00",
+   "summary": "The authorization goes through June, putting a more lasting overhaul in the hands of Democrats.",
+   "tag": "Cyber"
   },
   {
    "title": "Victory! New York Governor Vetoes Threat to the Open Web",
@@ -72,33 +135,6 @@
    "tag": "Cyber"
   },
   {
-   "title": "Microsoft’s Nadella says cyber defense is becoming a ‘permanent tax’ on the world",
-   "url": "https://cyberscoop.com/satya-nadella-microsoft-ai-cyber-defense-economics-permanent-tax/",
-   "source": "CyberScoop",
-   "date": "2026-12-21",
-   "ts": "2026-12-21T15:53:57+00:00",
-   "summary": "In a year-end essay, Microsoft’s chief executive says attackers now exploit flaws faster than defenders can patch, and argues for giving defenders a “structural advantage.”",
-   "tag": "Cyber"
-  },
-  {
-   "title": "Coinbase discloses vendor data breach exposing KYC verification info",
-   "url": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/",
-   "source": "BleepingComputer",
-   "date": "2026-12-21",
-   "ts": "2026-12-21T15:26:55+00:00",
-   "summary": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers who hacked identity verification service provider AU10TIX stole some of its customers' KYC (Know Your Customer) verification…",
-   "tag": "Cyber"
-  },
-  {
-   "title": "Hackers target Libyan state-owned telecom provider, disrupting government services",
-   "url": "https://therecord.media/libya-telecommunications-ltt-cyberattack-websites-disrupted",
-   "source": "The Record",
-   "date": "2026-12-21",
-   "ts": "2026-12-21T15:00:00+00:00",
-   "summary": "Tripoli-based Libya Telecom and Technology (LTT) and government responders said they were working to contain an attack on the company, determine its origin and fully restore affected services.",
-   "tag": "Cyber"
-  },
-  {
    "title": "Five Big Questions (and Zero Predictions) for the U.S. Privacy, AI, and Youth Online Safety Landscape in 2027",
    "url": "https://fpf.org/blog/five-big-questions-and-zero-predictions-for-the-u-s-privacy-ai-and-youth-online-safety-landscape-in-2027/",
    "source": "Future of Privacy Forum",
@@ -106,15 +142,6 @@
    "ts": "2026-12-21T13:45:00+00:00",
    "summary": "Last year, we noted how intertwined privacy, youth, and AI policy debates had become. A year later, the lines between them are harder to find at all. More enforcement actions now allege privacy violations, deceptive…",
    "tag": "AI"
-  },
-  {
-   "title": "Nestlé data breach exposed information of 1 million accounts",
-   "url": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/",
-   "source": "BleepingComputer",
-   "date": "2026-12-21",
-   "ts": "2026-12-21T12:56:24+00:00",
-   "summary": "Breach notification service Have I Been Pwned (HIBP) says attackers who breached the systems of Swiss food and beverage giant Nestlé stole the email addresses and other personal information of more than 1 million…",
-   "tag": "Cyber"
   },
   {
    "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
@@ -126,15 +153,6 @@
    "tag": "AI"
   },
   {
-   "title": "Defense Firms: We Gotta Mind The Gap",
-   "url": "https://abovethelaw.com/2026/12/defense-firms-we-gotta-mind-the-gap/",
-   "source": "Above the Law",
-   "date": "2026-12-18",
-   "ts": "2026-12-18T22:15:00+00:00",
-   "summary": "For defense firms that bill by the hour, technology and AI decrease billable time and profit.",
-   "tag": "AI"
-  },
-  {
    "title": "Hackers Hit 2 Polish Energy Companies, Cause Disruption",
    "url": "https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption",
    "source": "Dark Reading",
@@ -142,15 +160,6 @@
    "ts": "2026-12-18T21:36:22+00:00",
    "summary": "Governments are warning that major attacks on critical infrastructure targets like Poland's will grow more and more common in the AI era.",
    "tag": "AI"
-  },
-  {
-   "title": "The Copyright Office Belongs in a Library, Not in the President’s Hands",
-   "url": "https://www.eff.org/deeplinks/2026/12/copyright-office-belongs-library-not-presidents-hands",
-   "source": "EFF",
-   "date": "2026-12-18",
-   "ts": "2026-12-18T20:11:08+00:00",
-   "summary": "Congress has handed the president control over the U.S. Copyright Office, a change that big entertainment and publishing companies have been pushing for more than a decade, and that EFF has opposed just as long. The…",
-   "tag": "IP"
   },
   {
    "title": "Law Firm Presidio Legal Launches AI-Assisted Venture Financing Portal Built with Tech from August",
@@ -169,15 +178,6 @@
    "ts": "2026-12-17T11:15:46+00:00",
    "summary": "Artificial Lawyer is about to go on editorial holiday until January 6th, but before then here are some thoughts on what were the most important...",
    "tag": "Legal tech"
-  },
-  {
-   "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
-   "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
-   "source": "Krebs on Security",
-   "date": "2026-12-16",
-   "ts": "2026-12-16T03:00:29+00:00",
-   "summary": "The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Security experts warn…",
-   "tag": "AI"
   }
  ]
 }
