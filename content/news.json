@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-22 10:32 UTC",
+ "fetched": "2026-12-22 20:32 UTC",
  "status": {
   "LawSites": "ok 4",
   "Artificial Lawyer": "ok 4",
@@ -10,15 +10,78 @@
   "CyberScoop": "ok 4",
   "BleepingComputer": "ok 4",
   "Dark Reading": "ok 4",
-  "Lawfare": "ok 0",
+  "Lawfare": "ok 1",
   "FTC": "FAILED (HTTPError); kept 0",
-  "The Verge": "ok 4",
-  "TechCrunch": "ok 1",
-  "Above the Law": "ok 3"
+  "The Verge": "ok 3",
+  "TechCrunch": "ok 2",
+  "Above the Law": "ok 4"
  },
  "items": [
   {
-   "title": "US charges ShinyHunters members of operating BreachForums hacker forum",
+   "title": "AI agents are accelerating cyberattacks against states. Can they keep up?",
+   "url": "https://statescoop.com/ai-agents-are-accelerating-cyberattacks-against-states-can-they-keep-up/",
+   "source": "CyberScoop",
+   "date": "2026-12-22",
+   "ts": "2026-12-22T19:43:22+00:00",
+   "summary": "",
+   "tag": "AI"
+  },
+  {
+   "title": "Can AI Skills Save Law Students From Biglaw’s AI Hiring Squeeze?",
+   "url": "https://abovethelaw.com/2026/12/can-ai-skills-save-law-students-from-biglaws-ai-hiring-squeeze/",
+   "source": "Above the Law",
+   "date": "2026-12-22",
+   "ts": "2026-12-22T19:32:00+00:00",
+   "summary": "The very technology threatening traditional associate work could help graduates land coveted jobs.",
+   "tag": "AI"
+  },
+  {
+   "title": "Guitar Center says 4.3 million had payment card info stolen during Black Friday breach",
+   "url": "https://therecord.media/guitar-center-says-credit-cards-stolen-data-breach",
+   "source": "The Record",
+   "date": "2026-12-22",
+   "ts": "2026-12-22T18:51:00+00:00",
+   "summary": "The California-based company filed breach notifications in four states telling victims that it suffered a cyberattack on its e-commerce system on November 27. Most of the payment cards appeared to have already expired…",
+   "tag": "Cyber"
+  },
+  {
+   "title": "FTC sues Roblox, alleging it failed to protect children from predators",
+   "url": "https://therecord.media/ftc-sues-roblox-arguing-it-failed-to-protect-children",
+   "source": "The Record",
+   "date": "2026-12-22",
+   "ts": "2026-12-22T18:14:00+00:00",
+   "summary": "At the heart of the complaint are the chat features central to Roblox’s gameplay, which allow users to interact with other players.",
+   "tag": "Cyber"
+  },
+  {
+   "title": "USPS confirms cyberattack after extortion group claims theft of customer, employee data",
+   "url": "https://cyberscoop.com/usps-confirms-cyberattack-the-cabal-extortion-group-data-theft/",
+   "source": "CyberScoop",
+   "date": "2026-12-22",
+   "ts": "2026-12-22T17:49:30+00:00",
+   "summary": "The U.S. Postal Service says it contained an intrusion and kept holiday operations running after a new extortion group known as The Cabal claimed to have stolen internal databases and user records.",
+   "tag": "Cyber"
+  },
+  {
+   "title": "Scaling Laws: Tenn. AG Jonathan Skrmetti on the Role of AGs in Governing AI",
+   "url": "https://www.lawfaremedia.org/article/scaling-laws--tenn.-ag-jonathan-skrmetti-on-the-role-of-ags-in-governing-ai",
+   "source": "Lawfare",
+   "date": "2026-12-22",
+   "ts": "2026-12-22T16:11:04+00:00",
+   "summary": "Tennessee Attorney General Jonathan Skrmetti joins Kevin Frazier, Director of the AI Innovation and Law Program at the University of Texas, for a conversation on how AGs have historically attempted to fill regulatory…",
+   "tag": "AI"
+  },
+  {
+   "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+   "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+   "source": "TechCrunch",
+   "date": "2026-12-22",
+   "ts": "2026-12-22T13:33:18+00:00",
+   "summary": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
+   "tag": "AI"
+  },
+  {
+   "title": "US charges ShinyHunters members with operating BreachForums hacker forum",
    "url": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/",
    "source": "BleepingComputer",
    "date": "2026-12-22",
@@ -81,15 +144,6 @@
    "tag": "Cyber"
   },
   {
-   "title": "Section 702 spying powers re-upped temporarily, with some changes and an uncertain future",
-   "url": "https://cyberscoop.com/fisa-section-702-temporary-six-month-reauthorization-june-2027/",
-   "source": "CyberScoop",
-   "date": "2026-12-21",
-   "ts": "2026-12-21T20:35:50+00:00",
-   "summary": "The authorization goes through June, putting a more lasting overhaul in the hands of Democrats.",
-   "tag": "Cyber"
-  },
-  {
    "title": "Victory! New York Governor Vetoes Threat to the Open Web",
    "url": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web",
    "source": "EFF",
@@ -105,60 +159,6 @@
    "date": "2026-12-21",
    "ts": "2026-12-21T17:59:26+00:00",
    "summary": "Author: Paige Garvin, FPF Communications Intern In 2026, FPF expanded its work across key areas of data governance, advancing activities across a broad range of issues including artificial intelligence, youth privacy…",
-   "tag": "AI"
-  },
-  {
-   "title": "Proton takes on Google Translate with a privacy-focused translation service",
-   "url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
-   "source": "TechCrunch",
-   "date": "2026-12-21",
-   "ts": "2026-12-21T17:42:29+00:00",
-   "summary": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models.",
-   "tag": "AI"
-  },
-  {
-   "title": "Nothing To See Here: Supreme Court Walls Off ‘The Justices’ Actions In Response To The Dobbs Leak’",
-   "url": "https://abovethelaw.com/2026/12/nothing-to-see-here-supreme-court-walls-off-the-justices-actions-in-response-to-the-dobbs-leak/",
-   "source": "Above the Law",
-   "date": "2026-12-21",
-   "ts": "2026-12-21T16:31:00+00:00",
-   "summary": "The institution that called the leak a 'singular and egregious breach' would really prefer you didn't look too closely.",
-   "tag": "Cyber"
-  },
-  {
-   "title": "Quest Diagnostics says data stolen in cyberattack affects more than 2.4 million people",
-   "url": "https://therecord.media/quest-cyberattack-data-sec",
-   "source": "The Record",
-   "date": "2026-12-21",
-   "ts": "2026-12-21T16:15:00+00:00",
-   "summary": "Nearly two-and-a-half million people had sensitive data stolen during a cyberattack on a key system used by Quest Diagnostics to manage medical test results, the company told the Securities and Exchange Commission.",
-   "tag": "Cyber"
-  },
-  {
-   "title": "Five Big Questions (and Zero Predictions) for the U.S. Privacy, AI, and Youth Online Safety Landscape in 2027",
-   "url": "https://fpf.org/blog/five-big-questions-and-zero-predictions-for-the-u-s-privacy-ai-and-youth-online-safety-landscape-in-2027/",
-   "source": "Future of Privacy Forum",
-   "date": "2026-12-21",
-   "ts": "2026-12-21T13:45:00+00:00",
-   "summary": "Last year, we noted how intertwined privacy, youth, and AI policy debates had become. A year later, the lines between them are harder to find at all. More enforcement actions now allege privacy violations, deceptive…",
-   "tag": "AI"
-  },
-  {
-   "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
-   "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
-   "source": "The Verge",
-   "date": "2026-12-18",
-   "ts": "2026-12-18T22:37:33+00:00",
-   "summary": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the…",
-   "tag": "AI"
-  },
-  {
-   "title": "Hackers Hit 2 Polish Energy Companies, Cause Disruption",
-   "url": "https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption",
-   "source": "Dark Reading",
-   "date": "2026-12-18",
-   "ts": "2026-12-18T21:36:22+00:00",
-   "summary": "Governments are warning that major attacks on critical infrastructure targets like Poland's will grow more and more common in the AI era.",
    "tag": "AI"
   },
   {
