@@ -1,10 +1,10 @@
 {
- "fetched": "2026-12-22 15:31 ET",
+ "fetched": "2026-12-23 05:31 ET",
  "status": {
-  "coalition": "ok 75",
+  "coalition": "ok 74",
   "luma:cal-Slf1iP6ecIGwbim": "ok 3",
   "luma:cal-emQFVlpgfBmiF0S": "ok 1",
-  "bba": "ok 2",
+  "bba": "ok 3",
   "berkman": "FAILED (RuntimeError); kept 0 from last run"
  },
  "events": [
@@ -28,6 +28,18 @@
    "venue": "See event page",
    "cost": "See event page",
    "url": "https://bostonbar.my.site.com/LightningMemberPortal/eventapi__router?event=a1Yj2000000JVhd",
+   "source": "bba",
+   "tier": "boston",
+   "source_key": "bba"
+  },
+  {
+   "date": "2027-02-12",
+   "time": "12–1pm",
+   "name": "Higher Ed 101: Student Privacy, Disability Accommodations, and Mental Health",
+   "host": "Boston Bar Association",
+   "venue": "See event page",
+   "cost": "See event page",
+   "url": "https://bostonbar.my.site.com/LightningMemberPortal/eventapi__router?event=a1Yj2000000A8nV",
    "source": "bba",
    "tier": "boston",
    "source_key": "bba"

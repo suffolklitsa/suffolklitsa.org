@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-22 20:32 UTC",
+ "fetched": "2026-12-23 10:31 UTC",
  "status": {
   "LawSites": "ok 4",
   "Artificial Lawyer": "ok 4",
@@ -17,6 +17,60 @@
   "Above the Law": "ok 4"
  },
  "items": [
+  {
+   "title": "Man pleads guilty to laundering crypto stolen in $190 million heist",
+   "url": "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/",
+   "source": "BleepingComputer",
+   "date": "2026-12-23",
+   "ts": "2026-12-23T08:30:49+00:00",
+   "summary": "A dual Israeli-Russian citizen has pleaded guilty to laundering nearly $3 million he stole in August 2022 in the Nomad Bridge cryptocurrency heist, one of the largest hacks in DeFi (decentralized finance) history.…",
+   "tag": "Cyber"
+  },
+  {
+   "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
+   "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
+   "source": "BleepingComputer",
+   "date": "2026-12-22",
+   "ts": "2026-12-22T22:32:06+00:00",
+   "summary": "Sompo Japan Insurance said a cybersecurity incident disclosed earlier this month may have exposed up to 27.57 million customer data records.…",
+   "tag": "Cyber"
+  },
+  {
+   "title": "Alleged ShinyHunters Members, BreachForums Founders Indicted",
+   "url": "https://www.darkreading.com/cyberattacks-data-breaches/alleged-shinyhunters-hackers-breachforums-founders-indicted",
+   "source": "Dark Reading",
+   "date": "2026-12-22",
+   "ts": "2026-12-22T22:27:55+00:00",
+   "summary": "Two French nationals will face trial for allegedly playing key roles in ShinyHunters' extortion schemes and running the BreachForums cybercrime marketplace.",
+   "tag": "Cyber"
+  },
+  {
+   "title": "EFF to 8th Circuit: South Dakota Law Criminalizing Online Abortion Speech is Unlawful and Unconstitutional",
+   "url": "https://www.eff.org/deeplinks/2026/12/eff-8th-circuit-south-dakota-law-criminalizing-online-abortion-speech-unlawful-and",
+   "source": "EFF",
+   "date": "2026-12-22",
+   "ts": "2026-12-22T22:04:26+00:00",
+   "summary": "In a world where access to abortion is under attack, the internet has become one of the last places many people can turn for safe, accurate information about reproductive healthcare. This month, EFF joined the Digital…",
+   "tag": "Privacy"
+  },
+  {
+   "title": "Clio’s Joshua Lenon on what the 2026 Legal Trends Report Reveals about AI’s ROI for Law Firms",
+   "url": "https://www.lawnext.com/2026/12/clios-joshua-lenon-on-what-the-2026-legal-trends-report-reveals-about-ais-roi-for-law-firms.html",
+   "source": "LawSites",
+   "date": "2026-12-22",
+   "ts": "2026-12-22T21:32:28+00:00",
+   "summary": "Law firms using Clio’s AI tools are earning more per lawyer, billing more hours and collecting more of what they bill, according to Clio’s 2026 Legal Trends Report. In this episode of LawNext, recorded live at ClioCon…",
+   "tag": "AI"
+  },
+  {
+   "title": "Section 702: Reauthorized But Still Needs a Warrant Requirement",
+   "url": "https://www.eff.org/deeplinks/2026/12/section-702-reauthorized-still-needs-warrant-requirement",
+   "source": "EFF",
+   "date": "2026-12-22",
+   "ts": "2026-12-22T21:32:12+00:00",
+   "summary": "Days before it adjourned for the year, Congress passed a short-term reauthorization of Section 702 of the Foreign Intelligence Surveillance Act (FISA), the invasive spying program that sweeps up the emails, texts, and…",
+   "tag": "Privacy"
+  },
   {
    "title": "AI agents are accelerating cyberattacks against states. Can they keep up?",
    "url": "https://statescoop.com/ai-agents-are-accelerating-cyberattacks-against-states-can-they-keep-up/",
@@ -81,33 +135,6 @@
    "tag": "AI"
   },
   {
-   "title": "US charges ShinyHunters members with operating BreachForums hacker forum",
-   "url": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/",
-   "source": "BleepingComputer",
-   "date": "2026-12-22",
-   "ts": "2026-12-22T09:01:11+00:00",
-   "summary": "The US Department of Justice announced charges against two French nationals for their involvement in the ShinyHunters extortion group and for operating the BreachForums cybercrime forum.…",
-   "tag": "Cyber"
-  },
-  {
-   "title": "In This Challenge, We All Win",
-   "url": "https://www.eff.org/deeplinks/2026/12/challenge-we-all-win",
-   "source": "EFF",
-   "date": "2026-12-22",
-   "ts": "2026-12-22T08:06:07+00:00",
-   "summary": "We are at an inflection point of extraordinary technological possibility and peril— exactly what EFF was purpose-built to tackle. All we need is you on our side. Donate TODAY Join THE MOVEMENT FOR PRIVACY & FREE…",
-   "tag": "Privacy"
-  },
-  {
-   "title": "Law Firm AI Procurement Strategy: No Easy Button",
-   "url": "https://abovethelaw.com/2026/12/law-firm-ai-procurement-strategy-no-easy-button/",
-   "source": "Above the Law",
-   "date": "2026-12-21",
-   "ts": "2026-12-21T23:15:00+00:00",
-   "summary": "Know what the exit costs before you sign, not after. Don’t let any one tool become so embedded that switching means starting over.",
-   "tag": "AI"
-  },
-  {
    "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
    "url": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
    "source": "Krebs on Security",
@@ -115,15 +142,6 @@
    "ts": "2026-12-21T23:05:56+00:00",
    "summary": "The Department of Justice (DOJ) today unsealed an indictment against two French nationals wanted for alleged involvement with ShinyHunters, a prolific data theft and cyber extortion group. Meanwhile, the alleged leader…",
    "tag": "Cyber"
-  },
-  {
-   "title": "Yazio data breach exposes personal data of 26.5 million users",
-   "url": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
-   "source": "BleepingComputer",
-   "date": "2026-12-21",
-   "ts": "2026-12-21T23:00:16+00:00",
-   "summary": "Calorie-tracking app Yazio has suffered a data breach in an internal data analytics environment, exposing the personal information of more than 26 million users.…",
-   "tag": "Privacy"
   },
   {
    "title": "Congress approves warrantless surveillance — but swears change is coming",
@@ -144,30 +162,12 @@
    "tag": "Cyber"
   },
   {
-   "title": "Victory! New York Governor Vetoes Threat to the Open Web",
-   "url": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web",
-   "source": "EFF",
-   "date": "2026-12-21",
-   "ts": "2026-12-21T18:54:10+00:00",
-   "summary": "New York’s Stealth Crawler Protection Act, a bill that would have made it impossible for automated tools to gather information from the public web without disclosing the identity and purpose of the people behind the…",
-   "tag": "Privacy"
-  },
-  {
    "title": "Year in Review 2026",
    "url": "https://fpf.org/blog/year-in-review-2026/",
    "source": "Future of Privacy Forum",
    "date": "2026-12-21",
    "ts": "2026-12-21T17:59:26+00:00",
    "summary": "Author: Paige Garvin, FPF Communications Intern In 2026, FPF expanded its work across key areas of data governance, advancing activities across a broad range of issues including artificial intelligence, youth privacy…",
-   "tag": "AI"
-  },
-  {
-   "title": "Law Firm Presidio Legal Launches AI-Assisted Venture Financing Portal Built with Tech from August",
-   "url": "https://www.lawnext.com/2026/12/law-firm-presidio-legal-launches-ai-assisted-venture-financing-portal-built-with-tech-from-august.html",
-   "source": "LawSites",
-   "date": "2026-12-17",
-   "ts": "2026-12-17T17:07:26+00:00",
-   "summary": "Presidio Legal, a San Francisco-based law firm that represents venture-backed startups, today launched an AI-assisted portal that lets founders submit the details of a financing round and get draft documents faster. The…",
    "tag": "AI"
   },
   {
