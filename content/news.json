@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-23 10:31 UTC",
+ "fetched": "2026-12-23 20:31 UTC",
  "status": {
   "LawSites": "ok 4",
   "Artificial Lawyer": "ok 4",
@@ -10,30 +10,102 @@
   "CyberScoop": "ok 4",
   "BleepingComputer": "ok 4",
   "Dark Reading": "ok 4",
-  "Lawfare": "ok 1",
+  "Lawfare": "ok 0",
   "FTC": "FAILED (HTTPError); kept 0",
   "The Verge": "ok 3",
-  "TechCrunch": "ok 2",
+  "TechCrunch": "ok 3",
   "Above the Law": "ok 4"
  },
  "items": [
   {
-   "title": "Man pleads guilty to laundering crypto stolen in $190 million heist",
-   "url": "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/",
+   "title": "Australian agencies pause online services over holidays to thwart hackers",
+   "url": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
    "source": "BleepingComputer",
    "date": "2026-12-23",
-   "ts": "2026-12-23T08:30:49+00:00",
-   "summary": "A dual Israeli-Russian citizen has pleaded guilty to laundering nearly $3 million he stole in August 2022 in the Nomad Bridge cryptocurrency heist, one of the largest hacks in DeFi (decentralized finance) history.…",
+   "ts": "2026-12-23T20:19:22+00:00",
+   "summary": "Several Australian federal agencies are taking some online services offline over the Christmas and New Year holidays as a cybersecurity precaution.…",
    "tag": "Cyber"
   },
   {
-   "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
-   "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
-   "source": "BleepingComputer",
-   "date": "2026-12-22",
-   "ts": "2026-12-22T22:32:06+00:00",
-   "summary": "Sompo Japan Insurance said a cybersecurity incident disclosed earlier this month may have exposed up to 27.57 million customer data records.…",
+   "title": "City of Omaha confirms ransomware attack as states declare cyber emergencies",
+   "url": "https://therecord.media/omaha-cyberattack-ransomware-nebraska",
+   "source": "The Record",
+   "date": "2026-12-23",
+   "ts": "2026-12-23T20:00:00+00:00",
+   "summary": "The government of Omaha, Nebraska, confirmed it is being extorted by hackers who stole data related to the city’s nearly 500,000 residents amid a raft of incidents affecting local governments across the U.S.",
    "tag": "Cyber"
+  },
+  {
+   "title": "Law Firm Leverage: We Hardly Know You",
+   "url": "https://abovethelaw.com/2026/12/law-firm-leverage-we-hardly-know-you/",
+   "source": "Above the Law",
+   "date": "2026-12-23",
+   "ts": "2026-12-23T18:44:54+00:00",
+   "summary": "With the advent and increasing sophistication of AI, that model is challenged.",
+   "tag": "AI"
+  },
+  {
+   "title": "W3C resets all account passwords after hackers breach its systems",
+   "url": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
+   "source": "BleepingComputer",
+   "date": "2026-12-23",
+   "ts": "2026-12-23T18:33:14+00:00",
+   "summary": "The World Wide Web Consortium (W3C) disclosed a security breach that exposed account credentials, internal databases, emails, confidential documents, and source code.…",
+   "tag": "Cyber"
+  },
+  {
+   "title": "House leaders press financial industry on quantum-era encryption",
+   "url": "https://cyberscoop.com/house-leaders-press-financial-industry-on-quantum-era-encryption/",
+   "source": "CyberScoop",
+   "date": "2026-12-23",
+   "ts": "2026-12-23T18:15:10+00:00",
+   "summary": "Bipartisan leaders of the House Financial Services and Intelligence committees are urging 48 banking, payments, and digital asset trade groups to launch a \"cryptographic sprint\" toward post-quantum encryption.",
+   "tag": "Cyber"
+  },
+  {
+   "title": "Meeting the Moment: A Secure Internet Is a Free Internet",
+   "url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-secure-internet-free-internet",
+   "source": "EFF",
+   "date": "2026-12-23",
+   "ts": "2026-12-23T17:50:27+00:00",
+   "summary": "Even if you’ve only been half-paying attention, you know this has been a landmark year in computer security. We’ve seen days-long outages, the discovery of more critical security bugs than anyone knows what to do with…",
+   "tag": "Privacy"
+  },
+  {
+   "title": "Palo Alto Networks to buy offensive AI security startup Terra Security",
+   "url": "https://cyberscoop.com/palo-alto-networks-to-acquire-terra-security-agentic-offensive-ai/",
+   "source": "CyberScoop",
+   "date": "2026-12-23",
+   "ts": "2026-12-23T16:55:31+00:00",
+   "summary": "The deal would add software that attacks like a real adversary, testing for flaws faster than human teams can fix them.",
+   "tag": "AI"
+  },
+  {
+   "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+   "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+   "source": "TechCrunch",
+   "date": "2026-12-23",
+   "ts": "2026-12-23T16:43:29+00:00",
+   "summary": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
+   "tag": "AI"
+  },
+  {
+   "title": "Fidelity becomes latest UK investment platform to report data breach",
+   "url": "https://therecord.media/fidelity-uk-investment-platform-data-breach",
+   "source": "The Record",
+   "date": "2026-12-23",
+   "ts": "2026-12-23T16:30:00+00:00",
+   "summary": "The British arm of Fidelity International joins Hargreaves Lansdown and AJ Bell amid an outbreak of cyber incidents against U.K. investment platforms in the run-up to Christmas.",
+   "tag": "Cyber"
+  },
+  {
+   "title": "🐱 No AI Overview, Just the Links, Please | EFFector 38.23",
+   "url": "https://www.eff.org/deeplinks/2026/12/no-ai-overview-just-links-please-effector-3823",
+   "source": "EFF",
+   "date": "2026-12-23",
+   "ts": "2026-12-23T16:12:15+00:00",
+   "summary": "Do you ever feel like you're no longer in control of your search bar? These days, when you submit a web search using Google or Bing, you're first shown an AI summary, whether you want one or not. It would be great if…",
+   "tag": "AI"
   },
   {
    "title": "Alleged ShinyHunters Members, BreachForums Founders Indicted",
@@ -45,84 +117,12 @@
    "tag": "Cyber"
   },
   {
-   "title": "EFF to 8th Circuit: South Dakota Law Criminalizing Online Abortion Speech is Unlawful and Unconstitutional",
-   "url": "https://www.eff.org/deeplinks/2026/12/eff-8th-circuit-south-dakota-law-criminalizing-online-abortion-speech-unlawful-and",
-   "source": "EFF",
-   "date": "2026-12-22",
-   "ts": "2026-12-22T22:04:26+00:00",
-   "summary": "In a world where access to abortion is under attack, the internet has become one of the last places many people can turn for safe, accurate information about reproductive healthcare. This month, EFF joined the Digital…",
-   "tag": "Privacy"
-  },
-  {
    "title": "Clio’s Joshua Lenon on what the 2026 Legal Trends Report Reveals about AI’s ROI for Law Firms",
    "url": "https://www.lawnext.com/2026/12/clios-joshua-lenon-on-what-the-2026-legal-trends-report-reveals-about-ais-roi-for-law-firms.html",
    "source": "LawSites",
    "date": "2026-12-22",
    "ts": "2026-12-22T21:32:28+00:00",
    "summary": "Law firms using Clio’s AI tools are earning more per lawyer, billing more hours and collecting more of what they bill, according to Clio’s 2026 Legal Trends Report. In this episode of LawNext, recorded live at ClioCon…",
-   "tag": "AI"
-  },
-  {
-   "title": "Section 702: Reauthorized But Still Needs a Warrant Requirement",
-   "url": "https://www.eff.org/deeplinks/2026/12/section-702-reauthorized-still-needs-warrant-requirement",
-   "source": "EFF",
-   "date": "2026-12-22",
-   "ts": "2026-12-22T21:32:12+00:00",
-   "summary": "Days before it adjourned for the year, Congress passed a short-term reauthorization of Section 702 of the Foreign Intelligence Surveillance Act (FISA), the invasive spying program that sweeps up the emails, texts, and…",
-   "tag": "Privacy"
-  },
-  {
-   "title": "AI agents are accelerating cyberattacks against states. Can they keep up?",
-   "url": "https://statescoop.com/ai-agents-are-accelerating-cyberattacks-against-states-can-they-keep-up/",
-   "source": "CyberScoop",
-   "date": "2026-12-22",
-   "ts": "2026-12-22T19:43:22+00:00",
-   "summary": "",
-   "tag": "AI"
-  },
-  {
-   "title": "Can AI Skills Save Law Students From Biglaw’s AI Hiring Squeeze?",
-   "url": "https://abovethelaw.com/2026/12/can-ai-skills-save-law-students-from-biglaws-ai-hiring-squeeze/",
-   "source": "Above the Law",
-   "date": "2026-12-22",
-   "ts": "2026-12-22T19:32:00+00:00",
-   "summary": "The very technology threatening traditional associate work could help graduates land coveted jobs.",
-   "tag": "AI"
-  },
-  {
-   "title": "Guitar Center says 4.3 million had payment card info stolen during Black Friday breach",
-   "url": "https://therecord.media/guitar-center-says-credit-cards-stolen-data-breach",
-   "source": "The Record",
-   "date": "2026-12-22",
-   "ts": "2026-12-22T18:51:00+00:00",
-   "summary": "The California-based company filed breach notifications in four states telling victims that it suffered a cyberattack on its e-commerce system on November 27. Most of the payment cards appeared to have already expired…",
-   "tag": "Cyber"
-  },
-  {
-   "title": "FTC sues Roblox, alleging it failed to protect children from predators",
-   "url": "https://therecord.media/ftc-sues-roblox-arguing-it-failed-to-protect-children",
-   "source": "The Record",
-   "date": "2026-12-22",
-   "ts": "2026-12-22T18:14:00+00:00",
-   "summary": "At the heart of the complaint are the chat features central to Roblox’s gameplay, which allow users to interact with other players.",
-   "tag": "Cyber"
-  },
-  {
-   "title": "USPS confirms cyberattack after extortion group claims theft of customer, employee data",
-   "url": "https://cyberscoop.com/usps-confirms-cyberattack-the-cabal-extortion-group-data-theft/",
-   "source": "CyberScoop",
-   "date": "2026-12-22",
-   "ts": "2026-12-22T17:49:30+00:00",
-   "summary": "The U.S. Postal Service says it contained an intrusion and kept holiday operations running after a new extortion group known as The Cabal claimed to have stolen internal databases and user records.",
-   "tag": "Cyber"
-  },
-  {
-   "title": "Scaling Laws: Tenn. AG Jonathan Skrmetti on the Role of AGs in Governing AI",
-   "url": "https://www.lawfaremedia.org/article/scaling-laws--tenn.-ag-jonathan-skrmetti-on-the-role-of-ags-in-governing-ai",
-   "source": "Lawfare",
-   "date": "2026-12-22",
-   "ts": "2026-12-22T16:11:04+00:00",
-   "summary": "Tennessee Attorney General Jonathan Skrmetti joins Kevin Frazier, Director of the AI Innovation and Law Program at the University of Texas, for a conversation on how AGs have historically attempted to fill regulatory…",
    "tag": "AI"
   },
   {
