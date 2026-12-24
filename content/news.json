@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-24 10:31 UTC",
+ "fetched": "2026-12-24 20:31 UTC",
  "status": {
   "LawSites": "ok 4",
   "Artificial Lawyer": "ok 4",
@@ -12,63 +12,108 @@
   "Dark Reading": "ok 4",
   "Lawfare": "ok 0",
   "FTC": "FAILED (HTTPError); kept 0",
-  "The Verge": "ok 2",
+  "The Verge": "ok 4",
   "TechCrunch": "ok 3",
   "Above the Law": "ok 4"
  },
  "items": [
   {
+   "title": "Law Firms And AI Hallucinations: We’re Insured, Right?",
+   "url": "https://abovethelaw.com/2026/12/law-firms-and-ai-hallucinations-were-insured-right/",
+   "source": "Above the Law",
+   "date": "2026-12-24",
+   "ts": "2026-12-24T20:18:00+00:00",
+   "summary": "If the application representations turn out to be incorrect, the carriers could then deny coverage once a claim is made.",
+   "tag": "AI"
+  },
+  {
+   "title": "Exposed servers reveal how AI agents are going after the US government",
+   "url": "https://cyberscoop.com/exposed-servers-artex-ai-agents-target-us-government-defense-suppliers/",
+   "source": "CyberScoop",
+   "date": "2026-12-24",
+   "ts": "2026-12-24T18:55:23+00:00",
+   "summary": "Researchers uncovered a detailed record of five hacking campaigns in which humans picked the targets and AI agents did much of the work, targeting 51 US government organizations and breaking into defense suppliers.",
+   "tag": "AI"
+  },
+  {
+   "title": "Pentagon unveils new cyber strategy that highlights AI threats and opportunities",
+   "url": "https://defensescoop.com/2026/12/24/defense-department-2026-cyber-strategy-hegseth/",
+   "source": "CyberScoop",
+   "date": "2026-12-24",
+   "ts": "2026-12-24T17:36:29+00:00",
+   "summary": "The long-awaited document was signed off by Secretary of Defense Pete Hegseth.",
+   "tag": "AI"
+  },
+  {
+   "title": "Meeting the Moment: Standing Up to Online Intimidation",
+   "url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-standing-online-intimidation",
+   "source": "EFF",
+   "date": "2026-12-24",
+   "ts": "2026-12-24T17:16:02+00:00",
+   "summary": "Intellectual property is supposed to incentivize creativity and innovation by allowing artists and inventors to make money off a limited-time exclusive right to their work. Today, copyright especially is used to limit…",
+   "tag": "IP"
+  },
+  {
+   "title": "Pentagon turns to private sector to bolster offensive cyber capabilities",
+   "url": "https://therecord.media/pentagon-turns-to-private-sector-offensive-hacking",
+   "source": "The Record",
+   "date": "2026-12-24",
+   "ts": "2026-12-24T15:00:00+00:00",
+   "summary": "The move marks another significant shift by the Trump administration from the more restrained approach practiced by previous ones for fear of geopolitical blowback or online escalation between nation-states.",
+   "tag": "Cyber"
+  },
+  {
+   "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
+   "url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
+   "source": "BleepingComputer",
+   "date": "2026-12-24",
+   "ts": "2026-12-24T14:00:43+00:00",
+   "summary": "KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to KFC app users.…",
+   "tag": "Cyber"
+  },
+  {
+   "title": "As AI Finds More Flaws, Insurers Debate the Breach Risk",
+   "url": "https://www.darkreading.com/cyber-risk/ai-finds-flaws-insurers-debate-breach-risk",
+   "source": "Dark Reading",
+   "date": "2026-12-24",
+   "ts": "2026-12-24T14:00:33+00:00",
+   "summary": "The consensus is in: Artificial intelligence has driven up the number of reported vulnerabilities. But whether that will lead to more breaches is up for debate.",
+   "tag": "AI"
+  },
+  {
+   "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+   "source": "The Verge",
+   "date": "2026-12-24",
+   "ts": "2026-12-24T13:08:03+00:00",
+   "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that…",
+   "tag": "AI"
+  },
+  {
+   "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+   "source": "BleepingComputer",
+   "date": "2026-12-24",
+   "ts": "2026-12-24T13:02:50+00:00",
+   "summary": "Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers.…",
+   "tag": "AI"
+  },
+  {
+   "title": "Meta ordered to stop selling smart glasses in the Netherlands",
+   "url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
+   "source": "The Verge",
+   "date": "2026-12-24",
+   "ts": "2026-12-24T12:34:55+00:00",
+   "summary": "A Dutch court today ordered Meta to halt sales of its smart glasses across the country. The judge found that Meta failed to implement safeguards that would protect the privacy of other people, and that it violates…",
+   "tag": "Privacy"
+  },
+  {
    "title": "SpaceX confirms it imposed speed limit that cut off Ukrainian drones, two months after Musk pointed to Washington",
    "url": "https://therecord.media/spacex-confirms-it-imposed-ukraine-starlink-limits",
    "source": "The Record",
    "date": "2026-12-24",
-   "ts": "2026-12-24T00:00:00+00:00",
+   "ts": "2026-12-24T09:30:00+00:00",
    "summary": "SpaceX said Wednesday that it was behind the restrictions that cut satellite internet connections to fast-moving Ukrainian military drones in October, two months after its founder, Elon Musk, said such decisions rested…",
-   "tag": "Cyber"
-  },
-  {
-   "title": "MoneyGram agrees to $5 million settlement after 2024 cyberattack",
-   "url": "https://therecord.media/moneygram-new-york-state-5-million-settlement",
-   "source": "The Record",
-   "date": "2026-12-23",
-   "ts": "2026-12-23T21:25:00+00:00",
-   "summary": "New York state's Department of Financial Services said MoneyGram violated several cybersecurity regulations before the attack. The digital payment company said it was pleased to have resolved the lawsuit.",
-   "tag": "Cyber"
-  },
-  {
-   "title": "Casio says Yotpo breach exposed 1.35 million customer records",
-   "url": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
-   "source": "BleepingComputer",
-   "date": "2026-12-23",
-   "ts": "2026-12-23T20:56:29+00:00",
-   "summary": "Casio confirmed that a data breach at its third-party service provider Yotpo exposed information belonging to its customers.…",
-   "tag": "Cyber"
-  },
-  {
-   "title": "Australian agencies pause online services over holidays to thwart hackers",
-   "url": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
-   "source": "BleepingComputer",
-   "date": "2026-12-23",
-   "ts": "2026-12-23T20:19:22+00:00",
-   "summary": "Several Australian federal agencies are taking some online services offline over the Christmas and New Year holidays as a cybersecurity precaution.…",
-   "tag": "Cyber"
-  },
-  {
-   "title": "Law Firm Leverage: We Hardly Know You",
-   "url": "https://abovethelaw.com/2026/12/law-firm-leverage-we-hardly-know-you/",
-   "source": "Above the Law",
-   "date": "2026-12-23",
-   "ts": "2026-12-23T18:44:54+00:00",
-   "summary": "With the advent and increasing sophistication of AI, that model is challenged.",
-   "tag": "AI"
-  },
-  {
-   "title": "House leaders press financial industry on quantum-era encryption",
-   "url": "https://cyberscoop.com/house-leaders-press-financial-industry-on-quantum-era-encryption/",
-   "source": "CyberScoop",
-   "date": "2026-12-23",
-   "ts": "2026-12-23T18:15:10+00:00",
-   "summary": "Bipartisan leaders of the House Financial Services and Intelligence committees are urging 48 banking, payments, and digital asset trade groups to launch a \"cryptographic sprint\" toward post-quantum encryption.",
    "tag": "Cyber"
   },
   {
@@ -81,30 +126,12 @@
    "tag": "Privacy"
   },
   {
-   "title": "Palo Alto Networks to buy offensive AI security startup Terra Security",
-   "url": "https://cyberscoop.com/palo-alto-networks-to-acquire-terra-security-agentic-offensive-ai/",
-   "source": "CyberScoop",
-   "date": "2026-12-23",
-   "ts": "2026-12-23T16:55:31+00:00",
-   "summary": "The deal would add software that attacks like a real adversary, testing for flaws faster than human teams can fix them.",
-   "tag": "AI"
-  },
-  {
    "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
    "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
    "source": "TechCrunch",
    "date": "2026-12-23",
    "ts": "2026-12-23T16:43:29+00:00",
    "summary": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
-   "tag": "AI"
-  },
-  {
-   "title": "🐱 No AI Overview, Just the Links, Please | EFFector 38.23",
-   "url": "https://www.eff.org/deeplinks/2026/12/no-ai-overview-just-links-please-effector-3823",
-   "source": "EFF",
-   "date": "2026-12-23",
-   "ts": "2026-12-23T16:12:15+00:00",
-   "summary": "Do you ever feel like you're no longer in control of your search bar? These days, when you submit a web search using Google or Bing, you're first shown an AI summary, whether you want one or not. It would be great if…",
    "tag": "AI"
   },
   {
@@ -126,39 +153,12 @@
    "tag": "AI"
   },
   {
-   "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
-   "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
-   "source": "TechCrunch",
-   "date": "2026-12-22",
-   "ts": "2026-12-22T13:33:18+00:00",
-   "summary": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
-   "tag": "AI"
-  },
-  {
    "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
    "url": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
    "source": "Krebs on Security",
    "date": "2026-12-21",
    "ts": "2026-12-21T23:05:56+00:00",
    "summary": "The Department of Justice (DOJ) today unsealed an indictment against two French nationals wanted for alleged involvement with ShinyHunters, a prolific data theft and cyber extortion group. Meanwhile, the alleged leader…",
-   "tag": "Cyber"
-  },
-  {
-   "title": "Congress approves warrantless surveillance — but swears change is coming",
-   "url": "https://www.theverge.com/tech/1060653/fisa-section-702-extension-passed",
-   "source": "The Verge",
-   "date": "2026-12-21",
-   "ts": "2026-12-21T22:41:50+00:00",
-   "summary": "After a long, drawn-out battle and a late-night vote, Congress finally succeeded in reauthorizing Section 702 of the Foreign Intelligence Surveillance Act, a controversial spying authority that lets the federal…",
-   "tag": "Privacy"
-  },
-  {
-   "title": "1Password Breach Illustrates the Dangers of Fake Interviews",
-   "url": "https://www.darkreading.com/cyberattacks-data-breaches/1password-breach-dangers-fake-interviews",
-   "source": "Dark Reading",
-   "date": "2026-12-21",
-   "ts": "2026-12-21T21:48:37+00:00",
-   "summary": "A phony \"live coding challenge\" posed to a developer shows how attackers can jump from personal devices to the corporate network in just a few steps.",
    "tag": "Cyber"
   },
   {
