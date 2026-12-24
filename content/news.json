@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-23 20:31 UTC",
+ "fetched": "2026-12-24 10:31 UTC",
  "status": {
   "LawSites": "ok 4",
   "Artificial Lawyer": "ok 4",
@@ -12,11 +12,38 @@
   "Dark Reading": "ok 4",
   "Lawfare": "ok 0",
   "FTC": "FAILED (HTTPError); kept 0",
-  "The Verge": "ok 3",
+  "The Verge": "ok 2",
   "TechCrunch": "ok 3",
   "Above the Law": "ok 4"
  },
  "items": [
+  {
+   "title": "SpaceX confirms it imposed speed limit that cut off Ukrainian drones, two months after Musk pointed to Washington",
+   "url": "https://therecord.media/spacex-confirms-it-imposed-ukraine-starlink-limits",
+   "source": "The Record",
+   "date": "2026-12-24",
+   "ts": "2026-12-24T00:00:00+00:00",
+   "summary": "SpaceX said Wednesday that it was behind the restrictions that cut satellite internet connections to fast-moving Ukrainian military drones in October, two months after its founder, Elon Musk, said such decisions rested…",
+   "tag": "Cyber"
+  },
+  {
+   "title": "MoneyGram agrees to $5 million settlement after 2024 cyberattack",
+   "url": "https://therecord.media/moneygram-new-york-state-5-million-settlement",
+   "source": "The Record",
+   "date": "2026-12-23",
+   "ts": "2026-12-23T21:25:00+00:00",
+   "summary": "New York state's Department of Financial Services said MoneyGram violated several cybersecurity regulations before the attack. The digital payment company said it was pleased to have resolved the lawsuit.",
+   "tag": "Cyber"
+  },
+  {
+   "title": "Casio says Yotpo breach exposed 1.35 million customer records",
+   "url": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
+   "source": "BleepingComputer",
+   "date": "2026-12-23",
+   "ts": "2026-12-23T20:56:29+00:00",
+   "summary": "Casio confirmed that a data breach at its third-party service provider Yotpo exposed information belonging to its customers.…",
+   "tag": "Cyber"
+  },
   {
    "title": "Australian agencies pause online services over holidays to thwart hackers",
    "url": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
@@ -27,15 +54,6 @@
    "tag": "Cyber"
   },
   {
-   "title": "City of Omaha confirms ransomware attack as states declare cyber emergencies",
-   "url": "https://therecord.media/omaha-cyberattack-ransomware-nebraska",
-   "source": "The Record",
-   "date": "2026-12-23",
-   "ts": "2026-12-23T20:00:00+00:00",
-   "summary": "The government of Omaha, Nebraska, confirmed it is being extorted by hackers who stole data related to the city’s nearly 500,000 residents amid a raft of incidents affecting local governments across the U.S.",
-   "tag": "Cyber"
-  },
-  {
    "title": "Law Firm Leverage: We Hardly Know You",
    "url": "https://abovethelaw.com/2026/12/law-firm-leverage-we-hardly-know-you/",
    "source": "Above the Law",
@@ -43,15 +61,6 @@
    "ts": "2026-12-23T18:44:54+00:00",
    "summary": "With the advent and increasing sophistication of AI, that model is challenged.",
    "tag": "AI"
-  },
-  {
-   "title": "W3C resets all account passwords after hackers breach its systems",
-   "url": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
-   "source": "BleepingComputer",
-   "date": "2026-12-23",
-   "ts": "2026-12-23T18:33:14+00:00",
-   "summary": "The World Wide Web Consortium (W3C) disclosed a security breach that exposed account credentials, internal databases, emails, confidential documents, and source code.…",
-   "tag": "Cyber"
   },
   {
    "title": "House leaders press financial industry on quantum-era encryption",
@@ -88,15 +97,6 @@
    "ts": "2026-12-23T16:43:29+00:00",
    "summary": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
    "tag": "AI"
-  },
-  {
-   "title": "Fidelity becomes latest UK investment platform to report data breach",
-   "url": "https://therecord.media/fidelity-uk-investment-platform-data-breach",
-   "source": "The Record",
-   "date": "2026-12-23",
-   "ts": "2026-12-23T16:30:00+00:00",
-   "summary": "The British arm of Fidelity International joins Hargreaves Lansdown and AJ Bell amid an outbreak of cyber incidents against U.K. investment platforms in the run-up to Christmas.",
-   "tag": "Cyber"
   },
   {
    "title": "🐱 No AI Overview, Just the Links, Please | EFFector 38.23",
