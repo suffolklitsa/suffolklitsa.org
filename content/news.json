@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-24 20:31 UTC",
+ "fetched": "2026-12-25 10:31 UTC",
  "status": {
   "LawSites": "ok 4",
   "Artificial Lawyer": "ok 4",
@@ -17,6 +17,24 @@
   "Above the Law": "ok 4"
  },
  "items": [
+  {
+   "title": "The One About Prompt Portability When Lawyers Depart A Firm",
+   "url": "https://www.myshingle.com/2026/12/the-one-about-prompt-portability-when-lawyers-depart-a-firm/",
+   "source": "Above the Law",
+   "date": "2026-12-24",
+   "ts": "2026-12-24T21:04:00+00:00",
+   "summary": "Lawyers should take appropriate measures to preserve their rights to use AI-related resources and methodologies following departure.",
+   "tag": "AI"
+  },
+  {
+   "title": "Singapore healthcare data breach impacts 1.1 million people",
+   "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+   "source": "BleepingComputer",
+   "date": "2026-12-24",
+   "ts": "2026-12-24T20:35:45+00:00",
+   "summary": "Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack.…",
+   "tag": "AI"
+  },
   {
    "title": "Law Firms And AI Hallucinations: We’re Insured, Right?",
    "url": "https://abovethelaw.com/2026/12/law-firms-and-ai-hallucinations-were-insured-right/",
@@ -90,15 +108,6 @@
    "tag": "AI"
   },
   {
-   "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
-   "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
-   "source": "BleepingComputer",
-   "date": "2026-12-24",
-   "ts": "2026-12-24T13:02:50+00:00",
-   "summary": "Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers.…",
-   "tag": "AI"
-  },
-  {
    "title": "Meta ordered to stop selling smart glasses in the Netherlands",
    "url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
    "source": "The Verge",
@@ -133,15 +142,6 @@
    "ts": "2026-12-23T16:43:29+00:00",
    "summary": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
    "tag": "AI"
-  },
-  {
-   "title": "Alleged ShinyHunters Members, BreachForums Founders Indicted",
-   "url": "https://www.darkreading.com/cyberattacks-data-breaches/alleged-shinyhunters-hackers-breachforums-founders-indicted",
-   "source": "Dark Reading",
-   "date": "2026-12-22",
-   "ts": "2026-12-22T22:27:55+00:00",
-   "summary": "Two French nationals will face trial for allegedly playing key roles in ShinyHunters' extortion schemes and running the BreachForums cybercrime marketplace.",
-   "tag": "Cyber"
   },
   {
    "title": "Clio’s Joshua Lenon on what the 2026 Legal Trends Report Reveals about AI’s ROI for Law Firms",
