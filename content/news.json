@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-25 10:31 UTC",
+ "fetched": "2026-12-25 20:31 UTC",
  "status": {
   "LawSites": "ok 4",
   "Artificial Lawyer": "ok 4",
@@ -12,11 +12,20 @@
   "Dark Reading": "ok 4",
   "Lawfare": "ok 0",
   "FTC": "FAILED (HTTPError); kept 0",
-  "The Verge": "ok 4",
+  "The Verge": "ok 3",
   "TechCrunch": "ok 3",
   "Above the Law": "ok 4"
  },
  "items": [
+  {
+   "title": "Meeting the Moment: A Global Fight for a Free Internet",
+   "url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-global-fight-free-internet",
+   "source": "EFF",
+   "date": "2026-12-25",
+   "ts": "2026-12-25T17:01:59+00:00",
+   "summary": "The internet is global, and so is EFF’s work defending people’s rights in the digital age. Free speech and digital privacy aren’t regional perks. They are fundamental rights. Whether you’re a teenager in Sydney, a…",
+   "tag": "Privacy"
+  },
   {
    "title": "The One About Prompt Portability When Lawyers Depart A Firm",
    "url": "https://www.myshingle.com/2026/12/the-one-about-prompt-portability-when-lawyers-depart-a-firm/",
@@ -124,15 +133,6 @@
    "ts": "2026-12-24T09:30:00+00:00",
    "summary": "SpaceX said Wednesday that it was behind the restrictions that cut satellite internet connections to fast-moving Ukrainian military drones in October, two months after its founder, Elon Musk, said such decisions rested…",
    "tag": "Cyber"
-  },
-  {
-   "title": "Meeting the Moment: A Secure Internet Is a Free Internet",
-   "url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-secure-internet-free-internet",
-   "source": "EFF",
-   "date": "2026-12-23",
-   "ts": "2026-12-23T17:50:27+00:00",
-   "summary": "Even if you’ve only been half-paying attention, you know this has been a landmark year in computer security. We’ve seen days-long outages, the discovery of more critical security bugs than anyone knows what to do with…",
-   "tag": "Privacy"
   },
   {
    "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
