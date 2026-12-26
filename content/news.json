@@ -1,8 +1,8 @@
 {
- "fetched": "2026-12-26 10:31 UTC",
+ "fetched": "2026-12-26 20:31 UTC",
  "status": {
-  "LawSites": "ok 4",
-  "Artificial Lawyer": "ok 3",
+  "LawSites": "ok 3",
+  "Artificial Lawyer": "ok 2",
   "EFF": "ok 4",
   "Future of Privacy Forum": "ok 4",
   "The Record": "ok 4",
@@ -12,11 +12,29 @@
   "Dark Reading": "ok 4",
   "Lawfare": "ok 0",
   "FTC": "FAILED (HTTPError); kept 0",
-  "The Verge": "ok 3",
+  "The Verge": "ok 2",
   "TechCrunch": "ok 3",
   "Above the Law": "ok 4"
  },
  "items": [
+  {
+   "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
+   "url": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
+   "source": "BleepingComputer",
+   "date": "2026-12-26",
+   "ts": "2026-12-26T14:31:40+00:00",
+   "summary": "Kali Linux released version 2026.4, its final update of the year, introducing five new hacking tools, the GNOME 51 desktop environment, numerous security updates, and improved Kali NetHunter support for smartwatches.…",
+   "tag": "Cyber"
+  },
+  {
+   "title": "Meeting the Moment: Reclaiming Control of Your Data",
+   "url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-consumer-privacy",
+   "source": "EFF",
+   "date": "2026-12-26",
+   "ts": "2026-12-26T13:46:05+00:00",
+   "summary": "We know that managing your privacy can feel overwhelming in a world where companies are hungry for every scrap of your information. And the truth is you shouldn’t have to work so hard to protect it on your own. That’s…",
+   "tag": "Privacy"
+  },
   {
    "title": "2026 was the year AI pace-quitting became a thing",
    "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
@@ -81,30 +99,12 @@
    "tag": "AI"
   },
   {
-   "title": "Meeting the Moment: Standing Up to Online Intimidation",
-   "url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-standing-online-intimidation",
-   "source": "EFF",
-   "date": "2026-12-24",
-   "ts": "2026-12-24T17:16:02+00:00",
-   "summary": "Intellectual property is supposed to incentivize creativity and innovation by allowing artists and inventors to make money off a limited-time exclusive right to their work. Today, copyright especially is used to limit…",
-   "tag": "IP"
-  },
-  {
    "title": "Pentagon turns to private sector to bolster offensive cyber capabilities",
    "url": "https://therecord.media/pentagon-turns-to-private-sector-offensive-hacking",
    "source": "The Record",
    "date": "2026-12-24",
    "ts": "2026-12-24T15:00:00+00:00",
    "summary": "The move marks another significant shift by the Trump administration from the more restrained approach practiced by previous ones for fear of geopolitical blowback or online escalation between nation-states.",
-   "tag": "Cyber"
-  },
-  {
-   "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
-   "url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
-   "source": "BleepingComputer",
-   "date": "2026-12-24",
-   "ts": "2026-12-24T14:00:43+00:00",
-   "summary": "KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to KFC app users.…",
    "tag": "Cyber"
   },
   {
