@@ -1,12 +1,12 @@
 {
- "fetched": "2026-12-25 20:31 UTC",
+ "fetched": "2026-12-26 10:31 UTC",
  "status": {
   "LawSites": "ok 4",
-  "Artificial Lawyer": "ok 4",
+  "Artificial Lawyer": "ok 3",
   "EFF": "ok 4",
   "Future of Privacy Forum": "ok 4",
   "The Record": "ok 4",
-  "Krebs on Security": "ok 2",
+  "Krebs on Security": "ok 1",
   "CyberScoop": "ok 4",
   "BleepingComputer": "ok 4",
   "Dark Reading": "ok 4",
@@ -17,6 +17,15 @@
   "Above the Law": "ok 4"
  },
  "items": [
+  {
+   "title": "2026 was the year AI pace-quitting became a thing",
+   "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+   "source": "TechCrunch",
+   "date": "2026-12-25",
+   "ts": "2026-12-25T23:25:29+00:00",
+   "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+   "tag": "AI"
+  },
   {
    "title": "Meeting the Moment: A Global Fight for a Free Internet",
    "url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-global-fight-free-internet",
@@ -133,15 +142,6 @@
    "ts": "2026-12-24T09:30:00+00:00",
    "summary": "SpaceX said Wednesday that it was behind the restrictions that cut satellite internet connections to fast-moving Ukrainian military drones in October, two months after its founder, Elon Musk, said such decisions rested…",
    "tag": "Cyber"
-  },
-  {
-   "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-   "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
-   "source": "TechCrunch",
-   "date": "2026-12-23",
-   "ts": "2026-12-23T16:43:29+00:00",
-   "summary": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
-   "tag": "AI"
   },
   {
    "title": "Clio’s Joshua Lenon on what the 2026 Legal Trends Report Reveals about AI’s ROI for Law Firms",
