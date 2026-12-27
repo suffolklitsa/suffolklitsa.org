@@ -1,8 +1,8 @@
 {
- "fetched": "2026-12-27 10:31 UTC",
+ "fetched": "2026-12-27 20:31 UTC",
  "status": {
-  "LawSites": "ok 3",
-  "Artificial Lawyer": "ok 1",
+  "LawSites": "ok 1",
+  "Artificial Lawyer": "ok 0",
   "EFF": "ok 4",
   "Future of Privacy Forum": "ok 4",
   "The Record": "ok 4",
@@ -18,6 +18,42 @@
  },
  "items": [
   {
+   "title": "Asia-Pacific ends 2026 on high cyber alert",
+   "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+   "source": "TechCrunch",
+   "date": "2026-12-27",
+   "ts": "2026-12-27T17:00:00+00:00",
+   "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
+   "tag": "AI"
+  },
+  {
+   "title": "Vodafone data breach exposes banking details of some UK customers",
+   "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+   "source": "BleepingComputer",
+   "date": "2026-12-27",
+   "ts": "2026-12-27T16:40:59+00:00",
+   "summary": "Vodafone has confirmed a data breach affecting fewer than 25,000 UK customers, potentially exposing personal information, bank account details, and partial payment card information.…",
+   "tag": "Cyber"
+  },
+  {
+   "title": "Rogers warns of data breach impacting internet and TV customers",
+   "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
+   "source": "BleepingComputer",
+   "date": "2026-12-27",
+   "ts": "2026-12-27T15:37:46+00:00",
+   "summary": "Canadian telecommunications giant Rogers Communications is warning customers of a data breach after attackers gained access to an internal system containing customer information.…",
+   "tag": "Cyber"
+  },
+  {
+   "title": "Meeting the Moment: Building a Future Without Mass Surveillance",
+   "url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-building-future-without-mass-surveillance",
+   "source": "EFF",
+   "date": "2026-12-27",
+   "ts": "2026-12-27T11:48:05+00:00",
+   "summary": "We live in a world where corporations and the government are constantly collecting information about us and developing new ways to extract even more of our data. In both the physical world and online, rapidly advancing…",
+   "tag": "Privacy"
+  },
+  {
    "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
    "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
    "source": "TechCrunch",
@@ -25,15 +61,6 @@
    "ts": "2026-12-26T21:30:32+00:00",
    "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
    "tag": "AI"
-  },
-  {
-   "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
-   "url": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
-   "source": "BleepingComputer",
-   "date": "2026-12-26",
-   "ts": "2026-12-26T14:31:40+00:00",
-   "summary": "Kali Linux released version 2026.4, its final update of the year, introducing five new hacking tools, the GNOME 51 desktop environment, numerous security updates, and improved Kali NetHunter support for smartwatches.…",
-   "tag": "Cyber"
   },
   {
    "title": "Meeting the Moment: Reclaiming Control of Your Data",
@@ -45,39 +72,12 @@
    "tag": "Privacy"
   },
   {
-   "title": "2026 was the year AI pace-quitting became a thing",
-   "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
-   "source": "TechCrunch",
-   "date": "2026-12-25",
-   "ts": "2026-12-25T23:25:29+00:00",
-   "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
-   "tag": "AI"
-  },
-  {
-   "title": "Meeting the Moment: A Global Fight for a Free Internet",
-   "url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-global-fight-free-internet",
-   "source": "EFF",
-   "date": "2026-12-25",
-   "ts": "2026-12-25T17:01:59+00:00",
-   "summary": "The internet is global, and so is EFF’s work defending people’s rights in the digital age. Free speech and digital privacy aren’t regional perks. They are fundamental rights. Whether you’re a teenager in Sydney, a…",
-   "tag": "Privacy"
-  },
-  {
    "title": "The One About Prompt Portability When Lawyers Depart A Firm",
    "url": "https://www.myshingle.com/2026/12/the-one-about-prompt-portability-when-lawyers-depart-a-firm/",
    "source": "Above the Law",
    "date": "2026-12-24",
    "ts": "2026-12-24T21:04:00+00:00",
    "summary": "Lawyers should take appropriate measures to preserve their rights to use AI-related resources and methodologies following departure.",
-   "tag": "AI"
-  },
-  {
-   "title": "Singapore healthcare data breach impacts 1.1 million people",
-   "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
-   "source": "BleepingComputer",
-   "date": "2026-12-24",
-   "ts": "2026-12-24T20:35:45+00:00",
-   "summary": "Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack.…",
    "tag": "AI"
   },
   {
@@ -144,6 +144,15 @@
    "tag": "Privacy"
   },
   {
+   "title": "SpaceX confirms it imposed speed limit that cut off Ukrainian drones, two months after Musk pointed to Washington",
+   "url": "https://therecord.media/spacex-confirms-it-imposed-ukraine-starlink-limits",
+   "source": "The Record",
+   "date": "2026-12-24",
+   "ts": "2026-12-24T09:30:00+00:00",
+   "summary": "SpaceX said Wednesday that it was behind the restrictions that cut satellite internet connections to fast-moving Ukrainian military drones in October, two months after its founder, Elon Musk, said such decisions rested…",
+   "tag": "Cyber"
+  },
+  {
    "title": "Clio’s Joshua Lenon on what the 2026 Legal Trends Report Reveals about AI’s ROI for Law Firms",
    "url": "https://www.lawnext.com/2026/12/clios-joshua-lenon-on-what-the-2026-legal-trends-report-reveals-about-ais-roi-for-law-firms.html",
    "source": "LawSites",
@@ -169,15 +178,6 @@
    "ts": "2026-12-21T17:59:26+00:00",
    "summary": "Author: Paige Garvin, FPF Communications Intern In 2026, FPF expanded its work across key areas of data governance, advancing activities across a broad range of issues including artificial intelligence, youth privacy…",
    "tag": "AI"
-  },
-  {
-   "title": "The Artificial Lawyer Christmas Message",
-   "url": "https://www.artificiallawyer.com/2026/12/17/the-artificial-lawyer-christmas-message/",
-   "source": "Artificial Lawyer",
-   "date": "2026-12-17",
-   "ts": "2026-12-17T11:15:46+00:00",
-   "summary": "Artificial Lawyer is about to go on editorial holiday until January 6th, but before then here are some thoughts on what were the most important...",
-   "tag": "Legal tech"
   }
  ]
 }
