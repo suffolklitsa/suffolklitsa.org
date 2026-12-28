@@ -1,10 +1,10 @@
 {
- "fetched": "2026-12-28 10:31 UTC",
+ "fetched": "2026-12-28 20:31 UTC",
  "status": {
   "LawSites": "ok 1",
   "Artificial Lawyer": "ok 0",
   "EFF": "ok 4",
-  "Future of Privacy Forum": "ok 4",
+  "Future of Privacy Forum": "ok 2",
   "The Record": "ok 4",
   "Krebs on Security": "ok 1",
   "CyberScoop": "ok 4",
@@ -12,11 +12,74 @@
   "Dark Reading": "ok 4",
   "Lawfare": "ok 0",
   "FTC": "FAILED (HTTPError); kept 0",
-  "The Verge": "ok 2",
+  "The Verge": "ok 3",
   "TechCrunch": "ok 4",
   "Above the Law": "ok 4"
  },
  "items": [
+  {
+   "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
+   "source": "BleepingComputer",
+   "date": "2026-12-28",
+   "ts": "2026-12-28T19:59:35+00:00",
+   "summary": "Hackers are exploiting a critical vulnerability in unpatched, self-hosted HaloPSA platforms used by IT service providers, after the exploit code became publicly available.…",
+   "tag": "Cyber"
+  },
+  {
+   "title": "University of Arizona delays classes after cyberattack",
+   "url": "https://therecord.media/arizona-cyberattack-university-ai",
+   "source": "The Record",
+   "date": "2026-12-28",
+   "ts": "2026-12-28T19:15:00+00:00",
+   "summary": "A cyberattack forced the University of Arizona to shut down most campus systems and delay winter classes.",
+   "tag": "Cyber"
+  },
+  {
+   "title": "Cyberattack disrupts access to hundreds of scientific journals",
+   "url": "https://therecord.media/cyberattack-disrupts-access-to-science-journals",
+   "source": "The Record",
+   "date": "2026-12-28",
+   "ts": "2026-12-28T18:59:00+00:00",
+   "summary": "Springer Nature, which reportedly hosts more than 13 percent of the world’s scientific papers, said in a Sunday press release that there is no evidence that research records have been affected by the breach.",
+   "tag": "Cyber"
+  },
+  {
+   "title": "Meeting the Moment: Building a Future Where Artificial Intelligence Serves All of Us",
+   "url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-building-future-where-artificial-intelligence-serves-all-us",
+   "source": "EFF",
+   "date": "2026-12-28",
+   "ts": "2026-12-28T17:31:10+00:00",
+   "summary": "We’re at an inflection point for AI, and its future is still being decided. The real question isn’t whether AI is good or bad; it’s who gets to decide whether and how it shapes our lives, with what consequences. All of…",
+   "tag": "AI"
+  },
+  {
+   "title": "Google is putting crypto-cracking guardrails on Gemini",
+   "url": "https://cyberscoop.com/google-gemini-carbon-neon-cryptography-guardrails-pqc/",
+   "source": "CyberScoop",
+   "date": "2026-12-28",
+   "ts": "2026-12-28T16:59:13+00:00",
+   "summary": "Google is restricting how its newest Gemini models can be used against the cryptography that protects most of the internet.",
+   "tag": "Cyber"
+  },
+  {
+   "title": "Mistral AI discloses breach, asks users to rotate credentials",
+   "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+   "source": "BleepingComputer",
+   "date": "2026-12-28",
+   "ts": "2026-12-28T15:45:22+00:00",
+   "summary": "Paris-based artificial intelligence (AI) company Mistral AI notified customers of a security breach after attackers accessed their Vibe sandboxes in early November.…",
+   "tag": "AI"
+  },
+  {
+   "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+   "source": "The Verge",
+   "date": "2026-12-28",
+   "ts": "2026-12-28T15:13:10+00:00",
+   "summary": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes…",
+   "tag": "AI"
+  },
   {
    "title": "Asia-Pacific ends 2026 on high cyber alert",
    "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
@@ -25,24 +88,6 @@
    "ts": "2026-12-27T17:00:00+00:00",
    "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
    "tag": "AI"
-  },
-  {
-   "title": "Vodafone data breach exposes banking details of some UK customers",
-   "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
-   "source": "BleepingComputer",
-   "date": "2026-12-27",
-   "ts": "2026-12-27T16:40:59+00:00",
-   "summary": "Vodafone has confirmed a data breach affecting fewer than 25,000 UK customers, potentially exposing personal information, bank account details, and partial payment card information.…",
-   "tag": "Cyber"
-  },
-  {
-   "title": "Rogers warns of data breach impacting internet and TV customers",
-   "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
-   "source": "BleepingComputer",
-   "date": "2026-12-27",
-   "ts": "2026-12-27T15:37:46+00:00",
-   "summary": "Canadian telecommunications giant Rogers Communications is warning customers of a data breach after attackers gained access to an internal system containing customer information.…",
-   "tag": "Cyber"
   },
   {
    "title": "Meeting the Moment: Building a Future Without Mass Surveillance",
@@ -59,17 +104,8 @@
    "source": "TechCrunch",
    "date": "2026-12-26",
    "ts": "2026-12-26T21:30:32+00:00",
-   "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+   "summary": "Even before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
    "tag": "AI"
-  },
-  {
-   "title": "Meeting the Moment: Reclaiming Control of Your Data",
-   "url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-consumer-privacy",
-   "source": "EFF",
-   "date": "2026-12-26",
-   "ts": "2026-12-26T13:46:05+00:00",
-   "summary": "We know that managing your privacy can feel overwhelming in a world where companies are hungry for every scrap of your information. And the truth is you shouldn’t have to work so hard to protect it on your own. That’s…",
-   "tag": "Privacy"
   },
   {
    "title": "The One About Prompt Portability When Lawyers Depart A Firm",
@@ -99,24 +135,6 @@
    "tag": "AI"
   },
   {
-   "title": "Pentagon unveils new cyber strategy that highlights AI threats and opportunities",
-   "url": "https://defensescoop.com/2026/12/24/defense-department-2026-cyber-strategy-hegseth/",
-   "source": "CyberScoop",
-   "date": "2026-12-24",
-   "ts": "2026-12-24T17:36:29+00:00",
-   "summary": "The long-awaited document was signed off by Secretary of Defense Pete Hegseth.",
-   "tag": "AI"
-  },
-  {
-   "title": "Pentagon turns to private sector to bolster offensive cyber capabilities",
-   "url": "https://therecord.media/pentagon-turns-to-private-sector-offensive-hacking",
-   "source": "The Record",
-   "date": "2026-12-24",
-   "ts": "2026-12-24T15:00:00+00:00",
-   "summary": "The move marks another significant shift by the Trump administration from the more restrained approach practiced by previous ones for fear of geopolitical blowback or online escalation between nation-states.",
-   "tag": "Cyber"
-  },
-  {
    "title": "As AI Finds More Flaws, Insurers Debate the Breach Risk",
    "url": "https://www.darkreading.com/cyber-risk/ai-finds-flaws-insurers-debate-breach-risk",
    "source": "Dark Reading",
@@ -133,24 +151,6 @@
    "ts": "2026-12-24T13:08:03+00:00",
    "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that…",
    "tag": "AI"
-  },
-  {
-   "title": "Meta ordered to stop selling smart glasses in the Netherlands",
-   "url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
-   "source": "The Verge",
-   "date": "2026-12-24",
-   "ts": "2026-12-24T12:34:55+00:00",
-   "summary": "A Dutch court today ordered Meta to halt sales of its smart glasses across the country. The judge found that Meta failed to implement safeguards that would protect the privacy of other people, and that it violates…",
-   "tag": "Privacy"
-  },
-  {
-   "title": "SpaceX confirms it imposed speed limit that cut off Ukrainian drones, two months after Musk pointed to Washington",
-   "url": "https://therecord.media/spacex-confirms-it-imposed-ukraine-starlink-limits",
-   "source": "The Record",
-   "date": "2026-12-24",
-   "ts": "2026-12-24T09:30:00+00:00",
-   "summary": "SpaceX said Wednesday that it was behind the restrictions that cut satellite internet connections to fast-moving Ukrainian military drones in October, two months after its founder, Elon Musk, said such decisions rested…",
-   "tag": "Cyber"
   },
   {
    "title": "Clio’s Joshua Lenon on what the 2026 Legal Trends Report Reveals about AI’s ROI for Law Firms",
