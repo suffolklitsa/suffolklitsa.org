@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-28 20:31 UTC",
+ "fetched": "2026-12-29 10:31 UTC",
  "status": {
   "LawSites": "ok 1",
   "Artificial Lawyer": "ok 0",
@@ -18,12 +18,21 @@
  },
  "items": [
   {
-   "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
-   "url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
+   "title": "Citrix discloses breach, urges customers to rotate credentials",
+   "url": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
+   "source": "BleepingComputer",
+   "date": "2026-12-29",
+   "ts": "2026-12-29T08:14:58+00:00",
+   "summary": "Citrix warned customers that attackers who breached its Endpoint Management cloud service on Christmas Eve stole sensitive data, including credentials and API keys.…",
+   "tag": "Cyber"
+  },
+  {
+   "title": "Japan suspends some online services after My Number Portal breach",
+   "url": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
    "source": "BleepingComputer",
    "date": "2026-12-28",
-   "ts": "2026-12-28T19:59:35+00:00",
-   "summary": "Hackers are exploiting a critical vulnerability in unpatched, self-hosted HaloPSA platforms used by IT service providers, after the exploit code became publicly available.…",
+   "ts": "2026-12-28T22:51:08+00:00",
+   "summary": "Japan's Digital Agency has disclosed a cybersecurity incident involving unauthorized access to government application systems that has potentially exposed the data of 300,000 people.…",
    "tag": "Cyber"
   },
   {
@@ -63,15 +72,6 @@
    "tag": "Cyber"
   },
   {
-   "title": "Mistral AI discloses breach, asks users to rotate credentials",
-   "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
-   "source": "BleepingComputer",
-   "date": "2026-12-28",
-   "ts": "2026-12-28T15:45:22+00:00",
-   "summary": "Paris-based artificial intelligence (AI) company Mistral AI notified customers of a security breach after attackers accessed their Vibe sandboxes in early November.…",
-   "tag": "AI"
-  },
-  {
    "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
    "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
    "source": "The Verge",
@@ -79,6 +79,15 @@
    "ts": "2026-12-28T15:13:10+00:00",
    "summary": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes…",
    "tag": "AI"
+  },
+  {
+   "title": "A Tour of Hacktivism in the United States",
+   "url": "https://www.darkreading.com/cyber-risk/tour-of-hacktivism-united-states",
+   "source": "Dark Reading",
+   "date": "2026-12-28",
+   "ts": "2026-12-28T14:30:00+00:00",
+   "summary": "Dark Reading Confidential Episode 24: Threat landscape experts offer an overview of hacktivism in the US, including what is and isn't hacktivism, and who needs to care about it.",
+   "tag": "Cyber"
   },
   {
    "title": "Asia-Pacific ends 2026 on high cyber alert",
@@ -141,15 +150,6 @@
    "date": "2026-12-24",
    "ts": "2026-12-24T14:00:33+00:00",
    "summary": "The consensus is in: Artificial intelligence has driven up the number of reported vulnerabilities. But whether that will lead to more breaches is up for debate.",
-   "tag": "AI"
-  },
-  {
-   "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
-   "source": "The Verge",
-   "date": "2026-12-24",
-   "ts": "2026-12-24T13:08:03+00:00",
-   "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that…",
    "tag": "AI"
   },
   {
