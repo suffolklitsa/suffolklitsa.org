@@ -1,7 +1,7 @@
 {
- "fetched": "2026-12-29 10:31 UTC",
+ "fetched": "2026-12-29 20:31 UTC",
  "status": {
-  "LawSites": "ok 1",
+  "LawSites": "ok 3",
   "Artificial Lawyer": "ok 0",
   "EFF": "ok 4",
   "Future of Privacy Forum": "ok 2",
@@ -10,66 +10,111 @@
   "CyberScoop": "ok 4",
   "BleepingComputer": "ok 4",
   "Dark Reading": "ok 4",
-  "Lawfare": "ok 0",
+  "Lawfare": "ok 1",
   "FTC": "FAILED (HTTPError); kept 0",
-  "The Verge": "ok 3",
+  "The Verge": "ok 4",
   "TechCrunch": "ok 4",
-  "Above the Law": "ok 4"
+  "Above the Law": "ok 3"
  },
  "items": [
   {
-   "title": "Citrix discloses breach, urges customers to rotate credentials",
-   "url": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
-   "source": "BleepingComputer",
+   "title": "Sony notifies players their data may be used for AI training, months after changing privacy policy",
+   "url": "https://therecord.media/playstation-privacy-policy-ai",
+   "source": "The Record",
    "date": "2026-12-29",
-   "ts": "2026-12-29T08:14:58+00:00",
-   "summary": "Citrix warned customers that attackers who breached its Endpoint Management cloud service on Christmas Eve stole sensitive data, including credentials and API keys.…",
-   "tag": "Cyber"
-  },
-  {
-   "title": "Japan suspends some online services after My Number Portal breach",
-   "url": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
-   "source": "BleepingComputer",
-   "date": "2026-12-28",
-   "ts": "2026-12-28T22:51:08+00:00",
-   "summary": "Japan's Digital Agency has disclosed a cybersecurity incident involving unauthorized access to government application systems that has potentially exposed the data of 300,000 people.…",
-   "tag": "Cyber"
-  },
-  {
-   "title": "University of Arizona delays classes after cyberattack",
-   "url": "https://therecord.media/arizona-cyberattack-university-ai",
-   "source": "The Record",
-   "date": "2026-12-28",
-   "ts": "2026-12-28T19:15:00+00:00",
-   "summary": "A cyberattack forced the University of Arizona to shut down most campus systems and delay winter classes.",
-   "tag": "Cyber"
-  },
-  {
-   "title": "Cyberattack disrupts access to hundreds of scientific journals",
-   "url": "https://therecord.media/cyberattack-disrupts-access-to-science-journals",
-   "source": "The Record",
-   "date": "2026-12-28",
-   "ts": "2026-12-28T18:59:00+00:00",
-   "summary": "Springer Nature, which reportedly hosts more than 13 percent of the world’s scientific papers, said in a Sunday press release that there is no evidence that research records have been affected by the breach.",
-   "tag": "Cyber"
-  },
-  {
-   "title": "Meeting the Moment: Building a Future Where Artificial Intelligence Serves All of Us",
-   "url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-building-future-where-artificial-intelligence-serves-all-us",
-   "source": "EFF",
-   "date": "2026-12-28",
-   "ts": "2026-12-28T17:31:10+00:00",
-   "summary": "We’re at an inflection point for AI, and its future is still being decided. The real question isn’t whether AI is good or bad; it’s who gets to decide whether and how it shapes our lives, with what consequences. All of…",
+   "ts": "2026-12-29T19:45:00+00:00",
+   "summary": "Sony quietly changed its privacy policy in September to state that it can use PlayStation customers’ personal data to train artificial intelligence.",
    "tag": "AI"
   },
   {
-   "title": "Google is putting crypto-cracking guardrails on Gemini",
-   "url": "https://cyberscoop.com/google-gemini-carbon-neon-cryptography-guardrails-pqc/",
+   "title": "Time’s a-Wastin’: Deadline is Jan. 3 for ABA TECHSHOW Startup Alley Applications",
+   "url": "https://www.lawnext.com/2026/12/times-a-wastin-deadline-is-jan-3-for-aba-techshow-startup-alley-applications.html",
+   "source": "LawSites",
+   "date": "2026-12-29",
+   "ts": "2026-12-29T19:28:35+00:00",
+   "summary": "Less than a week remains to submit your application for the Startup Alley competition at ABA TECHSHOW. The deadline for applications is Sunday, Jan. 3, 2027. Over its 10 years of competitions, Startup Alley has helped…",
+   "tag": "Legal tech"
+  },
+  {
+   "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+   "source": "BleepingComputer",
+   "date": "2026-12-29",
+   "ts": "2026-12-29T19:17:32+00:00",
+   "summary": "A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication.…",
+   "tag": "AI"
+  },
+  {
+   "title": "What Ships, Corporations, and Rivers Can Teach Us About How the Law Could Treat AI Agents",
+   "url": "https://www.lawfaremedia.org/article/what-ships--corporations--and-rivers-can-teach-us-about-how-the-law-could-treat-ai-agents",
+   "source": "Lawfare",
+   "date": "2026-12-29",
+   "ts": "2026-12-29T17:48:49+00:00",
+   "summary": "The growing role of AI agents raises a question for the law: what to do when nonhuman entities cause harm, do business, or are treated in ways that matter to others?",
+   "tag": "AI"
+  },
+  {
+   "title": "Hackers made off with Google’s AI code, company says in SEC disclosure",
+   "url": "https://cyberscoop.com/google-sec-disclosure-gemini-4-carbon-hydrogen-code-theft-breach/",
    "source": "CyberScoop",
-   "date": "2026-12-28",
-   "ts": "2026-12-28T16:59:13+00:00",
-   "summary": "Google is restricting how its newest Gemini models can be used against the cryptography that protects most of the internet.",
+   "date": "2026-12-29",
+   "ts": "2026-12-29T17:37:06+00:00",
+   "summary": "Attackers in the holiday heist made off with copies of Gemini 4 Hydrogen and Gemini 4 Carbon, Google said.",
+   "tag": "AI"
+  },
+  {
+   "title": "Following outcry, Anthropic removes encrypted ‘fingerprinting’ feature for user devices",
+   "url": "https://cyberscoop.com/anthropic-removes-system-fingerprinting-check-claude-apps-apology/",
+   "source": "CyberScoop",
+   "date": "2026-12-29",
+   "ts": "2026-12-29T17:34:19+00:00",
+   "summary": "As cyber and privacy experts questioned the breadth of information being collected on users, Anthropic apologized and said it’s deleting the data.",
+   "tag": "AI"
+  },
+  {
+   "title": "Meeting the Moment: A Better Internet, Not a Smaller One",
+   "url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-better-internet-not-smaller-one",
+   "source": "EFF",
+   "date": "2026-12-29",
+   "ts": "2026-12-29T17:27:16+00:00",
+   "summary": "This year, an unprecedented wave of proposals threatened to make the internet smaller, more surveilled, and less free. EFF fought back. The internet is where we learn, organize, and build community. Yet, across the…",
+   "tag": "Privacy"
+  },
+  {
+   "title": "Two Vienna students hacked a Starlink dish, netting $100,000 SpaceX bounty",
+   "url": "https://therecord.media/starlink-hack-vienna-students",
+   "source": "The Record",
+   "date": "2026-12-29",
+   "ts": "2026-12-29T16:45:00+00:00",
+   "summary": "Two university students in Vienna who bought second-hand Starlink dishes found a way to seize control of one of the satellite terminals’ operating systems, earning a $100,000 bug bounty from SpaceX.",
    "tag": "Cyber"
+  },
+  {
+   "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
+   "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+   "source": "BleepingComputer",
+   "date": "2026-12-29",
+   "ts": "2026-12-29T15:00:16+00:00",
+   "summary": "Google has disclosed a cybersecurity incident where a threat actor breached a cloud testing environment and stole code from two of its Gemini artificial intelligence models.…",
+   "tag": "AI"
+  },
+  {
+   "title": "3 AI Adoption Risks That Can Be Corrected — If You Act Now",
+   "url": "https://www.darkreading.com/cybersecurity-operations/ai-adoption-risks-corrected-act-now",
+   "source": "Dark Reading",
+   "date": "2026-12-29",
+   "ts": "2026-12-29T14:30:00+00:00",
+   "summary": "Rapid deployment of AI has expanded enterprise attack surfaces with insecure MCP servers, over-privileged agents, and other issues that threat actors are all too eager to weaponize.",
+   "tag": "AI"
+  },
+  {
+   "title": "A guide to Congress’ big plans for Big Tech",
+   "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+   "source": "The Verge",
+   "date": "2026-12-29",
+   "ts": "2026-12-29T14:17:59+00:00",
+   "summary": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by messaging about…",
+   "tag": "AI"
   },
   {
    "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
@@ -99,15 +144,6 @@
    "tag": "AI"
   },
   {
-   "title": "Meeting the Moment: Building a Future Without Mass Surveillance",
-   "url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-building-future-without-mass-surveillance",
-   "source": "EFF",
-   "date": "2026-12-27",
-   "ts": "2026-12-27T11:48:05+00:00",
-   "summary": "We live in a world where corporations and the government are constantly collecting information about us and developing new ways to extract even more of our data. In both the physical world and online, rapidly advancing…",
-   "tag": "Privacy"
-  },
-  {
    "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
    "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
    "source": "TechCrunch",
@@ -123,42 +159,6 @@
    "date": "2026-12-24",
    "ts": "2026-12-24T21:04:00+00:00",
    "summary": "Lawyers should take appropriate measures to preserve their rights to use AI-related resources and methodologies following departure.",
-   "tag": "AI"
-  },
-  {
-   "title": "Law Firms And AI Hallucinations: We’re Insured, Right?",
-   "url": "https://abovethelaw.com/2026/12/law-firms-and-ai-hallucinations-were-insured-right/",
-   "source": "Above the Law",
-   "date": "2026-12-24",
-   "ts": "2026-12-24T20:18:00+00:00",
-   "summary": "If the application representations turn out to be incorrect, the carriers could then deny coverage once a claim is made.",
-   "tag": "AI"
-  },
-  {
-   "title": "Exposed servers reveal how AI agents are going after the US government",
-   "url": "https://cyberscoop.com/exposed-servers-artex-ai-agents-target-us-government-defense-suppliers/",
-   "source": "CyberScoop",
-   "date": "2026-12-24",
-   "ts": "2026-12-24T18:55:23+00:00",
-   "summary": "Researchers uncovered a detailed record of five hacking campaigns in which humans picked the targets and AI agents did much of the work, targeting 51 US government organizations and breaking into defense suppliers.",
-   "tag": "AI"
-  },
-  {
-   "title": "As AI Finds More Flaws, Insurers Debate the Breach Risk",
-   "url": "https://www.darkreading.com/cyber-risk/ai-finds-flaws-insurers-debate-breach-risk",
-   "source": "Dark Reading",
-   "date": "2026-12-24",
-   "ts": "2026-12-24T14:00:33+00:00",
-   "summary": "The consensus is in: Artificial intelligence has driven up the number of reported vulnerabilities. But whether that will lead to more breaches is up for debate.",
-   "tag": "AI"
-  },
-  {
-   "title": "Clio’s Joshua Lenon on what the 2026 Legal Trends Report Reveals about AI’s ROI for Law Firms",
-   "url": "https://www.lawnext.com/2026/12/clios-joshua-lenon-on-what-the-2026-legal-trends-report-reveals-about-ais-roi-for-law-firms.html",
-   "source": "LawSites",
-   "date": "2026-12-22",
-   "ts": "2026-12-22T21:32:28+00:00",
-   "summary": "Law firms using Clio’s AI tools are earning more per lawyer, billing more hours and collecting more of what they bill, according to Clio’s 2026 Legal Trends Report. In this episode of LawNext, recorded live at ClioCon…",
    "tag": "AI"
   },
   {
