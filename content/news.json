@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-30 10:31 UTC",
+ "fetched": "2026-12-30 20:31 UTC",
  "status": {
   "LawSites": "ok 3",
   "Artificial Lawyer": "ok 0",
@@ -10,21 +10,75 @@
   "CyberScoop": "ok 4",
   "BleepingComputer": "ok 4",
   "Dark Reading": "ok 4",
-  "Lawfare": "ok 1",
+  "Lawfare": "ok 0",
   "FTC": "FAILED (HTTPError); kept 0",
-  "The Verge": "ok 4",
+  "The Verge": "ok 3",
   "TechCrunch": "ok 3",
   "Above the Law": "ok 4"
  },
  "items": [
   {
-   "title": "Coinbase says Christmas Day hack didn't affect customer funds",
-   "url": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/",
+   "title": "Rhode Island cancels New Year court dates after cyberattack",
+   "url": "https://therecord.media/rhode-island-cancels-court-dates-after-incident",
+   "source": "The Record",
+   "date": "2026-12-30",
+   "ts": "2026-12-30T19:55:00+00:00",
+   "summary": "The Rhode Island Judiciary said the incident began on Sunday, December 27 and forced the court’s Chief Justice to issue an executive order suspending court dates until January 6.",
+   "tag": "Cyber"
+  },
+  {
+   "title": "AI And The Future Of The Small Law Firm",
+   "url": "https://abovethelaw.com/2026/12/ai-and-the-future-of-the-small-law-firm/",
+   "source": "Above the Law",
+   "date": "2026-12-30",
+   "ts": "2026-12-30T19:03:00+00:00",
+   "summary": "Client emails have grown longer, more detailed, and more formal.",
+   "tag": "AI"
+  },
+  {
+   "title": "Singapore grapples with wave of cyberattacks as HIV treatment provider discloses ransom demand",
+   "url": "https://therecord.media/singapore-cyberattacks-hiv-ai",
+   "source": "The Record",
+   "date": "2026-12-30",
+   "ts": "2026-12-30T18:30:00+00:00",
+   "summary": "A Singapore nonprofit providing HIV prevention and treatment said it received a ransom demand from a hacker claiming to have breached its testing registration system, the latest in a string of cyber incidents affecting…",
+   "tag": "Cyber"
+  },
+  {
+   "title": "Florida’s Agentic AI Ethics Opinion: Mostly Right. If Only It Knew When to Stop",
+   "url": "https://abovethelaw.com/2026/12/floridas-agentic-ai-ethics-opinion-mostly-right-if-only-it-knew-when-to-stop/",
+   "source": "Above the Law",
+   "date": "2026-12-30",
+   "ts": "2026-12-30T17:49:00+00:00",
+   "summary": "Why can’t we just say the lawyer is responsible for what the AI does and leave it at that rather than impose requirements that defeat the time-saving purpose of agent use?",
+   "tag": "AI"
+  },
+  {
+   "title": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
+   "url": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
    "source": "BleepingComputer",
    "date": "2026-12-30",
-   "ts": "2026-12-30T09:16:32+00:00",
-   "summary": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers behind a crypto theft incident on Christmas Day didn't steal any customer funds.…",
+   "ts": "2026-12-30T15:26:18+00:00",
+   "summary": "An attacker using variants of the SynkLoader malware in fake IT support campaigns exfiltrated more than 43GB of data from a single organization in about 80 minutes.…",
    "tag": "Cyber"
+  },
+  {
+   "title": "Apache Software Foundation discloses breach, resets credentials",
+   "url": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
+   "source": "BleepingComputer",
+   "date": "2026-12-30",
+   "ts": "2026-12-30T13:58:29+00:00",
+   "summary": "The Apache Software Foundation (ASF) disclosed a security breach after attackers gained access to internal systems and backups in an early December incident.…",
+   "tag": "Cyber"
+  },
+  {
+   "title": "How AI can help federal cyber defenders outpace adversaries",
+   "url": "https://cyberscoop.com/ai-federal-cyber-defenders-outpace-adversaries-crogl-op-ed/",
+   "source": "CyberScoop",
+   "date": "2026-12-30",
+   "ts": "2026-12-30T11:00:00+00:00",
+   "summary": "Federal security teams can use AI to piece together evidence across fragmented systems, helping agencies contain AI-enabled intrusions quickly without unnecessarily shutting down critical government services.",
+   "tag": "AI"
   },
   {
    "title": "Happy 17th Birthday to KrebsOnSecurity.com",
@@ -36,33 +90,6 @@
    "tag": "Cyber"
   },
   {
-   "title": "Wyoming latest state to declare state of emergency after series of cyber intrusions",
-   "url": "https://therecord.media/wyoming-state-government-cyberattacks",
-   "source": "The Record",
-   "date": "2026-12-29",
-   "ts": "2026-12-29T21:19:00+00:00",
-   "summary": "The director of Wyoming's Department of Enterprise Technology Service said the state had “experienced a series of separate, similarly styled cyberattacks targeting state websites and infrastructure.”",
-   "tag": "Cyber"
-  },
-  {
-   "title": "Why 2026 Was The Most Disruptive Year Ever In Legal Tech",
-   "url": "https://www.lawnext.com/2026/12/why-2026-was-the-most-disruptive-year-ever-in-legal-tech.html",
-   "source": "Above the Law",
-   "date": "2026-12-29",
-   "ts": "2026-12-29T21:04:00+00:00",
-   "summary": "The bulk of that change came in just the last six months, raising the question: What will the next six months bring?",
-   "tag": "Legal tech"
-  },
-  {
-   "title": "Sony notifies players their data may be used for AI training, months after changing privacy policy",
-   "url": "https://therecord.media/playstation-privacy-policy-ai",
-   "source": "The Record",
-   "date": "2026-12-29",
-   "ts": "2026-12-29T19:45:00+00:00",
-   "summary": "Sony quietly changed its privacy policy in September to state that it can use PlayStation customers’ personal data to train artificial intelligence.",
-   "tag": "AI"
-  },
-  {
    "title": "Time’s a-Wastin’: Deadline is Jan. 3 for ABA TECHSHOW Startup Alley Applications",
    "url": "https://www.lawnext.com/2026/12/times-a-wastin-deadline-is-jan-3-for-aba-techshow-startup-alley-applications.html",
    "source": "LawSites",
@@ -72,39 +99,12 @@
    "tag": "Legal tech"
   },
   {
-   "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
-   "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
-   "source": "BleepingComputer",
-   "date": "2026-12-29",
-   "ts": "2026-12-29T19:17:32+00:00",
-   "summary": "A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication.…",
-   "tag": "AI"
-  },
-  {
-   "title": "What Ships, Corporations, and Rivers Can Teach Us About How the Law Could Treat AI Agents",
-   "url": "https://www.lawfaremedia.org/article/what-ships--corporations--and-rivers-can-teach-us-about-how-the-law-could-treat-ai-agents",
-   "source": "Lawfare",
-   "date": "2026-12-29",
-   "ts": "2026-12-29T17:48:49+00:00",
-   "summary": "The growing role of AI agents raises a question for the law: what to do when nonhuman entities cause harm, do business, or are treated in ways that matter to others?",
-   "tag": "AI"
-  },
-  {
    "title": "Hackers made off with Google’s AI code, company says in SEC disclosure",
    "url": "https://cyberscoop.com/google-sec-disclosure-gemini-4-carbon-hydrogen-code-theft-breach/",
    "source": "CyberScoop",
    "date": "2026-12-29",
    "ts": "2026-12-29T17:37:06+00:00",
    "summary": "Attackers in the holiday heist made off with copies of Gemini 4 Hydrogen and Gemini 4 Carbon, Google said.",
-   "tag": "AI"
-  },
-  {
-   "title": "Following outcry, Anthropic removes encrypted ‘fingerprinting’ feature for user devices",
-   "url": "https://cyberscoop.com/anthropic-removes-system-fingerprinting-check-claude-apps-apology/",
-   "source": "CyberScoop",
-   "date": "2026-12-29",
-   "ts": "2026-12-29T17:34:19+00:00",
-   "summary": "As cyber and privacy experts questioned the breadth of information being collected on users, Anthropic apologized and said it’s deleting the data.",
    "tag": "AI"
   },
   {
@@ -123,6 +123,15 @@
    "date": "2026-12-29",
    "ts": "2026-12-29T14:30:00+00:00",
    "summary": "Rapid deployment of AI has expanded enterprise attack surfaces with insecure MCP servers, over-privileged agents, and other issues that threat actors are all too eager to weaponize.",
+   "tag": "AI"
+  },
+  {
+   "title": "A guide to Congress’ big plans for Big Tech",
+   "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+   "source": "The Verge",
+   "date": "2026-12-29",
+   "ts": "2026-12-29T14:17:59+00:00",
+   "summary": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by messaging about…",
    "tag": "AI"
   },
   {
@@ -159,15 +168,6 @@
    "date": "2026-12-26",
    "ts": "2026-12-26T21:30:32+00:00",
    "summary": "Even before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
-   "tag": "AI"
-  },
-  {
-   "title": "The One About Prompt Portability When Lawyers Depart A Firm",
-   "url": "https://www.myshingle.com/2026/12/the-one-about-prompt-portability-when-lawyers-depart-a-firm/",
-   "source": "Above the Law",
-   "date": "2026-12-24",
-   "ts": "2026-12-24T21:04:00+00:00",
-   "summary": "Lawyers should take appropriate measures to preserve their rights to use AI-related resources and methodologies following departure.",
    "tag": "AI"
   },
   {
