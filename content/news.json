@@ -1,22 +1,58 @@
 {
- "fetched": "2026-12-29 20:31 UTC",
+ "fetched": "2026-12-30 10:31 UTC",
  "status": {
   "LawSites": "ok 3",
   "Artificial Lawyer": "ok 0",
   "EFF": "ok 4",
   "Future of Privacy Forum": "ok 2",
   "The Record": "ok 4",
-  "Krebs on Security": "ok 1",
+  "Krebs on Security": "ok 2",
   "CyberScoop": "ok 4",
   "BleepingComputer": "ok 4",
   "Dark Reading": "ok 4",
   "Lawfare": "ok 1",
   "FTC": "FAILED (HTTPError); kept 0",
   "The Verge": "ok 4",
-  "TechCrunch": "ok 4",
-  "Above the Law": "ok 3"
+  "TechCrunch": "ok 3",
+  "Above the Law": "ok 4"
  },
  "items": [
+  {
+   "title": "Coinbase says Christmas Day hack didn't affect customer funds",
+   "url": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/",
+   "source": "BleepingComputer",
+   "date": "2026-12-30",
+   "ts": "2026-12-30T09:16:32+00:00",
+   "summary": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers behind a crypto theft incident on Christmas Day didn't steal any customer funds.…",
+   "tag": "Cyber"
+  },
+  {
+   "title": "Happy 17th Birthday to KrebsOnSecurity.com",
+   "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+   "source": "Krebs on Security",
+   "date": "2026-12-29",
+   "ts": "2026-12-29T23:17:21+00:00",
+   "summary": "KrebsOnSecurity celebrates its 17th anniversary today! Congratulations on making it through a rather tumultuous year that ceaselessly tested us on nearly everything we've learned about security. Despite featuring far…",
+   "tag": "Cyber"
+  },
+  {
+   "title": "Wyoming latest state to declare state of emergency after series of cyber intrusions",
+   "url": "https://therecord.media/wyoming-state-government-cyberattacks",
+   "source": "The Record",
+   "date": "2026-12-29",
+   "ts": "2026-12-29T21:19:00+00:00",
+   "summary": "The director of Wyoming's Department of Enterprise Technology Service said the state had “experienced a series of separate, similarly styled cyberattacks targeting state websites and infrastructure.”",
+   "tag": "Cyber"
+  },
+  {
+   "title": "Why 2026 Was The Most Disruptive Year Ever In Legal Tech",
+   "url": "https://www.lawnext.com/2026/12/why-2026-was-the-most-disruptive-year-ever-in-legal-tech.html",
+   "source": "Above the Law",
+   "date": "2026-12-29",
+   "ts": "2026-12-29T21:04:00+00:00",
+   "summary": "The bulk of that change came in just the last six months, raising the question: What will the next six months bring?",
+   "tag": "Legal tech"
+  },
   {
    "title": "Sony notifies players their data may be used for AI training, months after changing privacy policy",
    "url": "https://therecord.media/playstation-privacy-policy-ai",
@@ -81,39 +117,12 @@
    "tag": "Privacy"
   },
   {
-   "title": "Two Vienna students hacked a Starlink dish, netting $100,000 SpaceX bounty",
-   "url": "https://therecord.media/starlink-hack-vienna-students",
-   "source": "The Record",
-   "date": "2026-12-29",
-   "ts": "2026-12-29T16:45:00+00:00",
-   "summary": "Two university students in Vienna who bought second-hand Starlink dishes found a way to seize control of one of the satellite terminals’ operating systems, earning a $100,000 bug bounty from SpaceX.",
-   "tag": "Cyber"
-  },
-  {
-   "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
-   "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
-   "source": "BleepingComputer",
-   "date": "2026-12-29",
-   "ts": "2026-12-29T15:00:16+00:00",
-   "summary": "Google has disclosed a cybersecurity incident where a threat actor breached a cloud testing environment and stole code from two of its Gemini artificial intelligence models.…",
-   "tag": "AI"
-  },
-  {
    "title": "3 AI Adoption Risks That Can Be Corrected — If You Act Now",
    "url": "https://www.darkreading.com/cybersecurity-operations/ai-adoption-risks-corrected-act-now",
    "source": "Dark Reading",
    "date": "2026-12-29",
    "ts": "2026-12-29T14:30:00+00:00",
    "summary": "Rapid deployment of AI has expanded enterprise attack surfaces with insecure MCP servers, over-privileged agents, and other issues that threat actors are all too eager to weaponize.",
-   "tag": "AI"
-  },
-  {
-   "title": "A guide to Congress’ big plans for Big Tech",
-   "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
-   "source": "The Verge",
-   "date": "2026-12-29",
-   "ts": "2026-12-29T14:17:59+00:00",
-   "summary": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by messaging about…",
    "tag": "AI"
   },
   {
@@ -160,15 +169,6 @@
    "ts": "2026-12-24T21:04:00+00:00",
    "summary": "Lawyers should take appropriate measures to preserve their rights to use AI-related resources and methodologies following departure.",
    "tag": "AI"
-  },
-  {
-   "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
-   "url": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
-   "source": "Krebs on Security",
-   "date": "2026-12-21",
-   "ts": "2026-12-21T23:05:56+00:00",
-   "summary": "The Department of Justice (DOJ) today unsealed an indictment against two French nationals wanted for alleged involvement with ShinyHunters, a prolific data theft and cyber extortion group. Meanwhile, the alleged leader…",
-   "tag": "Cyber"
   },
   {
    "title": "Year in Review 2026",
