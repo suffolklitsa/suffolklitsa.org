@@ -1,7 +1,7 @@
 {
- "fetched": "2026-12-30 15:31 ET",
+ "fetched": "2026-12-31 05:31 ET",
  "status": {
-  "coalition": "ok 75",
+  "coalition": "ok 77",
   "luma:cal-Slf1iP6ecIGwbim": "ok 3",
   "luma:cal-emQFVlpgfBmiF0S": "ok 1",
   "bba": "ok 2",
@@ -19,6 +19,18 @@
    "source": "bba",
    "tier": "boston",
    "source_key": "bba"
+  },
+  {
+   "date": "2027-01-21",
+   "time": "9am–12pm",
+   "name": "Northeast Space Launch Event",
+   "host": "Mass AI Coalition",
+   "venue": "See event page",
+   "cost": "Free",
+   "url": "https://luma.com/41yyugb7",
+   "source": "luma",
+   "tier": "ai",
+   "source_key": "coalition"
   },
   {
    "date": "2027-02-09",

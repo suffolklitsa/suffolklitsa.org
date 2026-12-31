@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-30 20:31 UTC",
+ "fetched": "2026-12-31 10:31 UTC",
  "status": {
   "LawSites": "ok 3",
   "Artificial Lawyer": "ok 0",
@@ -12,18 +12,36 @@
   "Dark Reading": "ok 4",
   "Lawfare": "ok 0",
   "FTC": "FAILED (HTTPError); kept 0",
-  "The Verge": "ok 3",
+  "The Verge": "ok 2",
   "TechCrunch": "ok 3",
   "Above the Law": "ok 4"
  },
  "items": [
   {
-   "title": "Rhode Island cancels New Year court dates after cyberattack",
-   "url": "https://therecord.media/rhode-island-cancels-court-dates-after-incident",
+   "title": "European banks shut off online services as cyberattacks surge",
+   "url": "https://therecord.media/european-banks-shut-online-services-amid-ai-fears",
+   "source": "The Record",
+   "date": "2026-12-31",
+   "ts": "2026-12-31T00:00:00+00:00",
+   "summary": "At least 18 banks in six European countries have restricted their online services over the past two weeks — some after security breaches while others as a precaution — amid growing concerns that AI-enabled cyberattacks…",
+   "tag": "AI"
+  },
+  {
+   "title": "Some encryption algorithms need to be mitigated ‘immediately,’ federal agencies warn",
+   "url": "https://cyberscoop.com/federal-agencies-warn-mitigate-encryption-algorithms-post-quantum-immediately/",
+   "source": "CyberScoop",
+   "date": "2026-12-30",
+   "ts": "2026-12-30T22:00:00+00:00",
+   "summary": "The call for action comes weeks after an earlier warning, with agencies this time listing specific algorithms that need faster migration.",
+   "tag": "Cyber"
+  },
+  {
+   "title": "Intelligence and security agencies specify four cryptologic algorithms that need attention now",
+   "url": "https://therecord.media/nsa-cisa-dni-nist-specify-four-cryptologic-algorithms-for-upgrades",
    "source": "The Record",
    "date": "2026-12-30",
-   "ts": "2026-12-30T19:55:00+00:00",
-   "summary": "The Rhode Island Judiciary said the incident began on Sunday, December 27 and forced the court’s Chief Justice to issue an executive order suspending court dates until January 6.",
+   "ts": "2026-12-30T22:00:00+00:00",
+   "summary": "The NSA and several other agencies took an extra step in trying to warn about specific vulnerable cryptologic algorithms, saying organizations should replace four for higher-security, post-quantum encryption.",
    "tag": "Cyber"
   },
   {
@@ -34,15 +52,6 @@
    "ts": "2026-12-30T19:03:00+00:00",
    "summary": "Client emails have grown longer, more detailed, and more formal.",
    "tag": "AI"
-  },
-  {
-   "title": "Singapore grapples with wave of cyberattacks as HIV treatment provider discloses ransom demand",
-   "url": "https://therecord.media/singapore-cyberattacks-hiv-ai",
-   "source": "The Record",
-   "date": "2026-12-30",
-   "ts": "2026-12-30T18:30:00+00:00",
-   "summary": "A Singapore nonprofit providing HIV prevention and treatment said it received a ransom demand from a hacker claiming to have breached its testing registration system, the latest in a string of cyber incidents affecting…",
-   "tag": "Cyber"
   },
   {
    "title": "Florida’s Agentic AI Ethics Opinion: Mostly Right. If Only It Knew When to Stop",
@@ -97,15 +106,6 @@
    "ts": "2026-12-29T19:28:35+00:00",
    "summary": "Less than a week remains to submit your application for the Startup Alley competition at ABA TECHSHOW. The deadline for applications is Sunday, Jan. 3, 2027. Over its 10 years of competitions, Startup Alley has helped…",
    "tag": "Legal tech"
-  },
-  {
-   "title": "Hackers made off with Google’s AI code, company says in SEC disclosure",
-   "url": "https://cyberscoop.com/google-sec-disclosure-gemini-4-carbon-hydrogen-code-theft-breach/",
-   "source": "CyberScoop",
-   "date": "2026-12-29",
-   "ts": "2026-12-29T17:37:06+00:00",
-   "summary": "Attackers in the holiday heist made off with copies of Gemini 4 Hydrogen and Gemini 4 Carbon, Google said.",
-   "tag": "AI"
   },
   {
    "title": "Meeting the Moment: A Better Internet, Not a Smaller One",
