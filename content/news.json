@@ -1,10 +1,10 @@
 {
- "fetched": "2026-12-31 10:31 UTC",
+ "fetched": "2026-12-31 20:31 UTC",
  "status": {
   "LawSites": "ok 3",
   "Artificial Lawyer": "ok 0",
   "EFF": "ok 4",
-  "Future of Privacy Forum": "ok 2",
+  "Future of Privacy Forum": "ok 0",
   "The Record": "ok 4",
   "Krebs on Security": "ok 2",
   "CyberScoop": "ok 4",
@@ -18,30 +18,57 @@
  },
  "items": [
   {
-   "title": "European banks shut off online services as cyberattacks surge",
-   "url": "https://therecord.media/european-banks-shut-online-services-amid-ai-fears",
-   "source": "The Record",
-   "date": "2026-12-31",
-   "ts": "2026-12-31T00:00:00+00:00",
-   "summary": "At least 18 banks in six European countries have restricted their online services over the past two weeks — some after security breaches while others as a precaution — amid growing concerns that AI-enabled cyberattacks…",
-   "tag": "AI"
-  },
-  {
-   "title": "Some encryption algorithms need to be mitigated ‘immediately,’ federal agencies warn",
-   "url": "https://cyberscoop.com/federal-agencies-warn-mitigate-encryption-algorithms-post-quantum-immediately/",
+   "title": "First-known exploit chain against Apple’s iOS 27 has some unusual features",
+   "url": "https://cyberscoop.com/d0wnp0ur-ios-27-safari-exploit-kit-active-attacks-iverify/",
    "source": "CyberScoop",
-   "date": "2026-12-30",
-   "ts": "2026-12-30T22:00:00+00:00",
-   "summary": "The call for action comes weeks after an earlier warning, with agencies this time listing specific algorithms that need faster migration.",
+   "date": "2026-12-31",
+   "ts": "2026-12-31T18:34:16+00:00",
+   "summary": "The hackers began building and testing it on website visitors without a finished product, iVerify found.",
    "tag": "Cyber"
   },
   {
-   "title": "Intelligence and security agencies specify four cryptologic algorithms that need attention now",
-   "url": "https://therecord.media/nsa-cisa-dni-nist-specify-four-cryptologic-algorithms-for-upgrades",
+   "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
+   "url": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+   "source": "BleepingComputer",
+   "date": "2026-12-31",
+   "ts": "2026-12-31T16:14:11+00:00",
+   "summary": "Anthropic has confirmed that it was targeted in unsuccessful cyberattacks around the same time hackers breached Google and stole code from two of its Gemini AI models.…",
+   "tag": "AI"
+  },
+  {
+   "title": "Vail Resorts data breach exposed personal info of 8.9 million guests",
+   "url": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
+   "source": "BleepingComputer",
+   "date": "2026-12-31",
+   "ts": "2026-12-31T15:49:47+00:00",
+   "summary": "Nearly 9 million email addresses from Vail Resorts' systems have been leaked after the Inception extortion gang published stolen data.…",
+   "tag": "Cyber"
+  },
+  {
+   "title": "Italian luxury brand Brunello Cucinelli confirms data theft, ransom demand",
+   "url": "https://therecord.media/brunello-cucinelli-confirms-data-breach-ransom",
    "source": "The Record",
-   "date": "2026-12-30",
-   "ts": "2026-12-30T22:00:00+00:00",
-   "summary": "The NSA and several other agencies took an extra step in trying to warn about specific vulnerable cryptologic algorithms, saying organizations should replace four for higher-security, post-quantum encryption.",
+   "date": "2026-12-31",
+   "ts": "2026-12-31T14:37:00+00:00",
+   "summary": "The company said it received the demand on December 30 and was investigating whether the attack was linked to a breach disclosed earlier this month, when a ransomware group claimed to have stolen data from four major…",
+   "tag": "Cyber"
+  },
+  {
+   "title": "France pulls the plug on state websites amid ‘unprecedented’ hacks",
+   "url": "https://therecord.media/france-cyberattacks-website-offline",
+   "source": "The Record",
+   "date": "2026-12-31",
+   "ts": "2026-12-31T14:15:00+00:00",
+   "summary": "The French government took its tax website offline and suspended driver’s license applications following a cyber intrusion, with Prime Minister Sébastien Lecornu warning that an unprecedented wave of cyberattacks is…",
+   "tag": "Cyber"
+  },
+  {
+   "title": "How to decide what to patch in a same-day exploitation era",
+   "url": "https://cyberscoop.com/how-to-prioritize-vulnerability-patching-same-day-exploitation-2027/",
+   "source": "CyberScoop",
+   "date": "2026-12-31",
+   "ts": "2026-12-31T14:00:00+00:00",
+   "summary": "Attackers weaponized new flaws within hours this year, and only a few hundred of the record disclosures were documented in attacks. Finding the next one starts with knowing what an attacker could reach.",
    "tag": "Cyber"
   },
   {
@@ -60,33 +87,6 @@
    "date": "2026-12-30",
    "ts": "2026-12-30T17:49:00+00:00",
    "summary": "Why can’t we just say the lawyer is responsible for what the AI does and leave it at that rather than impose requirements that defeat the time-saving purpose of agent use?",
-   "tag": "AI"
-  },
-  {
-   "title": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
-   "url": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
-   "source": "BleepingComputer",
-   "date": "2026-12-30",
-   "ts": "2026-12-30T15:26:18+00:00",
-   "summary": "An attacker using variants of the SynkLoader malware in fake IT support campaigns exfiltrated more than 43GB of data from a single organization in about 80 minutes.…",
-   "tag": "Cyber"
-  },
-  {
-   "title": "Apache Software Foundation discloses breach, resets credentials",
-   "url": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
-   "source": "BleepingComputer",
-   "date": "2026-12-30",
-   "ts": "2026-12-30T13:58:29+00:00",
-   "summary": "The Apache Software Foundation (ASF) disclosed a security breach after attackers gained access to internal systems and backups in an early December incident.…",
-   "tag": "Cyber"
-  },
-  {
-   "title": "How AI can help federal cyber defenders outpace adversaries",
-   "url": "https://cyberscoop.com/ai-federal-cyber-defenders-outpace-adversaries-crogl-op-ed/",
-   "source": "CyberScoop",
-   "date": "2026-12-30",
-   "ts": "2026-12-30T11:00:00+00:00",
-   "summary": "Federal security teams can use AI to piece together evidence across fragmented systems, helping agencies contain AI-enabled intrusions quickly without unnecessarily shutting down critical government services.",
    "tag": "AI"
   },
   {
@@ -171,13 +171,13 @@
    "tag": "AI"
   },
   {
-   "title": "Year in Review 2026",
-   "url": "https://fpf.org/blog/year-in-review-2026/",
-   "source": "Future of Privacy Forum",
+   "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
+   "url": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
+   "source": "Krebs on Security",
    "date": "2026-12-21",
-   "ts": "2026-12-21T17:59:26+00:00",
-   "summary": "Author: Paige Garvin, FPF Communications Intern In 2026, FPF expanded its work across key areas of data governance, advancing activities across a broad range of issues including artificial intelligence, youth privacy…",
-   "tag": "AI"
+   "ts": "2026-12-21T23:05:56+00:00",
+   "summary": "The Department of Justice (DOJ) today unsealed an indictment against two French nationals wanted for alleged involvement with ShinyHunters, a prolific data theft and cyber extortion group. Meanwhile, the alleged leader…",
+   "tag": "Cyber"
   }
  ]
 }
