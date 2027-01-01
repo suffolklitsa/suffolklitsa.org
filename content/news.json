@@ -1,12 +1,12 @@
 {
- "fetched": "2026-12-31 20:31 UTC",
+ "fetched": "2027-01-01 10:31 UTC",
  "status": {
   "LawSites": "ok 3",
   "Artificial Lawyer": "ok 0",
   "EFF": "ok 4",
   "Future of Privacy Forum": "ok 0",
   "The Record": "ok 4",
-  "Krebs on Security": "ok 2",
+  "Krebs on Security": "ok 1",
   "CyberScoop": "ok 4",
   "BleepingComputer": "ok 4",
   "Dark Reading": "ok 4",
@@ -42,6 +42,15 @@
    "date": "2026-12-31",
    "ts": "2026-12-31T15:49:47+00:00",
    "summary": "Nearly 9 million email addresses from Vail Resorts' systems have been leaked after the Inception extortion gang published stolen data.…",
+   "tag": "Cyber"
+  },
+  {
+   "title": "Zoho confirms data breach after hackers compromise employee accounts",
+   "url": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
+   "source": "BleepingComputer",
+   "date": "2026-12-31",
+   "ts": "2026-12-31T14:45:30+00:00",
+   "summary": "Zoho has disclosed a data breach after hackers compromised the work accounts of two employees through a social engineering attack.…",
    "tag": "Cyber"
   },
   {
@@ -169,15 +178,6 @@
    "ts": "2026-12-26T21:30:32+00:00",
    "summary": "Even before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
    "tag": "AI"
-  },
-  {
-   "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
-   "url": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
-   "source": "Krebs on Security",
-   "date": "2026-12-21",
-   "ts": "2026-12-21T23:05:56+00:00",
-   "summary": "The Department of Justice (DOJ) today unsealed an indictment against two French nationals wanted for alleged involvement with ShinyHunters, a prolific data theft and cyber extortion group. Meanwhile, the alleged leader…",
-   "tag": "Cyber"
   }
  ]
 }
